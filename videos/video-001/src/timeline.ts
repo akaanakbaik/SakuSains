@@ -3,17 +3,17 @@ import { interpolate } from "remotion";
 export const VIDEO_FPS = 30;
 export const VIDEO_WIDTH = 1080;
 export const VIDEO_HEIGHT = 1920;
-export const TOTAL_FRAMES = 1275;
+export const TOTAL_FRAMES = 1410;
 
 export const SHOTS = [
-  { id: 1, name: "Hook", start: 0, duration: 195 },
-  { id: 2, name: "IntroSaku", start: 195, duration: 150 },
-  { id: 3, name: "Concept", start: 345, duration: 180 },
-  { id: 4, name: "Topics", start: 525, duration: 195 },
-  { id: 5, name: "EverydayScience", start: 720, duration: 165 },
-  { id: 6, name: "TeaserHeart", start: 885, duration: 195 },
-  { id: 7, name: "Platforms", start: 1080, duration: 105 },
-  { id: 8, name: "Closing", start: 1185, duration: 90 },
+  { id: 1, name: "Hook", start: 0, duration: 219 },
+  { id: 2, name: "IntroSaku", start: 219, duration: 128 },
+  { id: 3, name: "Concept", start: 347, duration: 169 },
+  { id: 4, name: "Topics", start: 516, duration: 206 },
+  { id: 5, name: "EverydayScience", start: 722, duration: 195 },
+  { id: 6, name: "TeaserHeart", start: 917, duration: 256 },
+  { id: 7, name: "Platforms", start: 1173, duration: 126 },
+  { id: 8, name: "Closing", start: 1299, duration: 111 },
 ] as const;
 
 // Official Saku palette from Saku.md plus clean editorial backgrounds.

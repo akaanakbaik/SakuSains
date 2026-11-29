@@ -76,7 +76,7 @@ export const Shot7Platforms: React.FC = () => {
         viewBox={`0 0 ${VIDEO_WIDTH} ${VIDEO_HEIGHT}`}
         style={{ position: "absolute", inset: 0, transform: `scale(${zoom})`, pointerEvents: "none" }}
       >
-        <SakuCharacter pose="wave" expression="excited" scale={1.38} x={540} y={1380} />
+        <SakuCharacter pose="wave" expression="excited" scale={1.3} x={540} y={1335} />
       </svg>
     </AbsoluteFill>
   );

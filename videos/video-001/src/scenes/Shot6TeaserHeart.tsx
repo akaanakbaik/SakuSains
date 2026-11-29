@@ -21,7 +21,7 @@ export const Shot6TeaserHeart: React.FC = () => {
         style={{ position: "absolute", inset: 0, transform: `scale(${zoom})` }}
       >
         <BeatingHeartDiagram frame={frame} />
-        <SakuCharacter pose="point" expression="curious" scale={1.35} x={280} y={1390} />
+        <SakuCharacter pose="point" expression="curious" scale={1.3} x={280} y={1345} />
       </svg>
 
       {/* Top Teaser Badge & Question */}

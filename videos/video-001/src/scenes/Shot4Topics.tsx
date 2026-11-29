@@ -131,7 +131,7 @@ export const Shot4Topics: React.FC = () => {
         viewBox={`0 0 ${VIDEO_WIDTH} ${VIDEO_HEIGHT}`}
         style={{ position: "absolute", inset: 0, transform: `scale(${zoom})`, pointerEvents: "none" }}
       >
-        <SakuCharacter pose="welcome" expression="smile" scale={1.32} x={540} y={1420} />
+        <SakuCharacter pose="welcome" expression="smile" scale={1.25} x={540} y={1370} />
       </svg>
     </AbsoluteFill>
   );

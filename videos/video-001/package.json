@@ -8,9 +8,9 @@
     "preview": "npx remotion studio src/index.ts",
     "typecheck": "npx tsc --noEmit",
     "render:preview": "npx remotion render src/index.ts SakuSainsVideo001 render/preview.mp4 --codec h264 --crf 20",
-    "render:final": "npx remotion render src/index.ts SakuSainsVideo001 render/final.mp4 --codec h264 --crf 16",
+    "render:final": "npx remotion render src/index.ts SakuSainsVideo001 render/perkenalan-sakusains-001.mp4 --codec h264 --crf 16",
     "render:still": "npx remotion still src/index.ts SakuSainsVideo001 render/thumbnail.png --frame=240",
-    "qa": "python3 ../../.agents/skills/animated-shorts/scripts/short_qa.py render/preview.mp4 qa shots.json"
+    "qa": "python3 ../../.agents/skills/animated-shorts/scripts/short_qa.py render/perkenalan-sakusains-001.mp4 qa shots.json"
   },
   "dependencies": {
     "@react-three/fiber": "^8.17.10",

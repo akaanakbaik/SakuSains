@@ -8,12 +8,13 @@ export const Shot1Hook: React.FC = () => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
 
-  // 3 beats: 0-65 (Body moves), 65-130 (Blue sky), 130-195 (Planet orbits Sun)
-  const beat = frame < 65 ? 1 : frame < 130 ? 2 : 3;
-  const beatFrame = beat === 1 ? frame : beat === 2 ? frame - 65 : frame - 130;
+  // 3 beats aligned to audio: 0-105 (Body moves), 105-148 (Blue sky), 148-219 (Planet orbits Sun)
+  const beat = frame < 105 ? 1 : frame < 148 ? 2 : 3;
+  const beatFrame = beat === 1 ? frame : beat === 2 ? frame - 105 : frame - 148;
+  const beatDur = beat === 1 ? 105 : beat === 2 ? 43 : 71;
 
   const pop = spring({ frame: beatFrame, fps, config: { damping: 14, stiffness: 160 } });
-  const zoom = cameraCreep(beatFrame, 65, 1, 1.05);
+  const zoom = cameraCreep(beatFrame, beatDur, 1, 1.05);
 
   const label =
     beat === 1

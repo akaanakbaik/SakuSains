@@ -1,37 +1,31 @@
-# QA Report: Video 001 (Kenalan dengan SakuSains!)
+# QA Report: Video 001 (Perkenalan SakuSains 001)
 
 ## Ringkasan Status
 
 - **Source Code & TypeScript:** PASS (`npx tsc --noEmit` keluar 0 tanpa error)
-- **Visual Preview Render:** PASS (`render/preview.mp4` dan `render/thumbnail.png` terverifikasi)
-- **Frame-by-Frame QA (`short_qa.py`):** PASS (1275 frames, 0 black frames, 0 frozen spans >= 12f, 0 unplanned pops)
-- **Audio & Final Render:** **MENUNGGU AUDIO ASLI** (Belum ada file audio ElevenLabs di repository; render final dengan audio akan dijalankan setelah `voiceover.mp3` diunggah oleh pemilik proyek)
+- **Audio Narasi (ElevenLabs v4):** PASS (Dinormalisasi ke -16.5 LUFS, 48 kHz stereo, Peak -4.6 dBFS, tanpa clipping)
+- **Subtitle:** PASS (Subtitle semi-bening di bagian bawah layar, sinkron dengan narasi, tidak menutupi Saku atau elemen visual)
+- **Render Final (`render/perkenalan-sakusains-001.mp4`):** PASS
+- **Frame-by-Frame QA (`short_qa.py`):** PASS (1410 frames, 0 black frames, 0 frozen spans >= 12f, 0 unplanned pops)
+- **Upload CDN:** PASS (`https://cdn.owens.my.id/pFFb029x.mp4`)
 
-## Spesifikasi Teknis Preview (`ffprobe`)
+## Spesifikasi Teknis Final (`ffprobe`)
 
+- **File:** `render/perkenalan-sakusains-001.mp4`
 - **Codec Video:** H.264 (`h264`)
 - **Resolusi:** 1080 x 1920 (Vertikal 9:16)
 - **Frame Rate:** 30 FPS (`30/1`)
-- **Total Frame:** 1275 frames
-- **Durasi:** 42.500 detik
-- **Ukuran File:** 3,545,912 bytes (~3.5 MB)
-- **Audio Stream:** Tidak ada (preview visual, menunggu voiceover asli ElevenLabs)
+- **Total Frame:** 1410 frames
+- **Durasi:** 47.000 detik
+- **Audio Codec:** AAC, 48000 Hz, 2 channels (stereo)
+- **Ukuran File:** 7,716,430 bytes (~7.4 MiB / 7.7 MB)
 
-## Hasil Pemeriksaan Frame-by-Frame (`short_qa.py`)
+## Hasil Pemeriksaan Audio & Frame-by-Frame (`short_qa.py`)
 
+- **Loudness:** `I: -16.5 LUFS | LRA: 2.2 LU | Peak: -4.6 dBFS`
+- **Silences:** `7.11s - 7.54s` (jeda natural setelah hook), `46.64s - 46.98s` (tail akhir)
 - **Black frames:** `[]` (0)
-- **Frozen spans >= 12 frames:** `[]` (0, setelah perbaikan kamera Three.js pada Shot 1 Beat 3)
+- **Frozen spans >= 12 frames:** `[]` (0)
 - **Unplanned pops:** `[]` (0)
-- **Mean motion diff:** `1.04`
-- **Contact sheets:** 22 contact sheets (`sheet_0000.jpg` sampai `sheet_1260.jpg`) dihasilkan dan diaudit secara visual.
-
-## Pemeriksaan Konsistensi Karakter (`Saku.md`) & Brand (`Brand.md`)
-
-- **Wajah, rambut, kacamata, pakaian, warna, proporsi Saku:** Konsisten dengan `Saku.md` (`#D9A77F`, `#25272B`, `#252525`, `#F4F4F2`, `#263B59`, `#41434A`, `#F5F5F5`, `#303238`, 5 jari per tangan).
-- **Anti-Slop Check:** Bebas em dash (`—`), bebas gradient/glow dekoratif yang tidak perlu, teks terbaca jelas di layar vertikal 9:16.
-
-## Tindakan Selanjutnya
-
-1. Pemilik proyek menyalin `videos/video-001/voiceover.txt` ke ElevenLabs Web Interface.
-2. Unduh audio hasil generate dan unggah ke `videos/video-001/public/audio/voiceover.mp3`.
-3. Integrasikan audio ke `SakuSainsVideo001.tsx`, sesuaikan durasi adegan bila perlu, lalu jalankan `npm run render:final` dan audit audio+visual ulang.
+- **Mean motion diff:** `0.99`
+- **Contact sheets:** 24 contact sheets (`sheet_0000.jpg` sampai `sheet_1380.jpg`) dihasilkan dan diaudit secara visual.
