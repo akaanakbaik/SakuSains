@@ -671,7 +671,46 @@ Pertanyaan untuk penonton.
 
 Hashtag relevan.
 
-13. FINAL PRODUCTION PRINCIPLES
+13.ELEVENLABS VOICE-OVER WORKFLOW
+
+Generation Method
+
+Use ElevenLabs Web Interface manually. Do not require ElevenLabs API integration.
+
+Workflow
+
+1. Generate a complete voice-over script.
+2. Save the final narration text as "voiceover.txt".
+3. Keep the narration in one continuous text file.
+4. The project owner manually copies the text into ElevenLabs.
+5. Generate and download the audio.
+6. Upload the resulting audio file into the corresponding video directory in the GitHub repository.
+7. The AI production workflow must locate and use the uploaded audio file.
+
+Audio Output
+
+- One final narration audio file per video.
+- Preferred format: MP3.
+- Audio must be clear and properly paced.
+- Avoid unnecessary silence.
+- Keep narration synchronized with the video.
+- Do not split audio into separate speaker files unless explicitly requested.
+
+Multi-Character Dialogue
+
+When a video contains Saku, NPCs, or anthropomorphic characters, write all dialogue in the correct speaking order inside one continuous voice-over script.
+
+The script may include speaker labels in "script.md", but "voiceover.txt" must contain only the clean text intended for ElevenLabs.
+
+If multiple distinct voices are required, this must be explicitly planned. The default workflow uses one continuous narration and one audio file.
+
+Important
+
+Never assume that an audio file has already been generated. Check the repository for the actual uploaded file before using it in animation production.
+
+
+
+14. FINAL PRODUCTION PRINCIPLES
 
 Seluruh produksi SakuSains wajib mengikuti prinsip berikut:
 
