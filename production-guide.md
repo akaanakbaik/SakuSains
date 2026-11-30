@@ -323,6 +323,17 @@ Gunakan hierarki ukuran yang jelas.
 
 Pastikan teks tidak memenuhi layar.
 
+Subtitle Standard (Berlaku mulai Video 002)
+
+Berdasarkan evaluasi Video 001, posisi subtitle tidak boleh terlalu dekat dengan tepi bawah layar agar tidak tertutup antarmuka TikTok, Instagram Reels, YouTube Shorts, dan Facebook Reels.
+
+- Posisi vertikal: area lower-middle (lebih tinggi dibanding Video 001), sekitar 20% hingga 26% dari tepi bawah layar (sekitar bottom 380px - 440px pada resolusi 1080 x 1920), mengikuti referensi resmi pengguna (https://cdn.owens.my.id/xmhE0imh.jpg).
+- Margin horizontal: minimal 72px - 88px dari tepi kiri dan kanan layar.
+- Jumlah baris: maksimal 2 baris per tampilan, dipotong berdasarkan makna dan ritme narasi.
+- Kontras dan tipografi: font tegas, ukuran mudah dibaca di smartphone, kontras tinggi (teks putih dengan latar semi-bening gelap atau outline tegas), serta penekanan warna secara selektif hanya pada kata/istilah kunci.
+- Aturan komposisi: seluruh elemen visual utama (karakter Saku, organ, diagram, label penting) harus diposisikan di atas area subtitle agar tidak saling menutupi.
+- QA wajib memeriksa posisi subtitle secara visual pada setiap scene sebelum render final dinyatakan lolos.
+
 Color
 
 Gunakan warna sesuai konteks visual.

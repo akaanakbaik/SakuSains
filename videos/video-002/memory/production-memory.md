@@ -1,0 +1,13 @@
+# Production Memory: Video 002
+
+## Keputusan Standar Baru (Berlaku Mulai Video 002)
+
+1. **Standar Subtitle Baru (`bottom: 400px`):** Memperbaiki evaluasi Video 001 (yang terlalu dekat tepi bawah di `bottom: 54px`). Kini subtitle berada di area lower-middle mengikuti referensi pengguna (`https://cdn.owens.my.id/xmhE0imh.jpg`), maksimal 2 baris, kontras tinggi, dengan highlight kuning-emas selektif pada istilah kunci. Standar ini juga telah disimpan permanen di `production-guide.md`.
+2. **Standar Visual High Quality 2D Hybrid:**
+   - Anatomi jantung menggunakan cutaway 4-ruang akurat (`HeartAnatomy.tsx`) dengan vena kava, aorta, arteri pulmonalis, dan ketebalan miokardium, bukan simbol hati kartun.
+   - Kontraksi dua fase biologis: serambi atas berkontraksi dulu -> jeda AV node -> bilik bawah berkontraksi dari apeks ke atas.
+   - Jalur listrik (emas elektrik) dipisahkan tegas dari aliran darah.
+   - Karakter Saku (`SakuCharacter.tsx`) tetap 100% mengikuti `Saku.md`, dengan penyempurnaan sambungan bahu kapsul membulat agar siluet lengan halus di semua pose.
+3. **Pendekatan 3D Selektif:** Video 002 memilih 2D Hybrid penuh tanpa memaksakan 3D karena penampang anatomi 4-ruang, posisi SA node, dan urutan konduksi listrik jauh lebih jelas dan terbaca di layar smartphone dalam format 2D cutaway berlapis.
+4. **Spesifikasi Render Baseline Video 001 Dipertahankan:** `1080 x 1920`, `30 FPS`, `H.264 High Level 4.0`, `CRF 16`, `yuv420p`, `BT.709 / sRGB`, `MP4`.
+5. **Status Audio Final:** Menunggu file narasi ElevenLabs V4 Free Tier dari pemilik proyek (salin `voiceover.txt`). Setelah audio tersedia, akan diproses (EQ lembut, compression wajar, `loudnorm` ~`-16 LUFS`, true peak ~`-1 dBTP`), disinkronkan ulang ke `SHOTS` dan `SubtitleOverlay`, serta dirender ke `output/jantung-berdetak-002.mp4`.
