@@ -8,10 +8,12 @@ Media edukasi sains berbentuk video pendek vertikal (9:16) dalam Bahasa Indonesi
 
 - [Brand.md](Brand.md) - Identitas dan pedoman brand
 - [Saku.md](Saku.md) - Spesifikasi desain karakter resmi Saku
-- [production-guide.md](production-guide.md) - Panduan alur produksi video
+- [production-guide.md](production-guide.md) - Panduan alur produksi video, standar subtitle, dan publikasi
+- [chac/README.md](chac/README.md) - Referensi visual karakter utama Saku
 
 ## Daftar Video Final (CDN)
 
 | Kode | Nama Video | Durasi | Resolusi | URL Video Final (CDN) |
 |---|---|---|---|---|
 | Video 001 | Perkenalan SakuSains 001 | 47.0 detik | 1080 x 1920 (30 FPS) | https://cdn.owens.my.id/pFFb029x.mp4 |
+| Video 002 | Kenapa Jantung Kita Berdetak Tanpa Disuruh? | 52.0 detik | 1080 x 1920 (30 FPS) | https://cdn.owens.my.id/fBUtenaz.mp4 |

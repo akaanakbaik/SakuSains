@@ -5,10 +5,10 @@ import { HeartAnatomy } from "../components/HeartAnatomy";
 
 export const Shot6AutonomicControl: React.FC = () => {
   const frame = useCurrentFrame();
-  const zoom = cameraCreep(frame, 255, 1, 1.035);
+  const zoom = cameraCreep(frame, 363, 1, 1.035);
 
-  // First half: Rest/Sleep (Parasympathetic ~65 bpm); Second half: Running (Sympathetic ~130 bpm)
-  const isRunning = frame >= 135;
+  // Switch from Rest/Sleep (~65 bpm) to Running (~130 bpm) right at "mengebut saat kamu berlari!" (local f293)
+  const isRunning = frame >= 293;
   const cycleFrames = isRunning ? 20 : 44;
   const nerveColor = isRunning ? PALETTE.accentOrange : PALETTE.accentSky;
   const pulsePos = ((frame * (isRunning ? 9 : 4.5)) % 220) / 220;

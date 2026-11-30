@@ -658,6 +658,14 @@ YouTube Shorts.
 
 Facebook Reels.
 
+X (Twitter).
+
+Threads.
+
+Mandatory Publication File
+
+Setiap folder video WAJIB memiliki file `captionandtag.md` yang berisi caption natural, hashtag relevan, serta aturan/catatan publikasi untuk seluruh platform resmi (TikTok, YouTube Shorts, Instagram Reels, Facebook Reels, X, dan Threads).
+
 Publishing Principles
 
 Gunakan identitas SakuSains secara konsisten.

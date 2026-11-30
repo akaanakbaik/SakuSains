@@ -3,16 +3,16 @@ import { interpolate } from "remotion";
 export const VIDEO_FPS = 30;
 export const VIDEO_WIDTH = 1080;
 export const VIDEO_HEIGHT = 1920;
-export const TOTAL_FRAMES = 1320; // 44.0 seconds (preview timing; re-sync when final V4 audio arrives)
+export const TOTAL_FRAMES = 1560; // 52.000 seconds synced to ElevenLabs V4 audio (51.67s)
 
 export const SHOTS = [
-  { id: 1, name: "SleepHook", start: 0, duration: 165 },
-  { id: 2, name: "SakuChestDive", start: 165, duration: 120 },
-  { id: 3, name: "SANodeReveal", start: 285, duration: 210 },
-  { id: 4, name: "PacemakerCells", start: 495, duration: 150 },
-  { id: 5, name: "ConductionCycle", start: 645, duration: 285 },
-  { id: 6, name: "AutonomicControl", start: 930, duration: 255 },
-  { id: 7, name: "Closing", start: 1185, duration: 135 },
+  { id: 1, name: "SleepHook", start: 0, duration: 167 },
+  { id: 2, name: "SakuChestDive", start: 167, duration: 118 },
+  { id: 3, name: "SANodeReveal", start: 285, duration: 243 },
+  { id: 4, name: "PacemakerCells", start: 528, duration: 140 },
+  { id: 5, name: "ConductionCycle", start: 668, duration: 284 },
+  { id: 6, name: "AutonomicControl", start: 952, duration: 363 },
+  { id: 7, name: "Closing", start: 1315, duration: 245 },
 ] as const;
 
 export const PALETTE = {

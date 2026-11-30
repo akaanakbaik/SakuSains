@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, Sequence } from "remotion";
+import { AbsoluteFill, Audio, Sequence, staticFile } from "remotion";
 import { SHOTS } from "./timeline";
 import { Shot1SleepHook } from "./scenes/Shot1SleepHook";
 import { Shot2SakuChestDive } from "./scenes/Shot2SakuChestDive";
@@ -10,12 +10,11 @@ import { Shot6AutonomicControl } from "./scenes/Shot6AutonomicControl";
 import { Shot7Closing } from "./scenes/Shot7Closing";
 import { SubtitleOverlay } from "./components/SubtitleOverlay";
 
-// Audio note: ElevenLabs V4 final voiceover is pending from the project owner.
-// Once uploaded to public/audio/voiceover.mp3, uncomment <Audio src={staticFile("audio/voiceover.mp3")} />
-// and re-sync SHOTS & SubtitleOverlay cues to actual audio timestamps.
 export const SakuSainsVideo002: React.FC = () => {
   return (
     <AbsoluteFill>
+      <Audio src={staticFile("audio/voiceover.mp3")} />
+
       <Sequence from={SHOTS[0].start} durationInFrames={SHOTS[0].duration}>
         <Shot1SleepHook />
       </Sequence>
