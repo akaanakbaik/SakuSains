@@ -334,6 +334,14 @@ Berdasarkan evaluasi Video 001, posisi subtitle tidak boleh terlalu dekat dengan
 - Aturan komposisi: seluruh elemen visual utama (karakter Saku, organ, diagram, label penting) harus diposisikan di atas area subtitle agar tidak saling menutupi.
 - QA wajib memeriksa posisi subtitle secara visual pada setiap scene sebelum render final dinyatakan lolos.
 
+Cinematography & 2D + 3D Hybrid Standard (Berlaku mulai Video 003)
+
+- Perpindahan kamera harus terencana dan termotivasi (close-up, medium shot, dolly-in/out, orbit, tracking, macro), bukan sekadar zoom datar pada satu gambar statis.
+- Gunakan perpaduan 2D dan 3D secara fungsional: 2D untuk identitas karakter Saku, ekspresi wajah, label anatomi, dan subtitle; 3D (`@remotion/three` / Three.js deterministik berbasis `useCurrentFrame()`) untuk mekanisme anatomi, kedalaman ruang, dan hubungan spasial organ.
+- Pencahayaan dan material 3D harus natural dan membantu keterbacaan struktur (key/fill/rim/hemisphere), menghindari material plastik mengilap atau efek neon/glow generik.
+- Sebelum membuat animasi mekanisme ilmiah, wajib menyusun dokumen riset (`research.md`) berbasis sumber kredibel (NCBI/PubMed/MedlinePlus/jurnal) yang membedakan fakta mapan dengan hipotesis atau keterbatasan ilmiah.
+- Audio & sound design wajib terintegrasi: narasi jernih (`highpass=80`, EQ ringan, kompresi wajar, target awal `-16 LUFS` stereo & true peak sekitar `-1 dBTP`), musik latar mendukung dinamika cerita di bawah narasi, dan SFX fisiologis tersinkronisasi presisi dengan gerakan visual.
+
 Color
 
 Gunakan warna sesuai konteks visual.
