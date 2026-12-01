@@ -5,8 +5,8 @@
 - **Status Video Saat Ini:** PREVIEW VISUAL (belum final; render final baru dijalankan setelah file MP3 asli tersedia dan disinkronkan).
 
 ## 2. Langkah Manual ElevenLabs V4 Free Tier
-1. Buka file bersih `videos/video-003/voiceover.txt`.
-2. Salin seluruh isi teks ke antarmuka web **ElevenLabs V4 Free Tier**.
+1. Buka file `videos/video-003/voiceover.txt` (sudah dilengkapi inline audio tags ElevenLabs V4 seperti `[cheerfully]`, `[surprised]`, `[chuckles]`, `[curious]`, `[excited]`, `[warmly]`, dan `[short pause]` sesuai standar Video 001 & Video 002).
+2. Salin seluruh isi teks beserta audio tags-nya langsung ke antarmuka web **ElevenLabs V4 Free Tier**.
 3. Gunakan profil suara konsisten dengan Video 001 dan Video 002 (kreator edukasi muda Indonesia, natural, ekspresif).
 4. Unduh file hasil audio dalam format **MP3**.
 5. Simpan file MP3 tersebut ke salah satu lokasi berikut:

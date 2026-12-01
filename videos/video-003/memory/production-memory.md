@@ -35,6 +35,6 @@
 5. Memperlebar kotak label anatomi & badge status agar seluruh teks memiliki padding lega.
 
 ## 5. Status Audio & Langkah Berikutnya
-- **Voice-Over ElevenLabs V4:** Naskah bersih siap di `voiceover.txt` (122 kata, target ~48 detik). File MP3 asli **belum diunggah** pengguna.
+- **Voice-Over ElevenLabs V4:** Naskah ekspresif dengan inline audio tags ElevenLabs V4 (`[cheerfully]`, `[surprised]`, `[chuckles]`, `[curious]`, `[excited]`, `[warmly]`, `[short pause]`) siap salin di `voiceover.txt`. File MP3 asli **belum diunggah** pengguna.
 - **Status Render:** Masih **PREVIEW VISUAL** (`output/preview-video-003.mp4`). Belum dinyatakan final sebelum audio MP3 asli masuk, diproses (`highpass=80`, EQ, kompresi, `loudnorm` ~-16 LUFS), disinkronkan ke timeline & SFX, dirender final, dan lulus QA audio+video.
 - **GitHub Auth:** `gh auth status` melaporkan token tidak valid; perubahan tersimpan bersih secara lokal menunggu autentikasi/push pemilik proyek.

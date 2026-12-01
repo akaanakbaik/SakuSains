@@ -104,30 +104,30 @@ export const SUBTITLES: SubtitleCue[] = [
   {
     start: 0,
     end: 58,
-    text: "Lagi asyik minum, tiba-tiba... Hik!",
+    text: "Lagi asyik minum, eh tiba-tiba... Hik!",
     highlight: "Hik!",
   },
   {
     start: 58,
     end: 105,
-    text: "Baru mau lanjut... Hik!",
+    text: "Baru mau lanjut minum... Hik!",
     highlight: "Hik!",
   },
   {
     start: 105,
     end: 195,
-    text: "Kok tubuh kita bisa cegukan sendiri tanpa disuruh?",
+    text: "Lho, kok tubuh kita bisa cegukan sendiri tanpa pernah kita suruh?",
     highlight: "cegukan sendiri",
   },
   {
     start: 195,
     end: 260,
-    text: "Yuk, masuk ke dalam dada!",
+    text: "Yuk, kita masuk langsung ke dalam dada!",
   },
   {
     start: 260,
     end: 360,
-    text: "Di bawah paru-paru, ada otot kubah bernama diafragma.",
+    text: "Di bawah paru-paru, ada otot kubah besar bernama diafragma.",
     highlight: "diafragma",
   },
   {
@@ -139,13 +139,13 @@ export const SUBTITLES: SubtitleCue[] = [
   {
     start: 485,
     end: 630,
-    text: "Saat cegukan, keduanya berkontraksi mendadak dan menyedot udara cepat.",
+    text: "Saat cegukan, keduanya berkontraksi mendadak dan menyedot udara cepat!",
     highlight: "berkontraksi mendadak",
   },
   {
     start: 630,
     end: 750,
-    text: "Rangsangan di perut mengirim sinyal lewat saraf vagus ke batang otak,",
+    text: "Pemicu di perut mengirim sinyal lewat saraf vagus ke batang otak,",
     highlight: "saraf vagus",
   },
   {
@@ -157,13 +157,13 @@ export const SUBTITLES: SubtitleCue[] = [
   {
     start: 870,
     end: 985,
-    text: "Sekejap setelah udara tersedot, glotis dan pita suara langsung menutup rapat.",
+    text: "Sekejap setelah udara tersedot, glotis dan pita suara langsung menutup rapat!",
     highlight: "glotis dan pita suara",
   },
   {
     start: 985,
     end: 1110,
-    text: "Udara yang tertahan mendadak itulah yang menghasilkan bunyi... Hik!",
+    text: "Udara yang tertahan mendadak itulah yang memicu bunyi khas... Hik!",
     highlight: "Hik!",
   },
   {
@@ -175,7 +175,7 @@ export const SUBTITLES: SubtitleCue[] = [
   {
     start: 1290,
     end: 1375,
-    text: "Tubuh melakukannya sendiri tanpa kita perintahkan!",
+    text: "Tubuh melakukannya sendiri tanpa kita perintahkan! Keren banget, kan?",
     highlight: "tanpa kita perintahkan",
   },
   {
