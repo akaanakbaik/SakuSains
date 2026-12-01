@@ -18,20 +18,20 @@ export const Shot1ColdOpen: React.FC = () => {
   const hiccupTwo = hiccupSpasmPulse(frame, HICCUP_BEATS.openSecond);
   const hiccupIntensity = Math.max(hiccupOne, hiccupTwo);
 
-  const firstRaise = smootherStep(2, 26, frame);
-  const midDip = smootherStep(34, 52, frame);
-  const secondRaise = smootherStep(54, 74, frame);
-  const endDrop = smootherStep(84, 102, frame);
+  const firstRaise = smootherStep(4, 54, frame);
+  const midDip = smootherStep(76, 108, frame);
+  const secondRaise = smootherStep(112, 168, frame);
+  const endDrop = smootherStep(192, 212, frame);
 
   const glassRaise = clamp01(
-    firstRaise - midDip * 0.45 + secondRaise * 0.48 - endDrop * 0.35
+    firstRaise - midDip * 0.48 + secondRaise * 0.5 - endDrop * 0.35
   );
 
   const waterSplash = Math.max(hiccupOne, hiccupTwo);
   const mood =
     hiccupIntensity > 0.25
       ? "hiccup"
-      : frame > 42 && frame < 58
+      : frame > 86 && frame < 118
         ? "confused"
         : "drinking";
 
@@ -39,7 +39,7 @@ export const Shot1ColdOpen: React.FC = () => {
     microRecoilKick(frame, HICCUP_BEATS.openFirst) * 18 +
     microRecoilKick(frame, HICCUP_BEATS.openSecond) * 20;
 
-  const creepZoom = 1.48 + smootherStep(0, 105, frame) * 0.08;
+  const creepZoom = 1.48 + smootherStep(0, 215, frame) * 0.08;
   const popOne = clamp01(1 - Math.abs(frame - (HICCUP_BEATS.openFirst + 3)) / 14);
   const popTwo = clamp01(1 - Math.abs(frame - (HICCUP_BEATS.openSecond + 3)) / 14);
 

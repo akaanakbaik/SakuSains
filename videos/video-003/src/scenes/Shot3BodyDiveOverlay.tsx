@@ -5,10 +5,10 @@ import { PALETTE, smootherStep } from "../timeline";
 
 export const Shot3BodyDiveOverlay: React.FC = () => {
   const frame = useCurrentFrame();
-  if (frame < 195 || frame > 248) return null;
+  if (frame < 317 || frame > 370) return null;
 
-  const progress = smootherStep(195, 245, frame);
-  const overlayOpacity = 1 - smootherStep(210, 246, frame);
+  const progress = smootherStep(317, 367, frame);
+  const overlayOpacity = 1 - smootherStep(332, 368, frame);
   const zoom = 1.24 + progress * 2.4;
   const portalRadius = 32 + progress * 680;
 

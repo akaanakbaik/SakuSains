@@ -87,7 +87,7 @@ export const ThoraxModel: React.FC<ThoraxModelProps> = ({
 }) => {
   const contraction = computeDiaphragmContraction(frame);
   const glottisClosure = computeGlottisClosure(frame);
-  const isSpasmPhase = frame >= 485 && frame < 630;
+  const isSpasmPhase = frame >= 665 && frame < 828;
   const ribExpansion = contraction * (isSpasmPhase ? 1.15 : 0.7);
 
   const diaphragmGeo = useMemo(() => buildStaticDiaphragmGeometry(), []);

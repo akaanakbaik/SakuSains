@@ -1,10 +1,12 @@
-[
-  { "id": "shot1_cold_open", "a": 0, "b": 105 },
-  { "id": "shot2_curiosity", "a": 105, "b": 195 },
-  { "id": "shot3_body_dive", "a": 195, "b": 360 },
-  { "id": "shot4_diaphragm", "a": 360, "b": 630 },
-  { "id": "shot5_nervous_reflex", "a": 630, "b": 870 },
-  { "id": "shot6_glottis_hic", "a": 870, "b": 1110 },
-  { "id": "shot7_full_system", "a": 1110, "b": 1290 },
-  { "id": "shot8_closing", "a": 1290, "b": 1440 }
-]
+{
+  "shots": [
+    { "id": "shot1_cold_open", "a": 0, "b": 215 },
+    { "id": "shot2_curiosity", "a": 215, "b": 317 },
+    { "id": "shot3_body_dive", "a": 317, "b": 515 },
+    { "id": "shot4_diaphragm", "a": 515, "b": 828 },
+    { "id": "shot5_nervous_reflex", "a": 828, "b": 1148 },
+    { "id": "shot6_glottis_hic", "a": 1148, "b": 1428 },
+    { "id": "shot7_full_system", "a": 1428, "b": 1640 },
+    { "id": "shot8_closing", "a": 1640, "b": 1860 }
+  ]
+}

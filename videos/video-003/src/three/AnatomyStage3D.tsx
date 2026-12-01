@@ -8,7 +8,7 @@ import { createAnatomicalMaterials } from "./AnatomicalMaterials";
 import { ThoraxModel } from "./ThoraxModel";
 import { NervousReflexModel } from "./NervousReflexModel";
 import { LarynxGlottisModel } from "./LarynxGlottisModel";
-import { PALETTE, smootherStep } from "../timeline";
+import { PALETTE, SHOTS, smootherStep } from "../timeline";
 
 const DeterministicCamera: React.FC<{ frame: number }> = ({ frame }) => {
   const { camera } = useThree();
@@ -39,26 +39,39 @@ const AnatomySceneContent: React.FC<{ frame: number }> = ({ frame }) => {
   const materials = useMemo(() => createAnatomicalMaterials(), []);
 
   const showIntercostalHighlight =
-    (frame >= 360 && frame < 630) || (frame >= 1110 && frame < 1290);
+    (frame >= SHOTS.diaphragm.start && frame < SHOTS.diaphragm.end) ||
+    (frame >= SHOTS.fullSystem.start && frame < SHOTS.fullSystem.end);
   const showAirflow =
-    (frame >= 360 && frame < 630) ||
-    (frame >= 870 && frame < 1110) ||
-    (frame >= 1110 && frame < 1290);
+    (frame >= SHOTS.diaphragm.start && frame < SHOTS.diaphragm.end) ||
+    (frame >= SHOTS.glottisHic.start && frame < SHOTS.glottisHic.end) ||
+    (frame >= SHOTS.fullSystem.start && frame < SHOTS.fullSystem.end);
 
   const nerveVisibility =
-    frame >= 620 && frame < 890
-      ? smootherStep(620, 645, frame) * (1 - smootherStep(865, 890, frame))
-      : frame >= 1105 && frame <= 1335
-        ? smootherStep(1105, 1135, frame)
+    frame >= SHOTS.nervousReflex.start - 10 &&
+    frame < SHOTS.nervousReflex.end + 20
+      ? smootherStep(
+          SHOTS.nervousReflex.start - 10,
+          SHOTS.nervousReflex.start + 15,
+          frame
+        ) *
+        (1 -
+          smootherStep(
+            SHOTS.nervousReflex.end - 5,
+            SHOTS.nervousReflex.end + 20,
+            frame
+          ))
+      : frame >= SHOTS.fullSystem.start - 5 && frame <= SHOTS.closing.start + 45
+        ? smootherStep(SHOTS.fullSystem.start - 5, SHOTS.fullSystem.start + 25, frame)
         : 0;
 
-  const isMacroGlottis = frame >= 885 && frame < 1120;
+  const isMacroGlottis =
+    frame >= SHOTS.glottisHic.start + 15 && frame < SHOTS.glottisHic.end + 10;
 
   return (
     <>
       <DeterministicCamera frame={frame} />
       <color attach="background" args={[PALETTE.anatomyBgTop]} />
-      <fog attach="fog" args={[PALETTE.anatomyBgTop, 6.5, 15.5]} />
+      <fog attach="fog" args={[PALETTE.anatomyBgTop, 6.5, 16.5]} />
 
       <hemisphereLight args={["#DDEAF8", "#1B283C", 0.95]} />
       <directionalLight
@@ -117,7 +130,9 @@ export const AnatomyStage3D: React.FC<{ opacity: number }> = ({ opacity }) => {
       <ThreeCanvas
         width={width}
         height={height}
-        camera={{ position: [0, 0.35, 8.6], fov: 40, near: 0.1, far: 40 }}
+        dpr={0.55}
+        gl={{ antialias: false, powerPreference: "high-performance" }}
+        camera={{ position: [0, 0.35, 9.4], fov: 40, near: 0.1, far: 40 }}
       >
         <AnatomySceneContent frame={frame} />
       </ThreeCanvas>

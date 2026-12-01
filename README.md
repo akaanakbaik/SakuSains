@@ -17,3 +17,4 @@ Media edukasi sains berbentuk video pendek vertikal (9:16) dalam Bahasa Indonesi
 |---|---|---|---|---|
 | Video 001 | Perkenalan SakuSains 001 | 47.0 detik | 1080 x 1920 (30 FPS) | https://cdn.owens.my.id/pFFb029x.mp4 |
 | Video 002 | Kenapa Jantung Kita Berdetak Tanpa Disuruh? | 52.0 detik | 1080 x 1920 (30 FPS) | https://cdn.owens.my.id/fBUtenaz.mp4 |
+| Video 003 | Kenapa Kita Bisa Cegukan? | 62.0 detik | 1080 x 1920 (30 FPS) | https://cdn.owens.my.id/3ozpGyma.mp4 |

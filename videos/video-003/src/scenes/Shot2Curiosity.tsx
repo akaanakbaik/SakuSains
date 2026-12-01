@@ -6,13 +6,13 @@ import { PALETTE, smootherStep } from "../timeline";
 
 export const Shot2Curiosity: React.FC = () => {
   const frame = useCurrentFrame();
-  const localFrame = frame - 105;
+  const localFrame = frame - 215;
 
-  const sakuSlide = smootherStep(0, 22, localFrame);
+  const sakuSlide = smootherStep(0, 24, localFrame);
   const sakuX = 1140 - sakuSlide * 410;
 
-  const divePrep = smootherStep(68, 90, localFrame);
-  const camScale = 1 + smootherStep(0, 90, localFrame) * 0.08 + divePrep * 0.14;
+  const divePrep = smootherStep(78, 102, localFrame);
+  const camScale = 1 + smootherStep(0, 102, localFrame) * 0.08 + divePrep * 0.14;
   const camOffsetX = -divePrep * 140;
   const camOffsetY = -divePrep * 45;
 

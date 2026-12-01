@@ -6,11 +6,11 @@ import { FONT_FAMILY, PALETTE, smootherStep } from "../timeline";
 
 export const Shot8Closing: React.FC = () => {
   const frame = useCurrentFrame();
-  const localFrame = frame - 1290;
+  const localFrame = frame - 1640;
 
-  const reveal = smootherStep(0, 32, localFrame);
-  const pullOutScale = 1.45 - reveal * 0.45 + smootherStep(32, 150, localFrame) * 0.03;
-  const brandOpacity = smootherStep(92, 114, localFrame);
+  const reveal = smootherStep(0, 34, localFrame);
+  const pullOutScale = 1.45 - reveal * 0.45 + smootherStep(34, 220, localFrame) * 0.03;
+  const brandOpacity = smootherStep(118, 144, localFrame);
   const brandSlide = (1 - brandOpacity) * 18;
 
   return (

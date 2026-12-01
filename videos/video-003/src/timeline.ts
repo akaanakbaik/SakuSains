@@ -1,32 +1,32 @@
 export const FPS = 30;
 export const WIDTH = 1080;
 export const HEIGHT = 1920;
-export const TOTAL_FRAMES = 1440;
+export const TOTAL_FRAMES = 1860;
 
 export const FONT_FAMILY =
   "'Plus Jakarta Sans', 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif";
 
 export const SHOTS = {
-  coldOpen: { start: 0, end: 105 },
-  curiosity: { start: 105, end: 195 },
-  bodyDive: { start: 195, end: 360 },
-  diaphragm: { start: 360, end: 630 },
-  nervousReflex: { start: 630, end: 870 },
-  glottisHic: { start: 870, end: 1110 },
-  fullSystem: { start: 1110, end: 1290 },
-  closing: { start: 1290, end: 1440 },
+  coldOpen: { start: 0, end: 215 },
+  curiosity: { start: 215, end: 317 },
+  bodyDive: { start: 317, end: 515 },
+  diaphragm: { start: 515, end: 828 },
+  nervousReflex: { start: 828, end: 1148 },
+  glottisHic: { start: 1148, end: 1428 },
+  fullSystem: { start: 1428, end: 1640 },
+  closing: { start: 1640, end: 1860 },
 } as const;
 
 export const HICCUP_BEATS = {
-  openFirst: 30,
-  openSecond: 78,
-  diaphragmSpasmOne: 515,
-  diaphragmSpasmTwo: 575,
-  reflexTriggerSpasm: 825,
-  glottisSnapOne: 970,
-  glottisSnapTwo: 1045,
-  systemCycleSpasm: 1185,
-  systemCycleGlottis: 1200,
+  openFirst: 70,
+  openSecond: 185,
+  diaphragmSpasmOne: 715,
+  diaphragmSpasmTwo: 775,
+  reflexTriggerSpasm: 1105,
+  glottisSnapOne: 1265,
+  glottisSnapTwo: 1395,
+  systemCycleSpasm: 1525,
+  systemCycleGlottis: 1540,
 } as const;
 
 export const PALETTE = {
@@ -103,84 +103,90 @@ export interface SubtitleCue {
 export const SUBTITLES: SubtitleCue[] = [
   {
     start: 0,
-    end: 58,
+    end: 87,
     text: "Lagi asyik minum, eh tiba-tiba... Hik!",
     highlight: "Hik!",
   },
   {
-    start: 58,
-    end: 105,
+    start: 87,
+    end: 215,
     text: "Baru mau lanjut minum... Hik!",
     highlight: "Hik!",
   },
   {
-    start: 105,
-    end: 195,
-    text: "Lho, kok tubuh kita bisa cegukan sendiri tanpa pernah kita suruh?",
+    start: 215,
+    end: 317,
+    text: "Lho, kok tubuh kita bisa cegukan sendiri tanpa pernah kita suruh, ya?",
     highlight: "cegukan sendiri",
   },
   {
-    start: 195,
-    end: 260,
+    start: 317,
+    end: 386,
     text: "Yuk, kita masuk langsung ke dalam dada!",
   },
   {
-    start: 260,
-    end: 360,
+    start: 386,
+    end: 515,
     text: "Di bawah paru-paru, ada otot kubah besar bernama diafragma.",
     highlight: "diafragma",
   },
   {
-    start: 360,
-    end: 485,
+    start: 515,
+    end: 665,
     text: "Saat bernapas biasa, diafragma dan otot antartulang rusuk turun perlahan.",
     highlight: "otot antartulang rusuk",
   },
   {
-    start: 485,
-    end: 630,
-    text: "Saat cegukan, keduanya berkontraksi mendadak dan menyedot udara cepat!",
+    start: 665,
+    end: 828,
+    text: "Tapi saat cegukan, keduanya berkontraksi mendadak dan menyedot udara cepat!",
     highlight: "berkontraksi mendadak",
   },
   {
-    start: 630,
-    end: 750,
-    text: "Pemicu di perut mengirim sinyal lewat saraf vagus ke batang otak,",
+    start: 828,
+    end: 936,
+    text: "Pemicunya bisa dari perut terlalu penuh atau minuman bersoda.",
+    highlight: "minuman bersoda",
+  },
+  {
+    start: 936,
+    end: 1055,
+    text: "Rangsangan itu mengirim sinyal lewat saraf vagus ke jaringan batang otak,",
     highlight: "saraf vagus",
   },
   {
-    start: 750,
-    end: 870,
+    start: 1055,
+    end: 1148,
     text: "lalu memicu refleks otomatis lewat saraf frenikus.",
     highlight: "saraf frenikus",
   },
   {
-    start: 870,
-    end: 985,
+    start: 1148,
+    end: 1308,
     text: "Sekejap setelah udara tersedot, glotis dan pita suara langsung menutup rapat!",
     highlight: "glotis dan pita suara",
   },
   {
-    start: 985,
-    end: 1110,
-    text: "Udara yang tertahan mendadak itulah yang memicu bunyi khas... Hik!",
+    start: 1308,
+    end: 1428,
+    text: "Udara yang tertahan mendadak itulah yang menghasilkan bunyi khas... Hik!",
     highlight: "Hik!",
   },
   {
-    start: 1110,
-    end: 1290,
+    start: 1428,
+    end: 1640,
     text: "Jadi, cegukan adalah refleks terkoordinasi saraf, otot pernapasan, dan glotis.",
     highlight: "refleks terkoordinasi",
   },
   {
-    start: 1290,
-    end: 1375,
+    start: 1640,
+    end: 1758,
     text: "Tubuh melakukannya sendiri tanpa kita perintahkan! Keren banget, kan?",
     highlight: "tanpa kita perintahkan",
   },
   {
-    start: 1375,
-    end: 1440,
+    start: 1758,
+    end: 1856,
     text: "SakuSains. Kenali Dunia, Pahami Sains!",
     highlight: "SakuSains.",
   },
@@ -209,14 +215,14 @@ export function easeInOutCubic(t: number): number {
 
 export function hiccupSpasmPulse(frame: number, beatFrame: number): number {
   const dt = frame - beatFrame;
-  if (dt < -2 || dt > 22) return 0;
+  if (dt < -2 || dt > 24) return 0;
   if (dt < 0) {
     return (dt + 2) * 0.12;
   }
   if (dt <= 4) {
     return easeOutCubic(dt / 4);
   }
-  const decay = Math.exp(-(dt - 4) * 0.22);
+  const decay = Math.exp(-(dt - 4) * 0.2);
   const rebound = Math.cos((dt - 4) * 0.55) * 0.14 * decay;
   return Math.max(0, decay + rebound);
 }
@@ -242,7 +248,7 @@ export function computeDiaphragmContraction(frame: number): number {
   const spasmSystem = hiccupSpasmPulse(frame, HICCUP_BEATS.systemCycleSpasm);
 
   const combinedSpasm = Math.max(spasmOne, spasmTwo, spasmReflex, spasmSystem);
-  if (frame >= 485 && frame < 630) {
+  if (frame >= 665 && frame < 828) {
     return clamp01(0.14 + combinedSpasm * 0.86);
   }
   return clamp01(normalWave + combinedSpasm * 0.78);

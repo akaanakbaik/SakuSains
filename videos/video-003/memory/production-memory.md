@@ -34,7 +34,7 @@
 4. Menyempurnakan pita suara 3D macro menjadi sepasang pita anatomis yang menutup rapat di garis tengah.
 5. Memperlebar kotak label anatomi & badge status agar seluruh teks memiliki padding lega.
 
-## 5. Status Audio & Langkah Berikutnya
-- **Voice-Over ElevenLabs V4:** Naskah ekspresif dengan inline audio tags ElevenLabs V4 (`[cheerfully]`, `[surprised]`, `[chuckles]`, `[curious]`, `[excited]`, `[warmly]`, `[short pause]`) siap salin di `voiceover.txt`. File MP3 asli **belum diunggah** pengguna.
-- **Status Render:** Masih **PREVIEW VISUAL** (`output/preview-video-003.mp4`). Belum dinyatakan final sebelum audio MP3 asli masuk, diproses (`highpass=80`, EQ, kompresi, `loudnorm` ~-16 LUFS), disinkronkan ke timeline & SFX, dirender final, dan lulus QA audio+video.
-- **GitHub Auth:** `gh auth status` melaporkan token tidak valid; perubahan tersimpan bersih secara lokal menunggu autentikasi/push pemilik proyek.
+## 5. Status Audio, Render Final & CDN
+- **Voice-Over ElevenLabs V4:** SELESAI. Menggunakan file MP3 asli `ElevenLabs_2026-12-01T10_42_28_Afri - Young Social Media Creator_pvc_s51_sim86_v4 (1).mp3` (`1,007,082` bytes, `61.88s`), diproses ke `public/audio/voiceover.mp3` (`highpass=80`, EQ, kompresi, `loudnorm` -> `-16.8 LUFS`, Peak `-4.5 dBFS`, `48 kHz` stereo).
+- **Status Render Final & QA:** SELESAI & LOLOS QA. Dirender ke `output/kenapa-cegukan-003.mp4` (`1080 x 1920`, `30 FPS`, `1860` frames / `62.016s`, `H.264 High Level 4.0`, `CRF 16`, `yuv420p`, `BT.709 / sRGB`, `AAC LC 48 kHz stereo`, `37.4 MB`). Lolos `short_qa.py` (`0` black frames, `0` unplanned white frames, `0` frozen spans >= 12f).
+- **Upload OwsCDN:** SELESAI (`https://cdn.owens.my.id/3ozpGyma.mp4`) dan tercatat di `README.md` root repository.

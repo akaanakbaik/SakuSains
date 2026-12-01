@@ -10,7 +10,7 @@
     "render:preview": "npx remotion render src/index.ts SakuSainsVideo003 output/preview-video-003.mp4 --codec h264 --crf 16 --pixel-format yuv420p",
     "render:final": "npx remotion render src/index.ts SakuSainsVideo003 output/kenapa-cegukan-003.mp4 --codec h264 --crf 16 --pixel-format yuv420p",
     "render:still": "npx remotion still src/index.ts SakuSainsVideo003 output/thumbnail.png --frame=420",
-    "qa": "python3 ../../.agents/skills/animated-shorts/scripts/short_qa.py output/preview-video-003.mp4 qa shots.json"
+    "qa": "python3 ../../.agents/skills/animated-shorts/scripts/short_qa.py output/kenapa-cegukan-003.mp4 qa shots.json"
   },
   "dependencies": {
     "@react-three/fiber": "8.17.10",

@@ -18,7 +18,7 @@ interface CameraCue {
 
 const CAMERA_CUES: CameraCue[] = [
   {
-    frame: 195,
+    frame: 317,
     state: {
       position: [0.0, 0.35, 9.4],
       target: [0.0, -0.25, 0.0],
@@ -27,7 +27,7 @@ const CAMERA_CUES: CameraCue[] = [
     },
   },
   {
-    frame: 300,
+    frame: 440,
     state: {
       position: [0.55, -0.15, 6.45],
       target: [0.0, -0.42, 0.0],
@@ -36,7 +36,7 @@ const CAMERA_CUES: CameraCue[] = [
     },
   },
   {
-    frame: 360,
+    frame: 515,
     state: {
       position: [1.35, -0.2, 6.2],
       target: [0.0, -0.45, 0.0],
@@ -45,7 +45,7 @@ const CAMERA_CUES: CameraCue[] = [
     },
   },
   {
-    frame: 485,
+    frame: 665,
     state: {
       position: [2.75, -0.15, 5.75],
       target: [0.0, -0.38, 0.0],
@@ -54,7 +54,7 @@ const CAMERA_CUES: CameraCue[] = [
     },
   },
   {
-    frame: 630,
+    frame: 828,
     state: {
       position: [1.95, -0.2, 6.25],
       target: [0.0, -0.42, 0.0],
@@ -63,7 +63,7 @@ const CAMERA_CUES: CameraCue[] = [
     },
   },
   {
-    frame: 690,
+    frame: 910,
     state: {
       position: [-0.65, -0.95, 6.4],
       target: [-0.1, -0.95, 0.0],
@@ -72,7 +72,7 @@ const CAMERA_CUES: CameraCue[] = [
     },
   },
   {
-    frame: 765,
+    frame: 1020,
     state: {
       position: [0.45, 2.25, 5.85],
       target: [0.0, 2.05, 0.0],
@@ -81,7 +81,7 @@ const CAMERA_CUES: CameraCue[] = [
     },
   },
   {
-    frame: 870,
+    frame: 1148,
     state: {
       position: [0.65, 0.45, 6.35],
       target: [0.0, -0.1, 0.0],
@@ -90,7 +90,7 @@ const CAMERA_CUES: CameraCue[] = [
     },
   },
   {
-    frame: 910,
+    frame: 1190,
     state: {
       position: [0.0, 3.05, 2.15],
       target: [0.0, 1.98, 0.0],
@@ -99,7 +99,7 @@ const CAMERA_CUES: CameraCue[] = [
     },
   },
   {
-    frame: 1045,
+    frame: 1360,
     state: {
       position: [0.16, 2.95, 1.92],
       target: [0.0, 1.98, 0.0],
@@ -108,7 +108,7 @@ const CAMERA_CUES: CameraCue[] = [
     },
   },
   {
-    frame: 1110,
+    frame: 1428,
     state: {
       position: [-0.14, 3.0, 2.05],
       target: [0.0, 1.98, 0.0],
@@ -117,7 +117,7 @@ const CAMERA_CUES: CameraCue[] = [
     },
   },
   {
-    frame: 1170,
+    frame: 1495,
     state: {
       position: [1.35, 0.45, 8.6],
       target: [0.0, 0.05, 0.0],
@@ -126,7 +126,7 @@ const CAMERA_CUES: CameraCue[] = [
     },
   },
   {
-    frame: 1290,
+    frame: 1640,
     state: {
       position: [-1.35, 0.4, 8.85],
       target: [0.0, 0.05, 0.0],
@@ -135,7 +135,7 @@ const CAMERA_CUES: CameraCue[] = [
     },
   },
   {
-    frame: 1335,
+    frame: 1680,
     state: {
       position: [0.0, 0.45, 10.6],
       target: [0.0, 0.05, 0.0],

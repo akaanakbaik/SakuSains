@@ -40,15 +40,11 @@ export function createAnatomicalMaterials(): AnatomicalMaterialSet {
       color: PALETTE.lungTissue,
       roughness: 0.78,
       metalness: 0.02,
-      transparent: true,
-      opacity: 0.88,
     }),
     lungLeft: new THREE.MeshStandardMaterial({
       color: PALETTE.lungDeep,
       roughness: 0.8,
       metalness: 0.02,
-      transparent: true,
-      opacity: 0.88,
     }),
     diaphragmMuscle: new THREE.MeshStandardMaterial({
       color: PALETTE.diaphragmMuscle,

@@ -97,30 +97,30 @@ export const AnnotationLayer: React.FC = () => {
   const frame = useCurrentFrame();
 
   const shot3LabelOpacity =
-    smootherStep(265, 290, frame) * (1 - smootherStep(345, 365, frame));
+    smootherStep(390, 415, frame) * (1 - smootherStep(500, 520, frame));
 
   const shot4Opacity =
-    smootherStep(365, 388, frame) * (1 - smootherStep(615, 635, frame));
-  const isSpasmPhase = frame >= 485 && frame < 630;
+    smootherStep(520, 545, frame) * (1 - smootherStep(812, 832, frame));
+  const isSpasmPhase = frame >= 665 && frame < 828;
 
   const shot5Opacity =
-    smootherStep(638, 662, frame) * (1 - smootherStep(855, 875, frame));
+    smootherStep(835, 860, frame) * (1 - smootherStep(1132, 1152, frame));
   const vagusLabelOpacity =
-    smootherStep(650, 675, frame) * (1 - smootherStep(775, 795, frame));
+    smootherStep(920, 945, frame) * (1 - smootherStep(1055, 1075, frame));
   const brainstemLabelOpacity =
-    smootherStep(720, 745, frame) * (1 - smootherStep(840, 865, frame));
+    smootherStep(985, 1010, frame) * (1 - smootherStep(1115, 1140, frame));
   const phrenicLabelOpacity =
-    smootherStep(765, 790, frame) * (1 - smootherStep(860, 878, frame));
+    smootherStep(1050, 1075, frame) * (1 - smootherStep(1135, 1155, frame));
 
   const shot6Opacity =
-    smootherStep(885, 910, frame) * (1 - smootherStep(1095, 1115, frame));
+    smootherStep(1160, 1185, frame) * (1 - smootherStep(1412, 1432, frame));
   const glottisClosure = computeGlottisClosure(frame);
   const hicBadgePop =
     clamp01(1 - Math.abs(frame - HICCUP_BEATS.glottisSnapTwo) / 22) *
     (frame >= HICCUP_BEATS.glottisSnapTwo - 2 ? 1 : 0);
 
   const shot7Opacity =
-    smootherStep(1120, 1148, frame) * (1 - smootherStep(1270, 1295, frame));
+    smootherStep(1440, 1468, frame) * (1 - smootherStep(1620, 1645, frame));
 
   return (
     <svg

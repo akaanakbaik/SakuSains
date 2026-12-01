@@ -92,29 +92,29 @@ export const NervousReflexModel: React.FC<NervousReflexModelProps> = ({
   );
 
   const afferentProgress =
-    frame >= 645 && frame <= 785
-      ? smootherStep(645, 760, frame)
-      : frame >= 1125 && frame <= 1190
-        ? smootherStep(1125, 1170, frame)
+    frame >= 925 && frame <= 1055
+      ? smootherStep(925, 1035, frame)
+      : frame >= 1455 && frame <= 1525
+        ? smootherStep(1455, 1505, frame)
         : -1;
 
   const efferentProgress =
-    frame >= 755 && frame <= 865
-      ? smootherStep(755, 835, frame)
-      : frame >= 1162 && frame <= 1235
-        ? smootherStep(1162, 1210, frame)
+    frame >= 1030 && frame <= 1145
+      ? smootherStep(1030, 1115, frame)
+      : frame >= 1500 && frame <= 1575
+        ? smootherStep(1500, 1550, frame)
         : -1;
 
   const brainstemActivity =
-    frame >= 735 && frame <= 790
-      ? 0.5 + Math.sin((frame - 735) * 0.35) * 0.5
-      : frame >= 1155 && frame <= 1190
-        ? 0.65 + Math.sin((frame - 1155) * 0.4) * 0.35
+    frame >= 1005 && frame <= 1075
+      ? 0.5 + Math.sin((frame - 1005) * 0.35) * 0.5
+      : frame >= 1490 && frame <= 1530
+        ? 0.65 + Math.sin((frame - 1490) * 0.4) * 0.35
         : 0.12;
 
   const stomachBloat =
-    frame >= 630 && frame <= 740
-      ? 1 + Math.sin(clamp01((frame - 630) / 80) * Math.PI) * 0.12
+    frame >= 828 && frame <= 965
+      ? 1 + Math.sin(clamp01((frame - 828) / 100) * Math.PI) * 0.12
       : 1;
 
   if (visibility <= 0.01) return null;
@@ -155,8 +155,8 @@ export const NervousReflexModel: React.FC<NervousReflexModelProps> = ({
         >
           <capsuleGeometry args={[0.24, 0.42, 8, 14]} />
         </mesh>
-        {frame >= 630 &&
-          frame <= 760 &&
+        {frame >= 828 &&
+          frame <= 980 &&
           Array.from({ length: 6 }).map((_, idx) => {
             const bubbleY = (((frame * 0.025 + idx * 0.22) % 1) - 0.5) * 0.55;
             const bubbleX = Math.sin(idx * 2.3) * 0.24;
