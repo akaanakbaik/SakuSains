@@ -1,0 +1,23 @@
+filters:
+  and:
+    - 'file.hasTag("video-004")'
+
+properties:
+  note.title:
+    displayName: "Judul Dokumen"
+  note.status:
+    displayName: "Status"
+  note.date:
+    displayName: "Tanggal"
+
+views:
+  - type: table
+    name: "Dokumen & Memory Video 004"
+    sort:
+      - property: file.name
+        direction: ASC
+    order:
+      - file.name
+      - title
+      - status
+      - date

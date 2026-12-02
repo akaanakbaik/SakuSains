@@ -1,0 +1,88 @@
+{
+  "nodes": [
+    {
+      "id": "a100000000000001",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 360,
+      "height": 180,
+      "color": "4",
+      "text": "# Riset Ilmiah (Tahap B)\nFakta siklus Non-REM & REM, Posterior Hot Zone (Siclari 2017), REM Atonia, Limbik vs DLPFC (Maquet 1996).\nLihat: [[research]]"
+    },
+    {
+      "id": "a100000000000002",
+      "type": "text",
+      "x": 440,
+      "y": 0,
+      "width": 360,
+      "height": 180,
+      "color": "3",
+      "text": "# Naskah & ElevenLabs V4 (Tahap D & G)\n123 kata Bahasa Indonesia (~51s), 5 audio tags selektif, pelafalan non-REM alami.\nLihat: [[script]] & [[audio-guide]]"
+    },
+    {
+      "id": "a100000000000003",
+      "type": "text",
+      "x": 880,
+      "y": 0,
+      "width": 380,
+      "height": 180,
+      "color": "5",
+      "text": "# Storyboard & Kamera 3D (Tahap C & D)\n7 adegan sinambung (1530f @ 30fps), Vector Law Z-journey, subtitle bottom 420px.\nLihat: [[storyboard]] & [[visual-direction]]"
+    },
+    {
+      "id": "a100000000000004",
+      "type": "text",
+      "x": 220,
+      "y": 260,
+      "width": 400,
+      "height": 200,
+      "color": "6",
+      "text": "# Arsitektur 3D + 2D Remotion (Tahap E & F)\n- BedroomStage3D (kamar 02:14)\n- BrainAnatomy3D (gyri/sulci 112x84)\n- NeuronNetwork3D (piramidal + mielin)\n- DreamscapeStage3D + SakuCharacter (Saku.md)"
+    },
+    {
+      "id": "a100000000000005",
+      "type": "text",
+      "x": 700,
+      "y": 260,
+      "width": 400,
+      "height": 200,
+      "color": "2",
+      "text": "# Render Preview & QA (Tahap H & K)\n1080x1920, 30 FPS, H.264 High L4.0, CRF 16, BT.709, 48kHz stereo.\nMenunggu unggahan manual narration.mp3 untuk Tahap I-J.\nLihat: [[production-memory]]"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e200000000000001",
+      "fromNode": "a100000000000001",
+      "fromSide": "right",
+      "toNode": "a100000000000002",
+      "toSide": "left",
+      "label": "Fakta terverifikasi"
+    },
+    {
+      "id": "e200000000000002",
+      "fromNode": "a100000000000002",
+      "fromSide": "right",
+      "toNode": "a100000000000003",
+      "toSide": "left",
+      "label": "Timing & ritme"
+    },
+    {
+      "id": "e200000000000003",
+      "fromNode": "a100000000000003",
+      "fromSide": "bottom",
+      "toNode": "a100000000000004",
+      "toSide": "top",
+      "label": "Implementasi deterministik"
+    },
+    {
+      "id": "e200000000000004",
+      "fromNode": "a100000000000004",
+      "fromSide": "right",
+      "toNode": "a100000000000005",
+      "toSide": "left",
+      "label": "3 ronde inspeksi visual"
+    }
+  ]
+}
