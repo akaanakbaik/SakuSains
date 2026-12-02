@@ -1,11 +1,11 @@
 {
   "shots": [
-    { "id": "s1_bedroom_hook", "a": 0, "b": 180 },
-    { "id": "s2_sleep_cycle_brain", "a": 180, "b": 480 },
-    { "id": "s3_rem_atonia", "a": 480, "b": 810 },
-    { "id": "s4_neural_network", "a": 810, "b": 1050 },
-    { "id": "s5_dreamscape", "a": 1050, "b": 1260 },
-    { "id": "s6_science_summary", "a": 1260, "b": 1440 },
-    { "id": "s7_closing", "a": 1440, "b": 1530 }
+    { "id": "s1_bedroom_hook", "a": 0, "b": 174 },
+    { "id": "s2_sleep_cycle_brain", "a": 174, "b": 466 },
+    { "id": "s3_rem_atonia", "a": 466, "b": 786 },
+    { "id": "s4_neural_network", "a": 786, "b": 1036 },
+    { "id": "s5_dreamscape", "a": 1036, "b": 1255 },
+    { "id": "s6_science_summary", "a": 1255, "b": 1468 },
+    { "id": "s7_closing", "a": 1468, "b": 1620 }
   ]
 }

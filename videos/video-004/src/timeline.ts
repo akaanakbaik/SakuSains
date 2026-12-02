@@ -1,19 +1,19 @@
 export const FPS = 30;
 export const WIDTH = 1080;
 export const HEIGHT = 1920;
-export const TOTAL_FRAMES = 1530;
+export const TOTAL_FRAMES = 1620;
 
 export const FONT_FAMILY =
   "'Plus Jakarta Sans', 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif";
 
 export const SHOTS = {
-  bedroomHook: { start: 0, end: 180 },
-  sleepCycleBrain: { start: 180, end: 480 },
-  remAtonia: { start: 480, end: 810 },
-  neuralNetwork: { start: 810, end: 1050 },
-  dreamscape: { start: 1050, end: 1260 },
-  scienceSummary: { start: 1260, end: 1440 },
-  closing: { start: 1440, end: 1530 },
+  bedroomHook: { start: 0, end: 174 },
+  sleepCycleBrain: { start: 174, end: 466 },
+  remAtonia: { start: 466, end: 786 },
+  neuralNetwork: { start: 786, end: 1036 },
+  dreamscape: { start: 1036, end: 1255 },
+  scienceSummary: { start: 1255, end: 1468 },
+  closing: { start: 1468, end: 1620 },
 } as const;
 
 export const PALETTE = {
@@ -89,98 +89,98 @@ export interface SubtitleCue {
 
 export const SUBTITLES: SubtitleCue[] = [
   {
-    start: 6,
-    end: 88,
+    start: 2,
+    end: 56,
     text: "Saat tubuhmu terlelap malam ini...",
     highlight: "terlelap",
   },
   {
-    start: 90,
-    end: 176,
-    text: "otakmu justru sibuk menyalakan dunia lain di kepalamu.",
+    start: 56,
+    end: 172,
+    text: "otakmu justru sibuk menyalakan dunia lain di dalam kepalamu.",
     highlight: "sibuk menyalakan",
   },
   {
-    start: 184,
-    end: 294,
+    start: 174,
+    end: 295,
     text: "Saat tidur, otak berputar melewati fase non-REM dan REM.",
     highlight: "non-REM dan REM",
   },
   {
-    start: 298,
-    end: 386,
+    start: 297,
+    end: 377,
     text: "Mimpi sebenarnya bisa muncul di kedua fase ini,",
     highlight: "kedua fase ini",
   },
   {
-    start: 390,
-    end: 476,
+    start: 379,
+    end: 465,
     text: "ketika jaringan sensorik di belakang otak tetap menyala.",
     highlight: "jaringan sensorik",
   },
   {
-    start: 484,
-    end: 576,
+    start: 468,
+    end: 575,
     text: "Namun, mimpi paling hidup lahir di fase REM!",
     highlight: "paling hidup",
   },
   {
-    start: 580,
-    end: 678,
+    start: 576,
+    end: 648,
     text: "Mata bergerak cepat di balik kelopak,",
     highlight: "bergerak cepat",
   },
   {
-    start: 678,
-    end: 806,
+    start: 648,
+    end: 785,
     text: "sementara batang otak mengunci otot agar tak lari di kasur.",
     highlight: "mengunci otot",
   },
   {
-    start: 814,
-    end: 932,
+    start: 788,
+    end: 928,
     text: "Uniknya, pusat penglihatan, emosi, dan ingatan menyala kuat...",
     highlight: "menyala kuat",
   },
   {
-    start: 936,
-    end: 1046,
+    start: 928,
+    end: 1035,
     text: "sedangkan bagian depan otak pengatur logika justru melambat.",
     highlight: "pengatur logika",
   },
   {
-    start: 1054,
-    end: 1164,
-    text: "Potongan pengalaman harian pun menyatu jadi mimpi yang nyata,",
-    highlight: "mimpi yang nyata",
+    start: 1038,
+    end: 1174,
+    text: "Itulah sebabnya potongan pengalaman harian jadi mimpi nyata,",
+    highlight: "mimpi nyata",
   },
   {
-    start: 1168,
-    end: 1256,
+    start: 1174,
+    end: 1254,
     text: "walau ceritanya melompat aneh.",
     highlight: "melompat aneh",
   },
   {
-    start: 1264,
-    end: 1360,
-    text: "Ilmuwan menduga ini membantu mengolah memori dan emosi,",
+    start: 1257,
+    end: 1371,
+    text: "Ilmuwan menduga proses ini membantu mengolah memori dan emosi,",
     highlight: "memori dan emosi",
   },
   {
-    start: 1364,
-    end: 1438,
+    start: 1371,
+    end: 1466,
     text: "meski fungsi pastinya masih terus diteliti.",
     highlight: "masih terus diteliti",
   },
   {
-    start: 1442,
-    end: 1484,
+    start: 1468,
+    end: 1524,
     text: "Keren banget ya otak kita?",
     highlight: "otak kita?",
   },
   {
-    start: 1486,
-    end: 1528,
+    start: 1524,
+    end: 1618,
     text: "SakuSains. Kenali Dunia, Pahami Sains!",
     highlight: "SakuSains.",
   },

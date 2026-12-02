@@ -5,7 +5,7 @@ tags:
   - sakusains
   - video-004
   - metadata
-status: preview-ready
+status: final-published
 ---
 
 # Metadata Video 004
@@ -19,8 +19,8 @@ status: preview-ready
 - **Platform Distribusi:** TikTok, Instagram Reels, YouTube Shorts, Facebook Reels, X, Threads
 - **Resolusi & Rasio:** `1080 x 1920` (`9:16`)
 - **Frame Rate:** `30 FPS`
-- **Durasi Preview:** `51.0 detik` (`1530 frames`, dalam batas target 50s dan plafon absolut <= 55s)
+- **Durasi Final:** `54.0 detik` (`1620 frames`, sesuai target <= 55s)
 - **Codec Video:** `H.264 / AVC` (`High Profile`, `Level 4.0`, `yuv420p`, `8-bit`, `BT.709`, `CRF 16`)
-- **Codec Audio:** `AAC LC` (`48 kHz`, `Stereo`)
+- **Codec Audio:** `AAC LC` (`48 kHz`, `Stereo`, `-15.9 LUFS`, `Peak -1.6 dBFS`)
 - **Posisi Subtitle:** Lower-middle (`bottom: 420px`, margin horizontal `84px`, maks 2 baris)
-- **Status Narasi (`narration.mp3`):** Menunggu unggahan manual dari ElevenLabs V4 Web UI
+- **URL Video Final (OwsCDN):** `https://cdn.owens.my.id/xaq9QFet.mp4`

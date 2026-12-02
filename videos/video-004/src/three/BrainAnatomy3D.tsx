@@ -88,11 +88,11 @@ function updateHemisphereColors(
   const pos = geom.attributes.position;
   const colAttr = geom.attributes.color as THREE.BufferAttribute;
 
-  const remTransition = showcaseMode ? 0.78 : smootherStep(255, 315, frame);
+  const remTransition = showcaseMode ? 0.78 : smootherStep(242, 300, frame);
   const posteriorGlow = showcaseMode
     ? 0.45
-    : smootherStep(305, 365, frame) * (1 - smootherStep(500, 560, frame) * 0.35);
-  const logicContrast = showcaseMode ? 0.45 : smootherStep(895, 955, frame);
+    : smootherStep(298, 355, frame) * (1 - smootherStep(485, 540, frame) * 0.35);
+  const logicContrast = showcaseMode ? 0.45 : smootherStep(886, 935, frame);
 
   const baseR = 0.86;
   const baseG = 0.56;
@@ -204,13 +204,13 @@ export const BrainAnatomy3D: React.FC<BrainAnatomy3DProps> = ({
     updateHemisphereColors(rightGeom, frame, showcaseMode);
   }, [frame, leftGeom, rightGeom, showcaseMode]);
 
-  const cutawayReveal = showcaseMode ? 0.22 : smootherStep(905, 950, frame);
+  const cutawayReveal = showcaseMode ? 0.22 : smootherStep(888, 932, frame);
   const cortexOpacity = lerp(1.0, 0.38, cutawayReveal);
   const cortexTransparent = cortexOpacity < 0.99;
 
   const atoniaActive = showcaseMode
     ? 0
-    : smootherStep(535, 580, frame) * (1 - smootherStep(790, 815, frame));
+    : smootherStep(520, 565, frame) * (1 - smootherStep(768, 790, frame));
 
   useEffect(() => {
     const mesh = atoniaPulsesRef.current;

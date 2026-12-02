@@ -11,10 +11,10 @@ function seamBell(frame: number, center: number, halfWidth: number): number {
 export const SeamTransitionOverlay: React.FC = () => {
   const frame = useCurrentFrame();
 
-  const diveCranial = seamBell(frame, 180, 12);
-  const diveNeuron = seamBell(frame, 810, 10);
-  const diveDream = seamBell(frame, 1050, 12);
-  const exitDream = seamBell(frame, 1260, 12);
+  const diveCranial = seamBell(frame, 174, 12);
+  const diveNeuron = seamBell(frame, 786, 10);
+  const diveDream = seamBell(frame, 1036, 12);
+  const exitDream = seamBell(frame, 1255, 12);
 
   const strength = Math.max(diveCranial, diveNeuron, diveDream, exitDream);
   if (strength <= 0.01) return null;

@@ -17,7 +17,7 @@ export const BedroomStage3D: React.FC<BedroomStage3DProps> = ({
   const breathPhase = frame * 0.058;
   const chestRise = Math.sin(breathPhase) * 0.025;
   const blanketLag = Math.sin(breathPhase - 0.4) * 0.022;
-  const cranialGlow = smootherStep(96, 176, frame);
+  const cranialGlow = smootherStep(92, 170, frame);
 
   const blanketGeometry = useMemo(() => {
     const geom = new THREE.PlaneGeometry(1.94, 2.18, 48, 52);

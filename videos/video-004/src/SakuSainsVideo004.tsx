@@ -10,7 +10,7 @@ import { PALETTE } from "./timeline";
 export const SakuSainsVideo004: React.FC = () => {
   return (
     <AbsoluteFill style={{ backgroundColor: PALETTE.nightDeep }}>
-      <Audio src={staticFile("audio/preview-soundbed.mp3")} volume={0.85} />
+      <Audio src={staticFile("audio/final-mix.mp3")} volume={1} />
       <WorldCanvas3D />
       <ScientificHUD />
       <ClosingStudioScene />

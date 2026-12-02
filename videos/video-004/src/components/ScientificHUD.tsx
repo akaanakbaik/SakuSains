@@ -26,18 +26,18 @@ function panelEntrance(
 export const ScientificHUD: React.FC = () => {
   const frame = useCurrentFrame();
 
-  const bedroomClockAnim = panelEntrance(frame, 8, 165);
-  const sleepWaveAnim = panelEntrance(frame, 190, 474);
-  const hotZoneLabelAnim = panelEntrance(frame, 318, 474);
-  const remBadgeAnim = panelEntrance(frame, 488, 804);
-  const eyeInsetAnim = panelEntrance(frame, 558, 804);
-  const atoniaInsetAnim = panelEntrance(frame, 648, 804);
-  const neuronBadgeAnim = panelEntrance(frame, 816, 922);
-  const activeZonesAnim = panelEntrance(frame, 918, 1044);
-  const logicZoneAnim = panelEntrance(frame, 938, 1044);
-  const dreamBadgeAnim = panelEntrance(frame, 1062, 1252);
+  const bedroomClockAnim = panelEntrance(frame, 6, 160);
+  const sleepWaveAnim = panelEntrance(frame, 182, 460);
+  const hotZoneLabelAnim = panelEntrance(frame, 308, 460);
+  const remBadgeAnim = panelEntrance(frame, 474, 780);
+  const eyeInsetAnim = panelEntrance(frame, 558, 780);
+  const atoniaInsetAnim = panelEntrance(frame, 642, 780);
+  const neuronBadgeAnim = panelEntrance(frame, 792, 902);
+  const activeZonesAnim = panelEntrance(frame, 898, 1028);
+  const logicZoneAnim = panelEntrance(frame, 926, 1028);
+  const dreamBadgeAnim = panelEntrance(frame, 1046, 1246);
 
-  const isRemWave = smootherStep(258, 305, frame);
+  const isRemWave = smootherStep(246, 294, frame);
 
   const eegPoints = Array.from({ length: 56 }, (_, i) => {
     const x = i * 11;

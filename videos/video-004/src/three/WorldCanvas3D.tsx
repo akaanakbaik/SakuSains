@@ -49,15 +49,15 @@ const SceneContents: React.FC<{ frame: number }> = ({ frame }) => {
   const inClosing = frame >= SHOTS.scienceSummary.start;
 
   const neuronOpacity =
-    frame >= SHOTS.neuralNetwork.start && frame < 955
+    frame >= SHOTS.neuralNetwork.start && frame < 932
       ? smootherStep(SHOTS.neuralNetwork.start, SHOTS.neuralNetwork.start + 16, frame) *
-        (1 - smootherStep(915, 950, frame))
-      : frame >= 1028 && frame < SHOTS.dreamscape.start
-        ? smootherStep(1028, 1044, frame)
+        (1 - smootherStep(892, 926, frame))
+      : frame >= 1012 && frame < SHOTS.dreamscape.start
+        ? smootherStep(1012, 1028, frame)
         : 0;
 
   const showMainBrain =
-    inNeuro && (frame < SHOTS.neuralNetwork.start + 12 || frame >= 905);
+    inNeuro && (frame < SHOTS.neuralNetwork.start + 12 || frame >= 888);
 
   const bgColor = inBedroom
     ? "#111F3B"

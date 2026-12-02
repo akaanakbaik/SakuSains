@@ -5,15 +5,15 @@ tags:
   - sakusains
   - video-004
   - readme
-status: preview-ready
+status: final-published
 ---
 
 # SakuSains Video 004: Kenapa Kita Bisa Bermimpi Saat Tidur?
 
-Produksi dokumenter sains pendek vertikal (**9:16**, `1080 x 1920`, `30 FPS`) dalam Bahasa Indonesia yang menjelaskan mekanisme neurobiologi tidur dan mimpi melalui perpaduan sinematik **3D (`@remotion/three` + `Three.js`)** dan **2D (`Remotion` + karakter resmi `Saku.md`)**.
+Produksi dokumenter sains pendek vertikal (**9:16**, `1080 x 1920`, `30 FPS`, **`54.0 detik`**) dalam Bahasa Indonesia yang menjelaskan mekanisme neurobiologi tidur dan mimpi melalui perpaduan sinematik **3D (`@remotion/three` + `Three.js`)** dan **2D (`Remotion` + karakter resmi `Saku.md`)**.
 
-> [!warning] Status Audio Narasi Saat Ini
-> File `narration.mp3` (rekaman manual dari Web UI ElevenLabs V4) **belum diunggah**. Output saat ini adalah **Preview Visual Sinematik (`output/preview-video-004.mp4`)** berdurasi `51.0 detik` (`1530 frames`) lengkap dengan *preview soundbed* deterministik `48 kHz stereo`. Setelah `narration.mp3` diunggah ke folder ini, tahap sinkronisasi kata-per-kata, mixing `-16 LUFS`, dan render final `output/kenapa-bermimpi-004.mp4` siap dijalankan langsung.
+> [!success] Status Final & CDN
+> **SELESAI & LOLOS QA PENUH.** Narasi ElevenLabs V4 telah dioptimalkan, disinkronkan presisi ke 16 cue subtitle dan 7 adegan (`1620 frames`), di-mix ke `-15.9 LUFS` stereo (`Peak -1.6 dBFS`), dirender final ke `output/kenapa-bermimpi-004.mp4`, dan diunggah ke OwsCDN: **https://cdn.owens.my.id/xaq9QFet.mp4**.
 
 ---
 

@@ -21,14 +21,14 @@ export const ClosingStudioScene: React.FC = () => {
 
   const isClosing = frame >= SHOTS.closing.start;
 
-  const card1In = smootherStep(1268, 1286, frame);
-  const card2In = smootherStep(1352, 1370, frame);
-  const summaryOut = 1 - smootherStep(1434, 1446, frame);
+  const card1In = smootherStep(1262, 1280, frame);
+  const card2In = smootherStep(1368, 1386, frame);
+  const summaryOut = 1 - smootherStep(1460, 1472, frame);
 
-  const brandIn = smootherStep(1444, 1464, frame);
+  const brandIn = smootherStep(1472, 1492, frame);
 
   const pose = isClosing ? "wave" : "explain";
-  const expression = isClosing ? "excited" : frame < 1358 ? "smile" : "curious";
+  const expression = isClosing ? "excited" : frame < 1370 ? "smile" : "curious";
 
   return (
     <div

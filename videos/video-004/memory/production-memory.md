@@ -8,7 +8,7 @@ tags:
   - production
 aliases:
   - Production Memory 004
-status: preview-verified
+status: final-published
 ---
 
 # Production Memory: Video 004 (Kenapa Kita Bisa Bermimpi Saat Tidur?)
@@ -46,9 +46,9 @@ status: preview-verified
 
 ---
 
-## 4. Catatan Penting untuk Tahap Integrasi Audio & Video 005
+## 4. Status Audio Final, Render, CDN & Catatan Video 005
 
-1. **Integrasi `narration.mp3` (Tahap I & J):** Begitu pengguna mengunggah `videos/video-004/narration.mp3` dari ElevenLabs V4, periksa durasi dengan `ffprobe`, sesuaikan konstanta frame di `src/timeline.ts` & `src/camera/cameraRig.ts` & `shots.json` bila durasi berbeda dari `51.0s` (pastikan tetap `<= 55.0s`), jalankan pipeline FFmpeg di [[audio-guide]] (`-16 LUFS`, `TP <= -1.0 dBTP`), ganti `<Audio>` di `SakuSainsVideo004.tsx` ke `audio/final-mix.mp3`, lalu render `output/kenapa-bermimpi-004.mp4` dan jalankan ulang `npm run qa:final`.
+1. **Integrasi Audio ElevenLabs V4 & Render Final (SELESAI):** File asli `public/audio/ElevenLabs_2026-12-02T15_20_38_Afri - Young Social Media Creator_pvc_s50_sim75_v4(1).mp3` (`58.04s`) dioptimalkan ke `public/audio/final-mix.mp3` (`atempo=1.08`, `highpass=80`, EQ vokal, kompresi ringan, *sidechain ducking* soundbed & SFX, `loudnorm` -> `-15.9 LUFS`, `LRA 2.1 LU`, `Peak -1.6 dBFS`, `48 kHz stereo`). Seluruh 7 shot dan 16 cue subtitle disinkronkan ke `1620 frames` (`54.000s <= 55.0s`), dirender ke `output/kenapa-bermimpi-004.mp4` (`28.79 MB`, `H.264 High L4.0`, `CRF 16`, `yuv420p`, `BT.709`, `AAC LC 48 kHz`), lolos `short_qa.py` (`0` black, `0` white, `0` frozen >= 12f), dan diunggah ke OwsCDN (**https://cdn.owens.my.id/xaq9QFet.mp4**) serta didaftarkan pada `README.md` root.
 2. **Pelajaran untuk Video 005:**
    - Selalu gunakan geometri berindeks (`SphereGeometry`, `PlaneGeometry`, `TubeGeometry`) atau `mergeVertices` saat mendeformasi permukaan organik di Three.js agar normal pencahayaan mulus.
    - Saat membuat gerak kamera *orbit* mengelilingi objek pusat di `cameraRig.ts`, selalu tambahkan waypoint kuadran tengah agar lintasan interpolasi membentuk busur melingkar, bukan memotong dekat titik pusat `(0,0,0)`.

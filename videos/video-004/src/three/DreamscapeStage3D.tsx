@@ -14,8 +14,8 @@ export const DreamscapeStage3D: React.FC<DreamscapeStage3DProps> = ({
 }) => {
   const starsRef = useRef<THREE.InstancedMesh>(null);
 
-  const localF = Math.max(0, frame - 1050);
-  const flightT = clamp01(localF / 210);
+  const localF = Math.max(0, frame - 1036);
+  const flightT = clamp01(localF / 219);
 
   const flightCurve = useMemo(() => {
     return new THREE.CatmullRomCurve3([
