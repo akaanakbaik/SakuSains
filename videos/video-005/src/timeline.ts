@@ -1,7 +1,7 @@
 export const FPS = 30;
 export const WIDTH = 1080;
 export const HEIGHT = 1920;
-export const DURATION_FRAMES = 1560; // 52.0 seconds
+export const DURATION_FRAMES = 1620; // 54.0 seconds synced to final-mix.mp3
 
 export const FONT_FAMILY =
   "'Inter', 'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif";
@@ -36,12 +36,12 @@ export const PALETTE = {
 } as const;
 
 export const SHOTS = {
-  S1_hook: { start: 0, end: 240 },
-  S2_saku: { start: 240, end: 465 },
-  S3_term: { start: 465, end: 720 },
-  S4_gaze: { start: 720, end: 945 },
-  S5_brain: { start: 945, end: 1275 },
-  S6_close: { start: 1275, end: 1560 },
+  S1_hook: { start: 0, end: 252 },
+  S2_saku: { start: 252, end: 486 },
+  S3_term: { start: 486, end: 804 },
+  S4_gaze: { start: 804, end: 1032 },
+  S5_brain: { start: 1032, end: 1323 },
+  S6_close: { start: 1323, end: 1620 },
 } as const;
 
 export interface SubtitleCue {
@@ -51,94 +51,95 @@ export interface SubtitleCue {
   highlight?: string;
 }
 
+// Frame-accurately synced to ElevenLabs V4 narration (atempo=1.08, 54.0s)
 export const SUBTITLES: SubtitleCue[] = [
   {
-    start: 8,
-    end: 95,
+    start: 2,
+    end: 68,
     text: "Pernah nggak, kamu melihat\nseseorang menguap...",
     highlight: "menguap",
   },
   {
-    start: 98,
-    end: 175,
+    start: 71,
+    end: 170,
     text: "lalu beberapa detik kemudian,\nkamu ikut menguap juga?",
     highlight: "ikut menguap",
   },
   {
-    start: 178,
-    end: 238,
+    start: 173,
+    end: 250,
     text: "Padahal, kamu tadinya tidak\nmerasa mengantuk.",
     highlight: "tidak merasa mengantuk",
   },
   {
-    start: 246,
-    end: 315,
+    start: 255,
+    end: 318,
     text: "Saku juga sering begitu.",
     highlight: "Saku",
   },
   {
-    start: 318,
-    end: 392,
+    start: 321,
+    end: 414,
     text: "Mau ditahan sekuat apa pun,\nbegitu melihat temannya menguap,",
     highlight: "melihat temannya menguap",
   },
   {
-    start: 395,
-    end: 462,
+    start: 417,
+    end: 484,
     text: "mulutnya langsung ikut terbuka.",
     highlight: "ikut terbuka",
   },
   {
-    start: 472,
-    end: 552,
+    start: 489,
+    end: 572,
     text: "Fenomena ini disebut\nmenguap menular.",
     highlight: "menguap menular",
   },
   {
-    start: 556,
-    end: 642,
+    start: 575,
+    end: 708,
     text: "Penelitian menunjukkan, melihat\ngerakan wajah adalah pemicu utamanya,",
     highlight: "melihat gerakan wajah",
   },
   {
-    start: 645,
-    end: 718,
+    start: 711,
+    end: 802,
     text: "lebih kuat daripada sekadar\nmendengar suaranya.",
     highlight: "lebih kuat",
   },
   {
-    start: 726,
-    end: 822,
+    start: 807,
+    end: 910,
     text: "Tapi, bukan karena ada satu\ntombol khusus di otak.",
     highlight: "bukan karena ada satu tombol",
   },
   {
-    start: 826,
-    end: 942,
+    start: 914,
+    end: 1030,
     text: "Saat melihat orang menguap,\notak memproses pengamatan tindakan,",
     highlight: "pengamatan tindakan",
   },
   {
-    start: 948,
-    end: 1095,
+    start: 1034,
+    end: 1176,
     text: "perhatian sosial, kedekatan, dan\nrespons emosional secara bersamaan.",
     highlight: "perhatian sosial",
   },
   {
-    start: 1100,
-    end: 1270,
+    start: 1180,
+    end: 1321,
     text: "Namun, ilmuwan masih meneliti\nbagaimana semua proses itu bekerja.",
     highlight: "masih meneliti",
   },
   {
-    start: 1280,
-    end: 1412,
+    start: 1326,
+    end: 1474,
     text: "Dan tenang saja, tidak ikut menguap\nbukan berarti kamu kurang empati.",
     highlight: "bukan berarti kamu kurang empati",
   },
   {
-    start: 1418,
-    end: 1550,
+    start: 1478,
+    end: 1612,
     text: "Nah, sekarang... setelah menonton ini,\nkamu ikut menguap juga nggak?",
     highlight: "ikut menguap juga nggak?",
   },

@@ -5,62 +5,61 @@ import { FONT_FAMILY, PALETTE, smootherStep } from "../timeline";
 export const ScientificHUD: React.FC = () => {
   const frame = useCurrentFrame();
 
-  // Source badge text depending on active scientific scene
   let sourceLabel: string | null = null;
   let sourceAlpha = 0;
 
-  if (frame >= 485 && frame <= 715) {
+  if (frame >= 500 && frame <= 800) {
     sourceLabel = "Sumber: PeerJ, 2026 • Frontiers in Psychology, 2022";
     sourceAlpha =
-      smootherStep(485, 502, frame) * (1 - smootherStep(698, 715, frame));
-  } else if (frame >= 840 && frame <= 1268) {
+      smootherStep(500, 518, frame) * (1 - smootherStep(782, 800, frame));
+  } else if (frame >= 920 && frame <= 1318) {
     sourceLabel = "Visualisasi konseptual • Sumber: Frontiers in Psychiatry, 2026";
     sourceAlpha =
-      smootherStep(840, 860, frame) * (1 - smootherStep(1250, 1268, frame));
-  } else if (frame >= 1295 && frame <= 1418) {
+      smootherStep(920, 940, frame) * (1 - smootherStep(1300, 1318, frame));
+  } else if (frame >= 1335 && frame <= 1474) {
     sourceLabel = "Sumber: Neurosci. Biobehav. Rev., 2017 • Human Nature, 2023";
     sourceAlpha =
-      smootherStep(1295, 1312, frame) * (1 - smootherStep(1402, 1418, frame));
+      smootherStep(1335, 1352, frame) * (1 - smootherStep(1456, 1474, frame));
   }
 
-  // Scene 5: 3 Conceptual Social-Cognitive Process Labels (f935 - f1270)
-  const showBrainLabels = frame >= 925 && frame <= 1272;
-  const brainLabelsExit = 1 - smootherStep(1252, 1272, frame);
+  // Scene 5: 3 Conceptual Social-Cognitive Process Labels (f1010 - f1320)
+  const showBrainLabels = frame >= 1005 && frame <= 1322;
+  const brainLabelsExit = 1 - smootherStep(1302, 1322, frame);
   const brainNodes = [
     {
       title: "Pengamatan Tindakan",
       desc: "Memproses pola gerakan wajah orang lain",
       color: PALETTE.accentTeal,
-      start: 930,
+      start: 1008,
     },
     {
       title: "Perhatian Sosial",
       desc: "Fokus visual pada mata dan ekspresi",
       color: PALETTE.accentAmber,
-      start: 978,
+      start: 1052,
     },
     {
       title: "Respons Emosional",
       desc: "Kedekatan sosial dan konteks situasional",
       color: PALETTE.accentCoral,
-      start: 1032,
+      start: 1110,
     },
   ];
 
-  // Scene 6: Empathy Myth-Busting Fact Card (f1290 - f1418)
-  const showEmpathyCard = frame >= 1288 && frame <= 1422;
+  // Scene 6: Empathy Myth-Busting Fact Card (f1330 - f1476)
+  const showEmpathyCard = frame >= 1328 && frame <= 1478;
   const empathyAlpha =
-    smootherStep(1288, 1306, frame) * (1 - smootherStep(1404, 1422, frame));
+    smootherStep(1328, 1346, frame) * (1 - smootherStep(1460, 1478, frame));
 
-  // Scene 6: Closing Interactive Question Card (f1430 - f1555)
-  const showClosingPrompt = frame >= 1430 && frame <= 1558;
+  // Scene 6: Closing Interactive Question Card (f1480 - f1616)
+  const showClosingPrompt = frame >= 1480 && frame <= 1618;
   const closingAlpha =
-    smootherStep(1430, 1448, frame) * (1 - smootherStep(1548, 1558, frame));
+    smootherStep(1480, 1498, frame) * (1 - smootherStep(1608, 1618, frame));
 
   return (
     <div style={{ position: "absolute", inset: 0, pointerEvents: "none", zIndex: 40 }}>
       {/* Scene 4 Top Header: Not a single button */}
-      {frame >= 735 && frame <= 925 && (
+      {frame >= 810 && frame <= 1004 && (
         <div
           style={{
             position: "absolute",
@@ -70,7 +69,7 @@ export const ScientificHUD: React.FC = () => {
             display: "flex",
             justifyContent: "center",
             opacity:
-              smootherStep(735, 754, frame) * (1 - smootherStep(905, 925, frame)),
+              smootherStep(810, 828, frame) * (1 - smootherStep(986, 1004, frame)),
           }}
         >
           <div
@@ -114,7 +113,7 @@ export const ScientificHUD: React.FC = () => {
               letterSpacing: "0.08em",
               textAlign: "center",
               marginBottom: 2,
-              opacity: smootherStep(926, 944, frame),
+              opacity: smootherStep(1006, 1024, frame),
             }}
           >
             PROSES KOGNISI SOSIAL YANG BERINTERAKSI
@@ -271,7 +270,7 @@ export const ScientificHUD: React.FC = () => {
         </div>
       )}
 
-      {/* Subtle Academic Source Citation (Safe Zone below subtitle) */}
+      {/* Subtle Academic Source Citation */}
       {sourceLabel && sourceAlpha > 0.01 && (
         <div
           style={{

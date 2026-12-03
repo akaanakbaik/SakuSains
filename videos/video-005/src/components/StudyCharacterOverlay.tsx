@@ -7,30 +7,29 @@ import { smootherStep } from "../timeline";
 export const StudyCharacterOverlay: React.FC = () => {
   const frame = useCurrentFrame();
 
-  // Scene 2: Saku & Raka in 3D Study Room (f240 - f468)
-  if (frame >= 238 && frame <= 472) {
-    const enter = smootherStep(238, 254, frame);
-    const exit = 1 - smootherStep(456, 472, frame);
+  // Scene 2: Saku & Raka in 3D Study Room (f248 - f492)
+  if (frame >= 248 && frame <= 494) {
+    const enter = smootherStep(248, 264, frame);
+    const exit = 1 - smootherStep(478, 494, frame);
     const opacity = enter * exit;
 
-    // Raka yawns first (f258 -> peak f298 -> relax f345)
+    // Raka yawns first (f272 -> peak f312 -> relax f362)
     const rakaYawn =
-      smootherStep(258, 296, frame) * (1 - smootherStep(330, 368, frame));
+      smootherStep(272, 312, frame) * (1 - smootherStep(345, 382, frame));
 
-    // Saku notices Raka (gazeX -> -0.85), resists (f308 -> f368), then yawns (f372 -> f458)
+    // Saku notices Raka (gazeX -> -0.85), resists (f322 -> f396), then yawns right on "mulutnya langsung ikut terbuka" (f402 -> f486)
     const sakuGaze =
-      -0.85 * smootherStep(284, 304, frame) * (1 - smootherStep(380, 405, frame));
+      -0.85 * smootherStep(296, 316, frame) * (1 - smootherStep(396, 422, frame));
     const sakuResist =
-      smootherStep(306, 330, frame) * (1 - smootherStep(364, 382, frame));
+      smootherStep(320, 344, frame) * (1 - smootherStep(388, 404, frame));
     const sakuYawn =
-      smootherStep(374, 412, frame) * (1 - smootherStep(444, 466, frame) * 0.35);
+      smootherStep(402, 438, frame) * (1 - smootherStep(468, 490, frame) * 0.35);
 
-    // Subtle camera push-in matching 3D StudyRoom camera dolly-in
-    const camScale = interpolate(frame, [240, 465], [1.0, 1.14], {
+    const camScale = interpolate(frame, [252, 486], [1.0, 1.14], {
       extrapolateLeft: "clamp",
       extrapolateRight: "clamp",
     });
-    const camShiftX = interpolate(frame, [240, 465], [0, -52], {
+    const camShiftX = interpolate(frame, [252, 486], [0, -52], {
       extrapolateLeft: "clamp",
       extrapolateRight: "clamp",
     });
@@ -70,11 +69,11 @@ export const StudyCharacterOverlay: React.FC = () => {
     );
   }
 
-  // Scene 6: Saku Closing in 3D Study Room (f1334 - f1560)
-  if (frame >= 1334) {
-    const enter = smootherStep(1334, 1356, frame);
-    const isPlayful = frame >= 1425;
-    const camScale = interpolate(frame, [1340, 1560], [1.08, 0.98], {
+  // Scene 6: Saku Closing in 3D Study Room (f1384 - f1620)
+  if (frame >= 1384) {
+    const enter = smootherStep(1384, 1406, frame);
+    const isPlayful = frame >= 1476;
+    const camScale = interpolate(frame, [1390, 1620], [1.08, 0.98], {
       extrapolateLeft: "clamp",
       extrapolateRight: "clamp",
     });

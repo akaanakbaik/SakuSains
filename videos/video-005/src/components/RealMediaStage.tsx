@@ -5,30 +5,30 @@ import { FONT_FAMILY, PALETTE, smootherStep } from "../timeline";
 export const RealMediaStage: React.FC = () => {
   const frame = useCurrentFrame();
 
-  // Scene 1: Real Human Yawn Chain (f0 - f248)
-  if (frame < 252) {
-    const p1Alpha = 1 - smootherStep(78, 96, frame);
+  // Scene 1: Real Human Yawn Chain (f0 - f264)
+  if (frame < 266) {
+    const p1Alpha = 1 - smootherStep(64, 82, frame);
     const p2Alpha =
-      smootherStep(76, 94, frame) * (1 - smootherStep(160, 178, frame));
+      smootherStep(62, 80, frame) * (1 - smootherStep(164, 182, frame));
     const p3Alpha =
-      smootherStep(158, 176, frame) * (1 - smootherStep(234, 250, frame));
+      smootherStep(162, 180, frame) * (1 - smootherStep(246, 264, frame));
 
-    const p1Scale = interpolate(frame, [0, 96], [1.04, 1.15], {
+    const p1Scale = interpolate(frame, [0, 82], [1.04, 1.15], {
       extrapolateLeft: "clamp",
       extrapolateRight: "clamp",
     });
-    const p2Scale = interpolate(frame, [76, 178], [1.06, 1.17], {
+    const p2Scale = interpolate(frame, [62, 182], [1.06, 1.17], {
       extrapolateLeft: "clamp",
       extrapolateRight: "clamp",
     });
-    const p3Scale = interpolate(frame, [158, 250], [1.14, 1.03], {
+    const p3Scale = interpolate(frame, [162, 264], [1.14, 1.03], {
       extrapolateLeft: "clamp",
       extrapolateRight: "clamp",
     });
 
-    const stepIndex = frame < 86 ? 1 : frame < 168 ? 2 : 3;
+    const stepIndex = frame < 72 ? 1 : frame < 172 ? 2 : 3;
     const badgeOpacity =
-      smootherStep(6, 20, frame) * (1 - smootherStep(230, 246, frame));
+      smootherStep(4, 18, frame) * (1 - smootherStep(242, 258, frame));
 
     return (
       <div
@@ -141,17 +141,17 @@ export const RealMediaStage: React.FC = () => {
     );
   }
 
-  // Scene 3: Editorial Multi-Photo Collage + MENGUAP MENULAR (f460 - f728)
-  if (frame >= 458 && frame < 732) {
-    const enter = smootherStep(458, 476, frame);
-    const exit = 1 - smootherStep(712, 730, frame);
+  // Scene 3: Editorial Multi-Photo Collage + MENGUAP MENULAR (f478 - f816)
+  if (frame >= 478 && frame < 816) {
+    const enter = smootherStep(478, 496, frame);
+    const exit = 1 - smootherStep(796, 814, frame);
     const opacity = enter * exit;
-    const localF = frame - 465;
+    const localF = frame - 486;
 
-    const titleY = interpolate(smootherStep(470, 492, frame), [0, 1], [28, 0]);
-    const titleAlpha = smootherStep(470, 490, frame);
-    const barProgress = smootherStep(555, 620, frame);
-    const drift = interpolate(localF, [0, 255], [0, -24], {
+    const titleY = interpolate(smootherStep(490, 512, frame), [0, 1], [28, 0]);
+    const titleAlpha = smootherStep(490, 510, frame);
+    const barProgress = smootherStep(580, 650, frame);
+    const drift = interpolate(localF, [0, 318], [0, -24], {
       extrapolateLeft: "clamp",
       extrapolateRight: "clamp",
     });
@@ -163,7 +163,7 @@ export const RealMediaStage: React.FC = () => {
         top: 290,
         w: 448,
         h: 340,
-        delay: 466,
+        delay: 486,
         pos: "50% 35%",
       },
       {
@@ -172,7 +172,7 @@ export const RealMediaStage: React.FC = () => {
         top: 256,
         w: 456,
         h: 374,
-        delay: 474,
+        delay: 494,
         pos: "46% 38%",
       },
       {
@@ -181,7 +181,7 @@ export const RealMediaStage: React.FC = () => {
         top: 662,
         w: 300,
         h: 330,
-        delay: 482,
+        delay: 502,
         pos: "42% 35%",
       },
       {
@@ -190,7 +190,7 @@ export const RealMediaStage: React.FC = () => {
         top: 662,
         w: 288,
         h: 330,
-        delay: 488,
+        delay: 508,
         pos: "42% 28%",
       },
       {
@@ -199,7 +199,7 @@ export const RealMediaStage: React.FC = () => {
         top: 662,
         w: 300,
         h: 330,
-        delay: 494,
+        delay: 514,
         pos: "58% 35%",
       },
     ];
@@ -253,7 +253,7 @@ export const RealMediaStage: React.FC = () => {
 
         {cards.map((c, idx) => {
           const cardIn = smootherStep(c.delay, c.delay + 16, frame);
-          const cardScale = interpolate(localF, [0, 255], [1.02, 1.09], {
+          const cardScale = interpolate(localF, [0, 318], [1.02, 1.09], {
             extrapolateLeft: "clamp",
             extrapolateRight: "clamp",
           });
@@ -298,7 +298,7 @@ export const RealMediaStage: React.FC = () => {
             border: "1.5px solid rgba(255, 255, 255, 0.16)",
             borderRadius: 20,
             padding: "24px 28px",
-            opacity: smootherStep(545, 565, frame),
+            opacity: smootherStep(570, 592, frame),
           }}
         >
           <div
@@ -385,15 +385,15 @@ export const RealMediaStage: React.FC = () => {
     );
   }
 
-  // Scene 4 Lead-in: Side-profile Real Photo -> Optical Gaze Tracking -> Zoom into 3D Brain (f715 - f842)
-  if (frame >= 715 && frame < 846) {
-    const enter = smootherStep(715, 730, frame);
-    const exit = 1 - smootherStep(815, 844, frame);
-    const zoom = interpolate(frame, [720, 844], [1.05, 1.38], {
+  // Scene 4 Lead-in: Side-profile Real Photo -> Optical Gaze Tracking -> Zoom into 3D Brain (f798 - f926)
+  if (frame >= 798 && frame < 928) {
+    const enter = smootherStep(798, 814, frame);
+    const exit = 1 - smootherStep(896, 926, frame);
+    const zoom = interpolate(frame, [804, 926], [1.05, 1.38], {
       extrapolateLeft: "clamp",
       extrapolateRight: "clamp",
     });
-    const scanProgress = smootherStep(736, 808, frame);
+    const scanProgress = smootherStep(818, 892, frame);
 
     return (
       <div
@@ -460,11 +460,11 @@ export const RealMediaStage: React.FC = () => {
     );
   }
 
-  // Scene 6 Lead-in: Warm Return to Real World (f1268 - f1356)
-  if (frame >= 1268 && frame < 1360) {
-    const enter = smootherStep(1268, 1286, frame);
-    const exit = 1 - smootherStep(1335, 1358, frame);
-    const scale = interpolate(frame, [1268, 1358], [1.14, 1.02], {
+  // Scene 6 Lead-in: Warm Return to Real World (f1314 - f1406)
+  if (frame >= 1314 && frame < 1408) {
+    const enter = smootherStep(1314, 1332, frame);
+    const exit = 1 - smootherStep(1382, 1406, frame);
+    const scale = interpolate(frame, [1314, 1406], [1.14, 1.02], {
       extrapolateLeft: "clamp",
       extrapolateRight: "clamp",
     });

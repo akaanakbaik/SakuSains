@@ -111,7 +111,7 @@ export const SocialBrain3D: React.FC<SocialBrain3DProps> = ({ frame }) => {
   useEffect(() => {
     const mesh = pulseMeshRef.current;
     if (!mesh) return;
-    const activeNetwork = smootherStep(910, 970, frame);
+    const activeNetwork = smootherStep(990, 1050, frame);
     for (let i = 0; i < pulseCount; i++) {
       const curve = curves[i % 3];
       const baseOffset = (i / pulseCount) * 3;
@@ -127,9 +127,9 @@ export const SocialBrain3D: React.FC<SocialBrain3DProps> = ({ frame }) => {
   }, [frame, curves, dummy]);
 
   const nodeScales = [
-    smootherStep(890, 930, frame) * (1 + 0.14 * Math.sin(frame * 0.1)),
-    smootherStep(965, 1005, frame) * (1 + 0.14 * Math.sin(frame * 0.1 + 1.8)),
-    smootherStep(1030, 1070, frame) * (1 + 0.14 * Math.sin(frame * 0.1 + 3.6)),
+    smootherStep(965, 1005, frame) * (1 + 0.14 * Math.sin(frame * 0.1)),
+    smootherStep(1038, 1078, frame) * (1 + 0.14 * Math.sin(frame * 0.1 + 1.8)),
+    smootherStep(1105, 1145, frame) * (1 + 0.14 * Math.sin(frame * 0.1 + 3.6)),
   ];
 
   const gentleHover = Math.sin(frame * 0.04) * 0.045;
@@ -209,7 +209,7 @@ export const SocialBrain3D: React.FC<SocialBrain3DProps> = ({ frame }) => {
             emissive={NODE_COLORS[i]}
             emissiveIntensity={0.45}
             transparent
-            opacity={0.72 * smootherStep(915, 975, frame)}
+            opacity={0.72 * smootherStep(995, 1055, frame)}
             depthWrite={false}
           />
         </mesh>

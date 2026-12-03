@@ -19,3 +19,4 @@ Media edukasi sains berbentuk video pendek vertikal (9:16) dalam Bahasa Indonesi
 | Video 002 | Kenapa Jantung Kita Berdetak Tanpa Disuruh? | 52.0 detik | 1080 x 1920 (30 FPS) | https://cdn.owens.my.id/fBUtenaz.mp4 |
 | Video 003 | Kenapa Kita Bisa Cegukan? | 62.0 detik | 1080 x 1920 (30 FPS) | https://cdn.owens.my.id/3ozpGyma.mp4 |
 | Video 004 | Kenapa Kita Bisa Bermimpi Saat Tidur? | 54.0 detik | 1080 x 1920 (30 FPS) | https://cdn.owens.my.id/xaq9QFet.mp4 |
+| Video 005 | Kenapa Kita Ikut Menguap Saat Melihat Orang Menguap? | 54.0 detik | 1080 x 1920 (30 FPS) | https://cdn.owens.my.id/NYgQ1q3D.mp4 |

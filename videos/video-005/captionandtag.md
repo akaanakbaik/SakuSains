@@ -26,7 +26,7 @@ Dan tenang saja, tidak ikut menguap bukan berarti kamu kurang empati.
 
 Jujur deh, setelah menonton video ini kamu ikut menguap juga nggak? Tulis di komentar!
 
-#SakuSains #SainsSehariHari #Biologi #MenguapMenular #FaktaSains #EdukasiSains #IlmuPengetahuan #OtakManusia
+#sakusains #sainsseharihari #biologi #menguapmenular #faktasains #edukasisains #ilmupengetahuan #otakmanusia
 
 ---
 
@@ -47,7 +47,7 @@ Referensi Ilmiah:
 Atribusi Foto (Wikimedia Commons):
 Juanedc (CC BY 2.0), Chris Waits (CC BY 2.0), James Brooks (CC BY 2.0), Jineshpanchal (CC BY-SA 4.0), Yusmery94 (CC BY-SA 4.0), Imad HADDAD (CC BY 2.0).
 
-#SakuSains #Shorts #Biologi #MenguapMenular #SainsIndonesia
+#sakusains #shorts #biologi #menguapmenular #sainsindonesia
 
 ---
 
@@ -57,4 +57,4 @@ Melihat orang menguap lalu langsung ikut menguap? Itu disebut menguap menular.
 
 Bukan karena ada satu tombol khusus di otak, melainkan interaksi pengamatan tindakan, perhatian sosial, dan respons emosional. Dan kalau kamu tidak ikut menguap, tenang saja, itu bukan berarti kurang empati.
 
-Kamu ikut menguap habis nonton ini? #SakuSains #FaktaSains #Biologi
+Kamu ikut menguap habis nonton ini? #sakusains #faktasains #biologi

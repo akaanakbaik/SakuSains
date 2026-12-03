@@ -31,22 +31,22 @@ export const WorldCanvas3D: React.FC = () => {
   const frame = useCurrentFrame();
 
   const isStudyRoom =
-    (frame >= 236 && frame <= 474) || (frame >= 1330 && frame <= 1560);
-  const isBrainScene = frame >= 810 && frame <= 1286;
+    (frame >= 246 && frame <= 496) || (frame >= 1380 && frame <= 1620);
+  const isBrainScene = frame >= 894 && frame <= 1334;
 
   if (!isStudyRoom && !isBrainScene) {
     return null;
   }
 
   let opacity = 1;
-  if (frame >= 236 && frame <= 474) {
+  if (frame >= 246 && frame <= 496) {
     opacity =
-      smootherStep(236, 252, frame) * (1 - smootherStep(458, 474, frame));
-  } else if (frame >= 810 && frame <= 1286) {
+      smootherStep(246, 262, frame) * (1 - smootherStep(478, 496, frame));
+  } else if (frame >= 894 && frame <= 1334) {
     opacity =
-      smootherStep(810, 838, frame) * (1 - smootherStep(1268, 1286, frame));
-  } else if (frame >= 1330) {
-    opacity = smootherStep(1330, 1354, frame);
+      smootherStep(894, 922, frame) * (1 - smootherStep(1314, 1334, frame));
+  } else if (frame >= 1380) {
+    opacity = smootherStep(1380, 1404, frame);
   }
 
   const bgColor = isStudyRoom ? PALETTE.bgWarmPaper : PALETTE.bgDarkDeep;
