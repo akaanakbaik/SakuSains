@@ -1,0 +1,17 @@
+{
+  "nodes": [
+    { "id": "research", "type": "file", "file": "videos/video-005/research.md", "x": 0, "y": 0, "width": 280, "height": 110, "color": "4" },
+    { "id": "assets", "type": "file", "file": "videos/video-005/asset-register.md", "x": 340, "y": 0, "width": 280, "height": 110, "color": "5" },
+    { "id": "script", "type": "file", "file": "videos/video-005/script.md", "x": 0, "y": 170, "width": 280, "height": 110, "color": "3" },
+    { "id": "voice", "type": "file", "file": "videos/video-005/voice.txt", "x": 340, "y": 170, "width": 280, "height": 110, "color": "6" },
+    { "id": "storyboard", "type": "file", "file": "videos/video-005/storyboard.md", "x": 0, "y": 340, "width": 280, "height": 110, "color": "2" },
+    { "id": "skills", "type": "file", "file": "videos/video-005/memory/skill-audit.md", "x": 340, "y": 340, "width": 280, "height": 110, "color": "1" }
+  ],
+  "edges": [
+    { "id": "e1", "fromNode": "research", "fromSide": "bottom", "toNode": "script", "toSide": "top" },
+    { "id": "e2", "fromNode": "script", "fromSide": "right", "toNode": "voice", "toSide": "left" },
+    { "id": "e3", "fromNode": "assets", "fromSide": "bottom", "toNode": "storyboard", "toSide": "top" },
+    { "id": "e4", "fromNode": "script", "fromSide": "bottom", "toNode": "storyboard", "toSide": "top" },
+    { "id": "e5", "fromNode": "skills", "fromSide": "left", "toNode": "storyboard", "toSide": "right" }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "shots": [
+    { "id": "S1_hook", "a": 0, "b": 240, "label": "Hook Nyata: Rantai Menguap" },
+    { "id": "S2_saku", "a": 240, "b": 465, "label": "Saku di Ruang Belajar" },
+    { "id": "S3_term", "a": 465, "b": 720, "label": "Nama Fenomena: Menguap Menular" },
+    { "id": "S4_gaze", "a": 720, "b": 945, "label": "Pengamatan Visual ke Otak" },
+    { "id": "S5_brain", "a": 945, "b": 1275, "label": "Misteri di Dalam Otak" },
+    { "id": "S6_close", "a": 1275, "b": 1560, "label": "Fakta Empati dan Penutup" }
+  ]
+}

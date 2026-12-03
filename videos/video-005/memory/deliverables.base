@@ -1,0 +1,11 @@
+filters:
+  and:
+    - 'file.folder.startsWith("videos/video-005")'
+views:
+  - type: table
+    name: "Deliverables Video 005"
+    order:
+      - file.name
+      - title
+      - status
+      - date
