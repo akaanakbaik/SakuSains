@@ -1,7 +1,7 @@
 export const FPS = 30;
 export const WIDTH = 1080;
 export const HEIGHT = 1920;
-export const TOTAL_FRAMES = 1560;
+export const TOTAL_FRAMES = 1620;
 
 export const PALETTE = {
   bgDeep: "#131A26",
@@ -34,13 +34,13 @@ export const PALETTE = {
 } as const;
 
 export const SHOTS = {
-  S1_hook: { start: 0, end: 180 },
-  S2_chills: { start: 180, end: 390 },
-  S3_saku: { start: 390, end: 585 },
-  S4_enter: { start: 585, end: 930 },
-  S5_mech: { start: 930, end: 1215 },
-  S6_evol: { start: 1215, end: 1470 },
-  S7_close: { start: 1470, end: 1560 },
+  S1_hook: { start: 0, end: 156 },
+  S2_chills: { start: 156, end: 348 },
+  S3_saku: { start: 348, end: 684 },
+  S4_enter: { start: 684, end: 852 },
+  S5_mech: { start: 852, end: 1137 },
+  S6_evol: { start: 1137, end: 1428 },
+  S7_close: { start: 1428, end: 1620 },
 } as const;
 
 export interface SubtitleCue {
@@ -52,80 +52,80 @@ export interface SubtitleCue {
 
 export const SUBTITLES: SubtitleCue[] = [
   {
-    start: 6,
-    end: 100,
+    start: 2,
+    end: 88,
     lines: ["Pernah nggak, saat udara dingin", "menyentuh kulitmu,"],
     highlight: "udara dingin",
   },
   {
-    start: 101,
-    end: 180,
+    start: 90,
+    end: 152,
     lines: ["tiba-tiba muncul", "bintil-bintil kecil?"],
     highlight: "bintil-bintil kecil",
   },
   {
-    start: 184,
-    end: 300,
+    start: 156,
+    end: 268,
     lines: ["Saat mendengar musik menyentuh,", "kamu juga merasa merinding."],
     highlight: "merinding",
   },
   {
-    start: 302,
-    end: 388,
+    start: 274,
+    end: 344,
     lines: ["Tapi, apakah keduanya", "selalu sama?"],
     highlight: "selalu sama",
   },
   {
-    start: 394,
-    end: 492,
+    start: 350,
+    end: 536,
     lines: ["Ternyata tidak selalu. Merinding emosi", "belum tentu membuat kulit berbintil."],
     highlight: "belum tentu",
   },
   {
-    start: 496,
-    end: 585,
+    start: 541,
+    end: 680,
     lines: ["Saat kulit benar-benar merinding,", "ada mekanisme di bawahnya."],
     highlight: "mekanisme",
   },
   {
-    start: 594,
-    end: 745,
+    start: 688,
+    end: 785,
     lines: ["Di dalam kulit, setiap folikel rambut", "terhubung dengan otot polos kecil"],
     highlight: "otot polos kecil",
   },
   {
-    start: 748,
-    end: 925,
+    start: 787,
+    end: 848,
     lines: ["bernama arrector pili."],
     highlight: "arrector pili",
   },
   {
-    start: 932,
-    end: 1068,
+    start: 854,
+    end: 998,
     lines: ["Saat sistem saraf simpatik aktif,", "otot arrector pili berkontraksi."],
     highlight: "saraf simpatik",
   },
   {
-    start: 1072,
-    end: 1212,
+    start: 1002,
+    end: 1132,
     lines: ["Tarikannya mengangkat rambut", "dan membentuk tonjolan kulit."],
     highlight: "mengangkat rambut",
   },
   {
-    start: 1220,
-    end: 1365,
+    start: 1138,
+    end: 1338,
     lines: ["Pada mamalia berbulu, ini menahan", "udara hangat agar tubuh tampak besar."],
     highlight: "udara hangat",
   },
   {
-    start: 1368,
-    end: 1466,
+    start: 1342,
+    end: 1424,
     lines: ["Pada manusia, efek penghangatnya", "sangat kecil."],
     highlight: "sangat kecil",
   },
   {
-    start: 1472,
-    end: 1554,
+    start: 1428,
+    end: 1598,
     lines: ["Refleks kecil ini tetap aktif otomatis", "di kulitmu tanpa pernah kamu sadari."],
     highlight: "otomatis",
   },

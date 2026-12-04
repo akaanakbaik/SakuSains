@@ -12,7 +12,7 @@ export const RemotionRoot: React.FC = () => {
       fps={FPS}
       width={WIDTH}
       height={HEIGHT}
-      defaultProps={{ audioSrc: "audio/preview-bed.mp3" }}
+      defaultProps={{ audioSrc: "audio/final-mix.mp3" }}
     />
   );
 };

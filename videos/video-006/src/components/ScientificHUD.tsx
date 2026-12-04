@@ -71,13 +71,13 @@ export const ScientificHUD: React.FC = () => {
 
   return (
     <div style={{ position: "absolute", inset: 0, pointerEvents: "none" }}>
-      {frame >= 20 && frame < 175 && (
+      {frame >= 16 && frame < 152 && (
         <div
           style={{
             position: "absolute",
             top: 120,
             left: 72,
-            opacity: smootherStep(20, 40, frame) * (1 - smootherStep(155, 175, frame)),
+            opacity: smootherStep(16, 34, frame) * (1 - smootherStep(136, 152, frame)),
             backgroundColor: "rgba(19, 26, 38, 0.82)",
             borderLeft: `6px solid ${PALETTE.iceBlue}`,
             borderRadius: 12,
@@ -94,13 +94,13 @@ export const ScientificHUD: React.FC = () => {
         </div>
       )}
 
-      {frame >= 198 && frame < 375 && (
+      {frame >= 170 && frame < 342 && (
         <div
           style={{
             position: "absolute",
             top: 120,
             left: 72,
-            opacity: smootherStep(198, 220, frame) * (1 - smootherStep(355, 375, frame)),
+            opacity: smootherStep(170, 190, frame) * (1 - smootherStep(322, 342, frame)),
             backgroundColor: "rgba(19, 26, 38, 0.82)",
             borderLeft: `6px solid ${PALETTE.amber}`,
             borderRadius: 12,
@@ -117,7 +117,7 @@ export const ScientificHUD: React.FC = () => {
         </div>
       )}
 
-      {frame >= 390 && frame < 585 && (
+      {frame >= 348 && frame < 684 && (
         <>
           <svg
             width={1080}
@@ -129,9 +129,9 @@ export const ScientificHUD: React.FC = () => {
               x={540}
               y={965}
               scale={1.42}
-              pose={frame < 495 ? "explain" : "point"}
-              expression={frame < 495 ? "curious" : "smile"}
-              gazeX={frame < 495 ? 0 : 0.25}
+              pose={frame < 540 ? "explain" : "point"}
+              expression={frame < 540 ? "curious" : "smile"}
+              gazeX={frame < 540 ? 0 : 0.25}
             />
           </svg>
           <div
@@ -140,7 +140,7 @@ export const ScientificHUD: React.FC = () => {
               top: 185,
               left: 84,
               right: 84,
-              opacity: smootherStep(405, 428, frame) * (1 - smootherStep(565, 585, frame)),
+              opacity: smootherStep(362, 385, frame) * (1 - smootherStep(662, 684, frame)),
               backgroundColor: "rgba(19, 26, 38, 0.92)",
               borderRadius: 18,
               border: `2px solid ${PALETTE.amber}`,
@@ -158,19 +158,19 @@ export const ScientificHUD: React.FC = () => {
           </div>
           <SourceCredit
             text="Sumber: PLoS ONE, 2024"
-            opacity={smootherStep(415, 435, frame) * (1 - smootherStep(565, 585, frame))}
+            opacity={smootherStep(370, 392, frame) * (1 - smootherStep(662, 684, frame))}
           />
         </>
       )}
 
-      {frame >= 585 && frame < 930 && (
+      {frame >= 684 && frame < 852 && (
         <>
           <div
             style={{
               position: "absolute",
               top: 145,
               left: 72,
-              opacity: smootherStep(595, 620, frame) * (1 - smootherStep(910, 930, frame)),
+              opacity: smootherStep(692, 712, frame) * (1 - smootherStep(836, 852, frame)),
               fontFamily: FONT_STACK,
             }}
           >
@@ -186,44 +186,44 @@ export const ScientificHUD: React.FC = () => {
             y={470}
             label="Epidermis"
             accent={PALETTE.skinWarm}
-            opacity={smootherStep(630, 655, frame) * (1 - smootherStep(910, 930, frame))}
+            opacity={smootherStep(704, 724, frame) * (1 - smootherStep(836, 852, frame))}
           />
           <AnatomyTag
             x={80}
             y={710}
             label="Dermis"
             accent={PALETTE.skinDermis}
-            opacity={smootherStep(670, 695, frame) * (1 - smootherStep(910, 930, frame))}
+            opacity={smootherStep(722, 742, frame) * (1 - smootherStep(836, 852, frame))}
           />
           <AnatomyTag
             x={640}
             y={560}
             label="Folikel Rambut"
             accent={PALETTE.textLight}
-            opacity={smootherStep(710, 735, frame) * (1 - smootherStep(910, 930, frame))}
+            opacity={smootherStep(740, 760, frame) * (1 - smootherStep(836, 852, frame))}
           />
           <AnatomyTag
             x={72}
             y={940}
             label="Otot Polos Arrector Pili"
             accent={PALETTE.muscleActive}
-            opacity={smootherStep(760, 790, frame) * (1 - smootherStep(910, 930, frame))}
+            opacity={smootherStep(768, 790, frame) * (1 - smootherStep(836, 852, frame))}
           />
           <SourceCredit
             text="Sumber: NCBI Bookshelf"
-            opacity={smootherStep(610, 635, frame) * (1 - smootherStep(910, 930, frame))}
+            opacity={smootherStep(696, 716, frame) * (1 - smootherStep(836, 852, frame))}
           />
         </>
       )}
 
-      {frame >= 930 && frame < 1215 && (
+      {frame >= 852 && frame < 1137 && (
         <>
           <div
             style={{
               position: "absolute",
               top: 140,
               left: 72,
-              opacity: smootherStep(938, 960, frame) * (1 - smootherStep(1195, 1215, frame)),
+              opacity: smootherStep(860, 880, frame) * (1 - smootherStep(1118, 1137, frame)),
               fontFamily: FONT_STACK,
             }}
           >
@@ -231,7 +231,7 @@ export const ScientificHUD: React.FC = () => {
               VISUALISASI KONSEPTUAL
             </div>
             <div style={{ color: PALETTE.textLight, fontSize: 40, fontWeight: 800, marginTop: 4 }}>
-              {frame < 1045 ? "1. Sinyal Saraf Simpatik" : "2. Kontraksi Arrector Pili"}
+              {frame < 965 ? "1. Sinyal Saraf Simpatik" : "2. Kontraksi Arrector Pili"}
             </div>
           </div>
 
@@ -240,7 +240,7 @@ export const ScientificHUD: React.FC = () => {
               position: "absolute",
               top: 280,
               left: 72,
-              opacity: smootherStep(955, 980, frame) * (1 - smootherStep(1195, 1215, frame)),
+              opacity: smootherStep(872, 895, frame) * (1 - smootherStep(1118, 1137, frame)),
               display: "flex",
               gap: 14,
               fontFamily: FONT_STACK,
@@ -252,8 +252,8 @@ export const ScientificHUD: React.FC = () => {
                 borderRadius: 10,
                 fontSize: 24,
                 fontWeight: 700,
-                backgroundColor: frame < 1060 ? PALETTE.amber : "rgba(19, 26, 38, 0.72)",
-                color: frame < 1060 ? "#131A26" : PALETTE.textMuted,
+                backgroundColor: frame < 972 ? PALETTE.amber : "rgba(19, 26, 38, 0.72)",
+                color: frame < 972 ? "#131A26" : PALETTE.textMuted,
                 border: "1px solid rgba(248, 250, 252, 0.2)",
               }}
             >
@@ -265,7 +265,7 @@ export const ScientificHUD: React.FC = () => {
                 borderRadius: 10,
                 fontSize: 24,
                 fontWeight: 700,
-                backgroundColor: frame >= 1060 ? PALETTE.muscleActive : "rgba(19, 26, 38, 0.72)",
+                backgroundColor: frame >= 972 ? PALETTE.muscleActive : "rgba(19, 26, 38, 0.72)",
                 color: PALETTE.textLight,
                 border: "1px solid rgba(248, 250, 252, 0.2)",
               }}
@@ -279,25 +279,25 @@ export const ScientificHUD: React.FC = () => {
             y={940}
             label="Saraf Simpatik (Konseptual)"
             accent={PALETTE.amber}
-            opacity={smootherStep(965, 990, frame) * (1 - smootherStep(1195, 1215, frame))}
+            opacity={smootherStep(876, 898, frame) * (1 - smootherStep(1118, 1137, frame))}
           />
           <AnatomyTag
             x={575}
             y={470}
             label="Tonjolan Kulit"
             accent={PALETTE.skinWarm}
-            opacity={smootherStep(1085, 1110, frame) * (1 - smootherStep(1195, 1215, frame))}
+            opacity={smootherStep(1002, 1026, frame) * (1 - smootherStep(1118, 1137, frame))}
           />
           <SourceCredit
             text="Sumber: NCBI Bookshelf"
-            opacity={smootherStep(940, 960, frame) * (1 - smootherStep(1195, 1215, frame))}
+            opacity={smootherStep(860, 880, frame) * (1 - smootherStep(1118, 1137, frame))}
           />
         </>
       )}
 
-      {frame >= 1215 && frame < 1470 && (
+      {frame >= 1137 && frame < 1428 && (
         <>
-          {frame >= 1335 && (
+          {frame >= 1290 && (
             <div
               style={{
                 position: "absolute",
@@ -306,7 +306,7 @@ export const ScientificHUD: React.FC = () => {
                 right: 64,
                 display: "flex",
                 justifyContent: "space-between",
-                opacity: smootherStep(1345, 1368, frame) * (1 - smootherStep(1450, 1470, frame)),
+                opacity: smootherStep(1300, 1320, frame) * (1 - smootherStep(1408, 1428, frame)),
                 fontFamily: FONT_STACK,
               }}
             >
@@ -342,12 +342,12 @@ export const ScientificHUD: React.FC = () => {
           )}
           <SourceCredit
             text="Sumber: Int. J. Psychophysiol., 2022"
-            opacity={smootherStep(1235, 1255, frame) * (1 - smootherStep(1450, 1470, frame))}
+            opacity={smootherStep(1152, 1172, frame) * (1 - smootherStep(1408, 1428, frame))}
           />
         </>
       )}
 
-      {frame >= 1470 && (
+      {frame >= 1428 && (
         <>
           <svg
             width={1080}
@@ -370,7 +370,7 @@ export const ScientificHUD: React.FC = () => {
               top: 190,
               left: 84,
               right: 84,
-              opacity: smootherStep(1480, 1502, frame),
+              opacity: smootherStep(1440, 1462, frame),
               backgroundColor: "rgba(19, 26, 38, 0.92)",
               borderRadius: 18,
               border: `2px solid ${PALETTE.amber}`,

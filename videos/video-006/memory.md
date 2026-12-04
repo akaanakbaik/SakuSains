@@ -7,7 +7,7 @@ tags:
   - memory
 aliases:
   - Memory Video 006
-status: preview-verified-awaiting-narration
+status: final-published
 ---
 
 # Memory Produksi Video 006: Kenapa Kita Bisa Merinding?

@@ -10,10 +10,10 @@ interface SkinAnatomy3DProps {
 export const SkinAnatomy3D: React.FC<SkinAnatomy3DProps> = ({ visible }) => {
   const frame = useCurrentFrame();
 
-  const signalProgress = smootherStep(965, 1055, frame);
-  const anticipation = -0.04 * Math.sin(smootherStep(1015, 1042, frame) * Math.PI);
-  const rawContract = smootherStep(1038, 1138, frame);
-  const settle = Math.sin(smootherStep(1130, 1175, frame) * Math.PI) * 0.035;
+  const signalProgress = smootherStep(868, 965, frame);
+  const anticipation = -0.04 * Math.sin(smootherStep(928, 955, frame) * Math.PI);
+  const rawContract = smootherStep(952, 1052, frame);
+  const settle = Math.sin(smootherStep(1044, 1090, frame) * Math.PI) * 0.035;
   const contraction = clamp(rawContract + anticipation + settle, 0, 1.03);
 
   const hairAngleDeg = lerp(42, 78, clamp(contraction, 0, 1));
@@ -125,7 +125,7 @@ export const SkinAnatomy3D: React.FC<SkinAnatomy3DProps> = ({ visible }) => {
   }, []);
 
   const pulseDots = useMemo(() => {
-    if (signalProgress <= 0.01 || frame < 955 || frame > 1180) {
+    if (signalProgress <= 0.01 || frame < 860 || frame > 1100) {
       return [];
     }
     const items: THREE.Vector3[] = [];

@@ -9,7 +9,7 @@ interface MammalFur3DProps {
 
 export const MammalFur3D: React.FC<MammalFur3DProps> = ({ visible }) => {
   const frame = useCurrentFrame();
-  const puff = smootherStep(1348, 1408, frame);
+  const puff = smootherStep(1300, 1362, frame);
   const breeze = Math.sin(frame * 0.11) * 0.045;
 
   const mammalFibers = useMemo(() => {

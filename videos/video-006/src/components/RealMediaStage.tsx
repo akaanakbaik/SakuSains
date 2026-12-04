@@ -5,10 +5,10 @@ import { PALETTE, lerp, smootherStep } from "../timeline";
 export const RealMediaStage: React.FC = () => {
   const frame = useCurrentFrame();
 
-  if (frame < 180) {
-    const t1 = smootherStep(0, 105, frame);
-    const blend = smootherStep(92, 122, frame);
-    const t2 = smootherStep(95, 180, frame);
+  if (frame < 156) {
+    const t1 = smootherStep(0, 92, frame);
+    const blend = smootherStep(80, 108, frame);
+    const t2 = smootherStep(82, 156, frame);
     return (
       <div style={{ position: "absolute", inset: 0, backgroundColor: PALETTE.bgDeep, overflow: "hidden" }}>
         <div
@@ -48,11 +48,11 @@ export const RealMediaStage: React.FC = () => {
     );
   }
 
-  if (frame >= 180 && frame < 390) {
-    const localF = frame - 180;
-    const matchCut = smootherStep(132, 156, localF);
-    const tVid = smootherStep(0, 150, localF);
-    const tSkin = smootherStep(132, 210, localF);
+  if (frame >= 156 && frame < 348) {
+    const localF = frame - 156;
+    const matchCut = smootherStep(112, 134, localF);
+    const tVid = smootherStep(0, 130, localF);
+    const tSkin = smootherStep(112, 192, localF);
     return (
       <div style={{ position: "absolute", inset: 0, backgroundColor: PALETTE.bgDeep, overflow: "hidden" }}>
         <div
@@ -63,7 +63,7 @@ export const RealMediaStage: React.FC = () => {
             transform: `scale(${lerp(1.02, 1.12, tVid)})`,
           }}
         >
-          <Sequence from={180} durationInFrames={170}>
+          <Sequence from={156} durationInFrames={150}>
             <OffthreadVideo
               src={staticFile("media/music_woman_headphones.mp4")}
               muted
@@ -95,10 +95,10 @@ export const RealMediaStage: React.FC = () => {
     );
   }
 
-  if (frame >= 1215 && frame < 1335) {
-    const localF = frame - 1215;
-    const tFox = smootherStep(0, 120, localF);
-    const blendPhoto = smootherStep(74, 96, localF);
+  if (frame >= 1137 && frame < 1290) {
+    const localF = frame - 1137;
+    const tFox = smootherStep(0, 153, localF);
+    const blendPhoto = smootherStep(92, 118, localF);
     return (
       <div style={{ position: "absolute", inset: 0, backgroundColor: PALETTE.bgDeep, overflow: "hidden" }}>
         <div
@@ -109,7 +109,7 @@ export const RealMediaStage: React.FC = () => {
             transform: `scale(${lerp(1.05, 1.15, tFox)})`,
           }}
         >
-          <Sequence from={1215} durationInFrames={120}>
+          <Sequence from={1137} durationInFrames={153}>
             <OffthreadVideo
               src={staticFile("media/mammal_arctic_fox_cold.mp4")}
               muted

@@ -32,9 +32,9 @@ const CameraController: React.FC = () => {
 export const WorldCanvas3D: React.FC = () => {
   const frame = useCurrentFrame();
 
-  const showStudio = (frame >= 390 && frame < 585) || frame >= 1470;
-  const showSkin = frame >= 585 && frame < 1215;
-  const showFur = frame >= 1335 && frame < 1470;
+  const showStudio = (frame >= 348 && frame < 684) || frame >= 1428;
+  const showSkin = frame >= 684 && frame < 1137;
+  const showFur = frame >= 1290 && frame < 1428;
 
   if (!showStudio && !showSkin && !showFur) {
     return null;

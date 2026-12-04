@@ -7,14 +7,15 @@ tags:
   - audio-cues
 aliases:
   - Audio Cues Video 006
-status: preview-bed-ready-awaiting-narration
+status: final-mixed-verified
 ---
 
 # Audio Cue Sheet — Video 006
 
 - **Title:** Kenapa Kita Bisa Merinding? (*Respons Kecil yang Tersembunyi di Kulit*)
-- **Target Duration:** `52.0 detik` (`50–55 detik`)
-- **Narration File:** `public/audio/narration.mp3` (**Pending** — dibuat manual oleh pemilik proyek via ElevenLabs V4 dari `videos/video-006/voice.txt`)
+- **Target Duration:** `54.0 detik` (`50–55 detik`)
+- **Narration File:** `public/audio/narration.mp3` (**Approved** — ElevenLabs V4 `53.394s`, terverifikasi dengar langsung)
+- **Final Master File:** `public/audio/final-mix.mp3` (**Approved** — `-16.4 LUFS`, `LRA 3.2 LU`, `Peak -1.7 dBFS`, `48 kHz Stereo`)
 - **Music Direction:** Hangat, dokumenter sains modern, minim perkusi agresif, *emotional swell* lembut pada Scene 2 lalu mereda tenang di bawah narasi
 - **Overall Sound Character:** Natural, intim, terukur, tanpa efek sci-fi berlebihan; sinyal simpatik dan kontraksi mikro diperlakukan sebagai **sound design ilustratif non-diegetik**, bukan rekaman suara biologis literal
 
