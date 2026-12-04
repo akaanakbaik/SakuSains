@@ -8,7 +8,10 @@ Media edukasi sains berbentuk video pendek vertikal (9:16) dalam Bahasa Indonesi
 
 - [Brand.md](Brand.md) - Identitas dan pedoman brand
 - [Saku.md](Saku.md) - Spesifikasi desain karakter resmi Saku
+- [ALUR.md](ALUR.md) - Alur cerita wajib, kalimat penutup tagline terucap, standar SFX terdengar jelas, dan ciri khas SakuSains (audit Video 001–006)
 - [production-guide.md](production-guide.md) - Panduan alur produksi video, standar subtitle, dan publikasi
+- [EFFECTSOUND.md](EFFECTSOUND.md) - Standar global sound design dan mixing audio
+- [SKILL.md](SKILL.md) - Standar global skill stack dan media sourcing API
 - [chac/README.md](chac/README.md) - Referensi visual karakter utama Saku
 
 ## Daftar Video Final (CDN)
