@@ -1,0 +1,7 @@
+node_modules/
+.remotion/
+qa/
+output/preview-*.mp4
+*.log
+.env
+.env.*
