@@ -1,0 +1,66 @@
+{
+  "nodes": [
+    {
+      "id": "research",
+      "type": "file",
+      "file": "videos/video-007/research.md",
+      "x": -360,
+      "y": -200,
+      "width": 300,
+      "height": 140
+    },
+    {
+      "id": "storyboard",
+      "type": "file",
+      "file": "videos/video-007/storyboard.md",
+      "x": 0,
+      "y": -200,
+      "width": 300,
+      "height": 140
+    },
+    {
+      "id": "camera",
+      "type": "file",
+      "file": "videos/video-007/camera-plan.md",
+      "x": 360,
+      "y": -200,
+      "width": 300,
+      "height": 140
+    },
+    {
+      "id": "audio",
+      "type": "file",
+      "file": "videos/video-007/audio-cues.md",
+      "x": -180,
+      "y": 20,
+      "width": 300,
+      "height": 140
+    },
+    {
+      "id": "assets",
+      "type": "file",
+      "file": "videos/video-007/asset-register.md",
+      "x": 180,
+      "y": 20,
+      "width": 300,
+      "height": 140
+    },
+    {
+      "id": "qa",
+      "type": "file",
+      "file": "videos/video-007/qa-report.md",
+      "x": 0,
+      "y": 240,
+      "width": 320,
+      "height": 140
+    }
+  ],
+  "edges": [
+    { "id": "e1", "fromNode": "research", "toNode": "storyboard" },
+    { "id": "e2", "fromNode": "storyboard", "toNode": "camera" },
+    { "id": "e3", "fromNode": "storyboard", "toNode": "audio" },
+    { "id": "e4", "fromNode": "audio", "toNode": "assets" },
+    { "id": "e5", "fromNode": "camera", "toNode": "qa" },
+    { "id": "e6", "fromNode": "assets", "toNode": "qa" }
+  ]
+}
