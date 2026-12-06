@@ -7,7 +7,7 @@ tags:
   - memory
 aliases:
   - Memory Video 007
-status: preview-qa-active
+status: final-published
 ---
 
 # Memory Produksi Video 007: Kenapa Makanan Terasa Hambar Saat Hidung Tersumbat?

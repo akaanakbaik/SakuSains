@@ -1,9 +1,11 @@
-[
-  { "id": "S1_Hook_Food_And_Congestion", "a": 0, "b": 225 },
-  { "id": "S2_Saku_Flavor_Intro", "a": 225, "b": 345 },
-  { "id": "S3_Tongue_3D_Five_Tastes", "a": 345, "b": 555 },
-  { "id": "S4_Retronasal_3D_Pathway", "a": 555, "b": 885 },
-  { "id": "S5_Brain_3D_OFC_Integration", "a": 885, "b": 1125 },
-  { "id": "S6_Normal_Vs_Congested_Compare", "a": 1125, "b": 1440 },
-  { "id": "S7_Saku_Closing_Tagline", "a": 1440, "b": 1575 }
-]
+{
+  "shots": [
+    { "id": "S1_Hook_Food_And_Congestion", "a": 0, "b": 264 },
+    { "id": "S2_Saku_Flavor_Intro", "a": 264, "b": 368 },
+    { "id": "S3_Tongue_3D_Five_Tastes", "a": 368, "b": 596 },
+    { "id": "S4_Retronasal_3D_Pathway", "a": 596, "b": 905 },
+    { "id": "S5_Brain_3D_OFC_Integration", "a": 905, "b": 1086 },
+    { "id": "S6_Normal_Vs_Congested_Compare", "a": 1086, "b": 1438 },
+    { "id": "S7_Saku_Closing_Tagline", "a": 1438, "b": 1560 }
+  ]
+}

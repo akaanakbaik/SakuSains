@@ -24,3 +24,4 @@ Media edukasi sains berbentuk video pendek vertikal (9:16) dalam Bahasa Indonesi
 | Video 004 | Kenapa Kita Bisa Bermimpi Saat Tidur? | 54.0 detik | 1080 x 1920 (30 FPS) | https://cdn.owens.my.id/xaq9QFet.mp4 |
 | Video 005 | Kenapa Kita Ikut Menguap Saat Melihat Orang Menguap? | 54.0 detik | 1080 x 1920 (30 FPS) | https://cdn.owens.my.id/NYgQ1q3D.mp4 |
 | Video 006 | Kenapa Kita Bisa Merinding? | 54.0 detik | 1080 x 1920 (30 FPS) | https://cdn.owens.my.id/2GZ7THuY.mp4 |
+| Video 007 | Kenapa Makanan Terasa Hambar Saat Hidung Tersumbat? | 52.0 detik | 1080 x 1920 (30 FPS) | https://cdn.owens.my.id/b194a56q.mp4 |

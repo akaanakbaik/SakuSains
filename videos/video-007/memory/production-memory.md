@@ -8,10 +8,15 @@ tags:
   - production
 aliases:
   - Production Memory 007
-status: preview-rendering
+status: final-published
 ---
 
 # Production Memory: Video 007 (Kenapa Makanan Terasa Hambar Saat Hidung Tersumbat?)
+
+## 0. Status Final, Audio Mastering & CDN (SELESAI)
+- **Narasi ElevenLabs V4:** `ElevenLabs_2026-12-06T13_27_57_Afri - Young Social Media Creator_pvc_s50_sim75_v4.mp3` (`51.148s`) diringkas ke `public/audio/narration.mp3` dan diverifikasi dengar langsung (nol tag `[...]` terbaca, tagline penutup wajib terucap jernih).
+- **Final Mix:** `public/audio/final-mix.mp3` (`-16.1 LUFS`, `LRA 3.4 LU`, `Peak -1.4 dBFS`, `48 kHz Stereo`) dengan 7 lapisan Freesound (`CC0` & `CC BY`) pada level terdengar jelas sesuai `ALUR.md`.
+- **Final Render & QA:** `output/kenapa-makanan-hambar-007.mp4` (`20.8 MB`, `1080×1920`, `30 FPS`, `1560 frames`, `52.000s`, `H.264 High L4.0`, `CRF 16`, `yuv420p`, `BT.709`, `AAC LC 48 kHz Stereo`), lolos `short_qa.py` (`0` black, `0` white, `0` frozen `>= 12f`), dan terunggah ke Owens CDN: **https://cdn.owens.my.id/b194a56q.mp4**.
 
 ## 1. Keputusan Kreatif & Teknis Kunci
 - **Kepatuhan Penuh `ALUR.md`:** Memperbaiki dua temuan audit Video 005–006 dengan (a) memasukkan kalimat penutup wajib terucap `[cheerfully] SakuSains. Kenali Dunia, Pahami Sains!` di akhir `voice.txt`, dan (b) menaikkan level SFX aksi/foley Freesound ke `-6` s.d. `-10 dB` sebelum `loudnorm` agar benar-benar terdengar jelas di speaker ponsel.

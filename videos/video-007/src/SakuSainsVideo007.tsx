@@ -114,7 +114,7 @@ export const SakuSainsVideo007: React.FC = () => {
       <ScientificHUD />
       <SubtitleBar />
 
-      <Audio src={staticFile("audio/preview-mix.mp3")} volume={1} />
+      <Audio src={staticFile("audio/final-mix.mp3")} volume={1} />
     </div>
   );
 };

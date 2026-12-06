@@ -1,9 +1,9 @@
 # SakuSains Video 007: Kenapa Makanan Terasa Hambar Saat Hidung Tersumbat?
 
 - **Topik:** Kenapa Makanan Terasa Hambar Saat Hidung Tersumbat?
-- **Format:** Vertical 9:16 (`1080 × 1920`, `30 FPS`, `52.5 detik`, `1575 frames`)
+- **Format:** Vertical 9:16 (`1080 × 1920`, `30 FPS`, `52.0 detik`, `1560 frames`)
 - **Stack:** Remotion `4.0.240` + React `18.3.1` + Three.js `0.169.0` + `@react-three/fiber` `8.17.10` + Real Footage Pixabay + Licensed SFX Freesound API v2
-- **Status Narasi ElevenLabs V4:** `voice.txt` final sudah diunggah ke GitHub (menunggu `public/audio/narration.mp3` dari pemilik proyek untuk mastering final & render final).
+- **Status Final:** **LOLOS QA PENUH & TERUNGGAH KE OWENS CDN** -> **https://cdn.owens.my.id/b194a56q.mp4** (`20.8 MB`, `H.264 High L4.0`, `CRF 16`, `yuv420p`, `BT.709`, `AAC LC 48 kHz Stereo`, `-16.1 LUFS`, `Peak -1.4 dBFS`)
 
 ## Dokumen Produksi
 - [research.md](research.md) - Riset ilmiah primer (NIDCD/NIH, NCBI Bookshelf, Shepherd *Nature* 2006, Small & Prescott 2005)

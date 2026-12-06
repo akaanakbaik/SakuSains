@@ -7,15 +7,15 @@ tags:
   - audio-cues
 aliases:
   - Audio Cues Video 007
-status: preview-bed-ready
+status: final-mixed-verified
 ---
 
 # Audio Cue Sheet — SakuSains Video 007
 
 - **Title:** Kenapa Makanan Terasa Hambar Saat Hidung Tersumbat?
-- **Target Duration:** `52.5 detik` (`1575 frames` @ `30 FPS`, dalam target `50–55 detik`)
-- **Narration File:** Pending (`public/audio/narration.mp3` — menunggu unggahan manual ElevenLabs V4 dari `videos/video-007/voice.txt`)
-- **Preview Audio Bed:** `public/audio/preview-mix.mp3` (seluruh 7 aset Freesound terintegrasi & terukur)
+- **Final Duration:** `52.0 detik` (`1560 frames` @ `30 FPS`, dalam target `50–55 detik`)
+- **Narration File:** `public/audio/narration.mp3` (**Approved** — ElevenLabs V4 `51.148s`, terverifikasi dengar langsung)
+- **Final Master File:** `public/audio/final-mix.mp3` (**Approved** — `-16.1 LUFS`, `LRA 3.4 LU`, `Peak -1.4 dBFS`, `48 kHz Stereo`, terverifikasi dengar langsung)
 - **Music Direction:** Piano dokumenter hangat, tenang, mendukung rasa penasaran tanpa menutupi narasi
 - **Standar Level `ALUR.md`:** SFX aksi, foley, dan transisi di-mix pada **`-8 dB` hingga `-12 dB`** relatif terhadap narasi agar **benar-benar terdengar jelas di speaker ponsel** (memperbaiki level terlalu pelan di Video 006). Aksen aktivasi saraf/molekul ditegaskan sebagai **sound design ilustratif non-diegetik**.
 
