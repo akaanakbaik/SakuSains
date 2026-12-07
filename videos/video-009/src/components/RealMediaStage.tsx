@@ -6,7 +6,7 @@ export const RealMediaStage: React.FC = () => {
   const frame = useCurrentFrame();
 
   if (frame < SCENES.s1End + 8) {
-    const splitFrame = 114;
+    const splitFrame = 136;
     const isPartA = frame < splitFrame + 12;
     const isPartB = frame >= splitFrame - 12;
 
@@ -72,14 +72,14 @@ export const RealMediaStage: React.FC = () => {
     );
   }
 
-  if (frame >= SCENES.s5Start - 8 && frame < 1418) {
+  if (frame >= SCENES.s5Start - 8 && frame < 1456) {
     const fadeIn = smootherStep((frame - (SCENES.s5Start - 8)) / 14);
-    const fadeOut = smootherStep((1418 - frame) / 16);
+    const fadeOut = smootherStep((1456 - frame) / 14);
     const opacity = Math.min(fadeIn, fadeOut);
     const scale = lerp(
       1.14,
       1.04,
-      smootherStep((frame - SCENES.s5Start) / (1418 - SCENES.s5Start))
+      smootherStep((frame - SCENES.s5Start) / (1456 - SCENES.s5Start))
     );
 
     return (

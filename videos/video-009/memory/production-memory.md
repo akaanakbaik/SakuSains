@@ -8,20 +8,17 @@ tags:
   - production
 aliases:
   - Production Memory 009
-status: preview-ready-awaiting-narration
+status: final-qa-passed
 ---
 
 # Production Memory: Video 009 (Kenapa Luka Bisa Sembuh Sendiri?)
 
-## 1. Status Produksi Saat Ini (Tahap Pra-Narasi Selesai Penuh)
-- **Riset Ilmiah & Visual:** Selesai penuh berbasis StatPearls / NCBI Bookshelf & NEJM (4 fase: Hemostasis, Inflamasi, Proliferasi, Remodeling; pembedaan jelas sumbat trombosit vs jaring fibrin; neutrofil & makrofag; keropeng sebagai pelindung sementara bukan kulit baru).
-- **Script & Voiceover:** `voice.txt` (`118 kata`, 3 tag ElevenLabs V4 selektif, nol em-dash, diakhiri kalimat wajib `[cheerfully] SakuSains. Kenali Dunia, Pahami Sains!`) siap disalin ke ElevenLabs V4 Web UI.
-- **Hybrid Real Media x 2D x 3D:** 2 real video + 1 real foto Pixabay terverifikasi visual (nol footage AI), 7 lapisan audio berlisensi Freesound (`CC0` & `CC BY`) terakit dalam `public/audio/preview-mix.mp3`, 3 modul anatomi 3D deterministik berkesinambungan (`SkinLayersBase`, `Hemostasis3D`, `Inflammation3D`, `Proliferation3D`), dan maskot 2D resmi Saku (`100% Saku.md`, tanpa `flipX`).
-- **Status Menunggu:** Menunggu unggahan file MP3 narasi ElevenLabs V4 dari pemilik proyek ke `assets/audio/source/narration-original.mp3` & `public/audio/narration.mp3` sebelum menjalankan sinkronisasi timing final, mixing final (`final-mix.mp3`), render final `output/kenapa-luka-sembuh-009.mp4`, dan unggah CDN.
+## 1. Status Final, Audio Mastering & QA (SELESAI)
+- **Narasi ElevenLabs V4:** `51.409s` dipertahankan utuh di `assets/audio/source/narration-original.mp3`, disalin ke `public/audio/narration.mp3`, disegmentasi ke `narration-segments.json` (`13` segmen frasa aktual), dan diaudit dengar langsung.
+- **Final Mix:** `public/audio/final-mix.mp3` (`52.536s`, `48 kHz Stereo`, **`-16.1 LUFS`**, `LRA 2.4 LU`, **Peak `-1.7 dBFS`**) dengan 7 lapisan Freesound (`CC0` & `CC BY`) pada level terdengar jelas sesuai `ALUR.md` dan telah diaudit dengar langsung.
+- **Final Render & QA:** `output/kenapa-luka-sembuh-009.mp4` (`21.4 MB`, `1080×1920`, `30 FPS`, `1575 frames`, `52.500s`, `H.264 High L4.0`, `CRF 16`, `yuv420p`, `BT.709`, `+faststart`, `AAC LC 48 kHz Stereo`), lolos penuh `short_qa.py` (`0` black, `0` white, `0` frozen `>= 12f`, `mean motion diff 1.27`), serta inspeksi visual contact sheets dan 6 still.
 
-## 2. Langkah Final Setelah `narration.mp3` Tersedia
-1. Simpan MP3 asli ke `assets/audio/source/narration-original.mp3` (jangan ubah sumber asli).
-2. Jalankan `ffprobe`, `silencedetect`, audit dengar langsung, dan hasilkan `narration-clean.wav`, `narration-segments.json`, `narration-edited.wav`.
-3. Kalibrasi `SCENES`, `SUBTITLES`, `shots.json`, serta timestamp SFX ke jeda bicara aktual.
-4. Master `public/audio/final-mix.mp3` (`-16.0 LUFS`, `Peak <= -1.0 dBTP`, SFX aksi `-8` s.d. `-12 dB`) dan arahkan `<Audio>` di `SakuSainsVideo009.tsx` ke `audio/final-mix.mp3`.
-5. Render final `output/kenapa-luka-sembuh-009.mp4`, jalankan `short_qa.py` + `ffprobe` + inspeksi visual, lalu perbarui `README.md` root.
+## 2. Keputusan Ilmiah & Kreatif Kunci
+- **Akurasi Ilmiah Primer:** Merujuk StatPearls / NCBI Bookshelf & NEJM untuk 4 fase penyembuhan luka (Hemostasis, Inflamasi, Proliferasi, Remodeling), membedakan sumbat trombosit awal vs jaring fibrin, menampilkan neutrofil & makrofag, dan menegaskan keropeng adalah pelindung sementara bukan kulit baru.
+- **Kepatuhan Penuh `ALUR.md`:** `voice.txt` (`118 kata`, 3 tag V4 selektif, nol em-dash) ditutup pertanyaan diskusi alami + kalimat penutup wajib terucap `[cheerfully] SakuSains. Kenali Dunia, Pahami Sains!`.
+- **Hybrid Real Media × 2D × 3D:** 2 real video + 1 real foto Pixabay terverifikasi visual, 4 modul 3D deterministik berkesinambungan (`SkinLayersBase`, `Hemostasis3D`, `Inflammation3D`, `Proliferation3D`), dan maskot 2D resmi Saku (`100% Saku.md`, tanpa `flipX`).

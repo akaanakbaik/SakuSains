@@ -1,0 +1,24 @@
+{
+  "source": "assets/audio/source/narration-original.mp3",
+  "working_copy": "public/audio/narration.mp3",
+  "duration_original_sec": 51.409,
+  "lead_in_offset_sec": 0.30,
+  "final_timeline_sec": 52.50,
+  "fps": 30,
+  "total_frames": 1575,
+  "segments": [
+    { "id": "seg_01", "scene": "S1a", "orig_start": 0.00, "orig_end": 3.99, "final_start": 0.30, "final_end": 4.29, "text": "Pernah sadar nggak? Saat jarimu tergores kecil, darah memang keluar." },
+    { "id": "seg_02", "scene": "S1b", "orig_start": 4.35, "orig_end": 8.84, "final_start": 4.65, "final_end": 9.14, "text": "Tapi tak lama kemudian, perdarahannya berhenti. Bagaimana kulit kita memperbaikinya?" },
+    { "id": "seg_03", "scene": "S2", "orig_start": 9.21, "orig_end": 12.05, "final_start": 9.51, "final_end": 12.35, "text": "Tubuh punya sistem perbaikan alami yang bekerja bertahap." },
+    { "id": "seg_04", "scene": "S2", "orig_start": 12.35, "orig_end": 16.70, "final_start": 12.65, "final_end": 17.00, "text": "Pertama, pembuluh darah menyempit. Trombosit berkumpul membentuk sumbat awal," },
+    { "id": "seg_05", "scene": "S2", "orig_start": 16.91, "orig_end": 20.20, "final_start": 17.21, "final_end": 20.50, "text": "lalu jaring fibrin menguncinya menjadi bekuan darah yang kuat." },
+    { "id": "seg_06", "scene": "S3", "orig_start": 20.49, "orig_end": 26.15, "final_start": 20.79, "final_end": 26.45, "text": "Selanjutnya, sel imun seperti neutrofil dan makrofag datang membersihkan bakteri serta jaringan rusak." },
+    { "id": "seg_07", "scene": "S3", "orig_start": 26.41, "orig_end": 31.43, "final_start": 26.71, "final_end": 31.73, "text": "Di permukaan, darah mengering membentuk keropeng sebagai pelindung sementara, bukan kulit baru." },
+    { "id": "seg_08", "scene": "S4", "orig_start": 31.70, "orig_end": 35.89, "final_start": 32.00, "final_end": 36.19, "text": "Di bawah keropeng, fibroblas memproduksi kolagen, pembuluh darah baru tumbuh," },
+    { "id": "seg_09", "scene": "S4", "orig_start": 36.09, "orig_end": 38.74, "final_start": 36.39, "final_end": 39.04, "text": "dan sel kulit keratinosit menutup permukaan luka." },
+    { "id": "seg_10", "scene": "S4", "orig_start": 38.98, "orig_end": 41.67, "final_start": 39.28, "final_end": 41.97, "text": "Jaringan baru ini lalu ditata ulang agar makin kuat," },
+    { "id": "seg_11", "scene": "S4", "orig_start": 41.97, "orig_end": 45.13, "final_start": 42.27, "final_end": 45.43, "text": "meski kecepatan sembuhnya berbeda tergantung kedalaman luka." },
+    { "id": "seg_12", "scene": "S5a", "orig_start": 45.39, "orig_end": 47.99, "final_start": 45.69, "final_end": 48.29, "text": "Pernah punya bekas luka yang ceritanya paling kamu ingat?" },
+    { "id": "seg_13", "scene": "S5b", "orig_start": 48.25, "orig_end": 51.11, "final_start": 48.55, "final_end": 51.41, "text": "SakuSains. Kenali Dunia, Pahami Sains!" }
+  ]
+}

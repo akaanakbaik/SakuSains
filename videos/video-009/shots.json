@@ -1,32 +1,36 @@
-[
-  {
-    "id": "S1_Hook_RealFootage",
-    "start": 0,
-    "end": 225,
-    "description": "Cold open real footage hand flipping paper and rinsing hand under water with micro focus cue"
-  },
-  {
-    "id": "S2_Hemostasis_3D",
-    "start": 225,
-    "end": 555,
-    "description": "3D skin cutaway vasoconstriction, biconcave erythrocytes, platelet plug, and fibrin mesh"
-  },
-  {
-    "id": "S3_Inflammation_Scab_3D",
-    "start": 555,
-    "end": 885,
-    "description": "3D neutrophils and macrophages clearing bacteria/debris beneath protective dried blood scab"
-  },
-  {
-    "id": "S4_Proliferation_Remodeling_3D",
-    "start": 885,
-    "end": 1290,
-    "description": "3D fibroblasts weaving collagen, sprouting new capillaries, keratinocytes closing epidermis"
-  },
-  {
-    "id": "S5_Payoff_HealedSkin_Saku",
-    "start": 1290,
-    "end": 1560,
-    "description": "Real healthy hands photo transitioning to Saku mascot warm closing and spoken tagline"
-  }
-]
+{
+  "fps": 30,
+  "total_frames": 1575,
+  "shots": [
+    {
+      "id": "S1_Hook_RealFootage",
+      "a": 0,
+      "b": 279,
+      "description": "Cold open real footage hand flipping paper and rinsing hand under water"
+    },
+    {
+      "id": "S2_Hemostasis_3D",
+      "a": 279,
+      "b": 621,
+      "description": "3D skin cutaway vasoconstriction, biconcave erythrocytes, platelet plug, and fibrin mesh"
+    },
+    {
+      "id": "S3_Inflammation_Scab_3D",
+      "a": 621,
+      "b": 957,
+      "description": "3D neutrophils and macrophages clearing bacteria/debris beneath protective dried blood scab"
+    },
+    {
+      "id": "S4_Proliferation_Remodeling_3D",
+      "a": 957,
+      "b": 1368,
+      "description": "3D fibroblasts weaving collagen, sprouting new capillaries, keratinocytes closing epidermis"
+    },
+    {
+      "id": "S5_Payoff_HealedSkin_Saku",
+      "a": 1368,
+      "b": 1575,
+      "description": "Real healthy hands photo transitioning to Saku mascot warm closing and spoken tagline"
+    }
+  ]
+}

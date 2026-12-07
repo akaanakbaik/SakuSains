@@ -14,7 +14,7 @@ export const ScientificHUD: React.FC = () => {
   const frame = useCurrentFrame();
 
   const is3D = frame >= SCENES.s2Start && frame < SCENES.s5Start;
-  const isClosingCard = frame >= 1410;
+  const isClosingCard = frame >= 1450;
 
   let phase: PhaseMeta | null = null;
   let phaseFade = 0;
@@ -182,7 +182,7 @@ export const ScientificHUD: React.FC = () => {
             left: 84,
             right: 84,
             textAlign: "center",
-            opacity: smootherStep((frame - 1410) / 14),
+            opacity: smootherStep((frame - 1450) / 14),
           }}
         >
           <div

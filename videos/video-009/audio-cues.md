@@ -7,15 +7,15 @@ tags:
   - audio-cues
 aliases:
   - Audio Cues Video 009
-status: preview-bed-ready-awaiting-narration
+status: final-mixed-verified
 ---
 
 # Audio Cue Sheet: SakuSains Video 009
 
 - **Title:** Kenapa Luka Bisa Sembuh Sendiri?
-- **Target Duration:** `52.0 detik` (`1560 frames` @ `30 FPS`, dalam target `50-55 detik`)
-- **Narration File:** Pending manual upload ElevenLabs V4 oleh pemilik proyek (`assets/audio/source/narration-original.mp3` -> `public/audio/narration.mp3`)
-- **Preview Audio Bed:** `public/audio/preview-mix.mp3` (7 lapisan audio berlisensi Freesound `CC0` & `CC BY`, disiapkan untuk preview visual dan akan di-remix ulang dengan *sidechain ducking* segera setelah `narration.mp3` tersedia)
+- **Final Duration:** `52.5 detik` (`1575 frames` @ `30 FPS`, dalam target `50-55 detik`)
+- **Narration File:** `public/audio/narration.mp3` (**Approved** — ElevenLabs V4 `51.409s`, terverifikasi dengar langsung; asli disimpan utuh di `assets/audio/source/narration-original.mp3`)
+- **Final Master File:** `public/audio/final-mix.mp3` (**Approved** — `-16.1 LUFS`, `LRA 2.4 LU`, `Peak -1.7 dBFS`, `48 kHz Stereo`, terverifikasi dengar langsung)
 - **Standar Level `ALUR.md`:** SFX aksi & foley di-mix jelas pada **`-8 dB` hingga `-12 dB`** relatif terhadap narasi agar terdengar hidup di speaker ponsel tanpa menutupi suara narator.
 
 | Cue ID | Scene / Time (Est.) | Layer | Sound Purpose | Selected Asset | License | Status | Mix & Transition Notes |
