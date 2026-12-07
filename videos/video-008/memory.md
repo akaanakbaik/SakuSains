@@ -7,7 +7,7 @@ tags:
   - memory
 aliases:
   - Memory Video 008
-status: preview-stills-qa
+status: final-published
 ---
 
 # Memory Produksi Video 008: Kenapa Kita Bersin?

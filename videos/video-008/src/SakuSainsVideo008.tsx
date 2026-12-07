@@ -102,8 +102,8 @@ export const SakuSainsVideo008: React.FC = () => {
           }}
         >
           <SakuCharacter
-            pose={frame < 1465 ? "point" : "wave"}
-            expression={frame < 1465 ? "curious" : "smile"}
+            pose={frame < 1392 ? "point" : "wave"}
+            expression={frame < 1392 ? "curious" : "smile"}
             x={540}
             y={875}
             scale={sakuOutroScale}
@@ -115,7 +115,7 @@ export const SakuSainsVideo008: React.FC = () => {
       <ScientificHUD />
       <SubtitleBar />
 
-      <Audio src={staticFile("audio/preview-mix.mp3")} volume={1} />
+      <Audio src={staticFile("audio/final-mix.mp3")} volume={1} />
     </div>
   );
 };

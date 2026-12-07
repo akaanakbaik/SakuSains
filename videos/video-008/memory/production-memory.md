@@ -8,10 +8,15 @@ tags:
   - production
 aliases:
   - Production Memory 008
-status: preview-ready
+status: final-published
 ---
 
 # Production Memory: Video 008 (Kenapa Kita Bersin?)
+
+## 0. Status Final, Audio Mastering & CDN (SELESAI)
+- **Narasi ElevenLabs V4:** `49.476s` disimpan asli di `assets/audio/source/narration-original.mp3` & diringkas ke `public/audio/narration.mp3` + `narration-segments.json`, diverifikasi dengar langsung.
+- **Final Mix:** `public/audio/final-mix.mp3` (`-16.0 LUFS`, `LRA 4.1 LU`, `Peak -1.3 dBFS`, `48 kHz Stereo`) dengan 7 lapisan Freesound (`CC0` & `CC BY`) pada level terdengar jelas (`ALUR.md`).
+- **Final Render & QA:** `output/kenapa-kita-bersin-008.mp4` (`19.2 MB`, `1080×1920`, `30 FPS`, `1530 frames`, `51.000s`, `H.264 High L4.0`, `CRF 16`, `yuv420p`, `BT.709`, `AAC LC 48 kHz Stereo`), lolos `short_qa.py` (`0` black, `0` white, `0` frozen `>= 12f`), dan terunggah ke Owens CDN: **https://cdn.owens.my.id/KknGh7UV.mp4**.
 
 ## 1. Keputusan Ilmiah & Kreatif Kunci
 - **Akurasi Ilmiah Primer:** Merujuk *Cell* (Li et al., 2021) untuk jalur sensorik saraf trigeminal (CN V) -> medula batang otak, serta MIT Bourouiba Lab untuk biomekanika 3 fase bersin (inspirasi -> penutupan glotis & kompresi diafragma -> ekspulsi awan gas turbulen). Menolak mitos "bola mata copot" dan menegaskan tidak semua bersin adalah alergi.

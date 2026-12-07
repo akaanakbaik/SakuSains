@@ -1,9 +1,9 @@
 # SakuSains Video 008: Kenapa Kita Bersin?
 
 - **Topik:** Kenapa Kita Bersin? (*Refleks Sternutasi*)
-- **Format:** Vertical 9:16 (`1080 × 1920`, `30 FPS`, `52.5 detik`, `1575 frames`)
+- **Format:** Vertical 9:16 (`1080 × 1920`, `30 FPS`, `51.0 detik`, `1530 frames`)
 - **Stack:** Remotion `4.0.240` + React `18.3.1` + Three.js `0.169.0` + `@react-three/fiber` `8.17.10` + Real Footage Pixabay + Licensed SFX Freesound API v2
-- **Status Narasi ElevenLabs V4:** `voice.txt` final (`main@3ec6be3`, `RAW_HTTP=200`) siap diunduh untuk generasi manual ElevenLabs V4; seluruh visual hybrid 2D/3D + real footage + 7-layer preview soundbed telah diverifikasi lewat inspeksi visual 8 still.
+- **Status Final:** **LOLOS QA PENUH & TERUNGGAH KE OWENS CDN** -> **https://cdn.owens.my.id/KknGh7UV.mp4** (`19.2 MB`, `H.264 High L4.0`, `CRF 16`, `yuv420p`, `BT.709`, `AAC LC 48 kHz Stereo`, `-16.0 LUFS`, `Peak -1.3 dBFS`)
 
 ## Dokumen Produksi
 - [research.md](research.md) - Riset ilmiah primer (*Cell* 2021, MIT Bourouiba Lab, NCBI, Mayo Clinic)

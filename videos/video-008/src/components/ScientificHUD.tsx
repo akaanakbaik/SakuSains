@@ -321,7 +321,7 @@ export const ScientificHUD: React.FC = () => {
             transform: `translateY(${lerp(18, 0, smootherStep((frame - SCENES.s6Start) / 16))}px)`,
           }}
         >
-          {frame < 1465 ? (
+          {frame < 1392 ? (
             <div
               style={{
                 ...pillBase,
@@ -331,7 +331,7 @@ export const ScientificHUD: React.FC = () => {
                 textAlign: "center",
               }}
             >
-              {frame < 1354
+              {frame < 1288
                 ? "Jangan ditahan: tutup dengan tisu atau siku"
                 : "Refleks Bersin Fotik: pernah bersin kena cahaya?"}
             </div>

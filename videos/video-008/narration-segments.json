@@ -1,0 +1,17 @@
+{
+  "source": "public/audio/narration.mp3",
+  "offsetSeconds": 0.3,
+  "totalDurationSeconds": 51.0,
+  "segments": [
+    { "id": "S1a", "start": 0.30, "end": 5.80, "text": "Pernah nggak, hidungmu tiba-tiba terasa geli, lalu tanpa bisa ditahan... kamu langsung bersin?" },
+    { "id": "S1b", "start": 5.80, "end": 8.87, "text": "Sebenarnya, apa yang terjadi di dalam tubuhmu?" },
+    { "id": "S2", "start": 8.87, "end": 12.40, "text": "Bersin adalah sistem pembersih darurat alami tubuh kita." },
+    { "id": "S3", "start": 12.40, "end": 20.57, "text": "Saat debu, serbuk sari, atau iritan masuk ke rongga hidung, partikel itu menyentuh lapisan mukosa dan merangsang ujung saraf trigeminal." },
+    { "id": "S4", "start": 20.57, "end": 24.40, "text": "Saraf ini langsung mengirim sinyal cepat ke pusat refleks di batang otak." },
+    { "id": "S5a", "start": 24.40, "end": 32.80, "text": "Dalam sekejap, tubuh menarik napas dalam, menutup saluran pita suara, lalu otot dada dan diafragma menekan kuat membangun tekanan udara." },
+    { "id": "S5b", "start": 32.80, "end": 39.20, "text": "Begitu terbuka, udara menyembur kencang untuk mengusir pengganggu keluar, sambil mata ikut tertutup secara refleks." },
+    { "id": "S6a", "start": 39.20, "end": 43.00, "text": "Jadi, jangan ditahan ya, cukup tutup dengan tisu atau siku." },
+    { "id": "S6b", "start": 43.00, "end": 46.50, "text": "Oh iya, pernah nggak kamu bersin cuma gara-gara kena cahaya terang?" },
+    { "id": "S6c", "start": 46.50, "end": 50.20, "text": "SakuSains. Kenali Dunia, Pahami Sains!" }
+  ]
+}

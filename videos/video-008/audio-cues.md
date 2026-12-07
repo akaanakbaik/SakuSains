@@ -7,15 +7,15 @@ tags:
   - audio-cues
 aliases:
   - Audio Cues Video 008
-status: preview-bed-ready
+status: final-mixed-verified
 ---
 
 # Audio Cue Sheet — SakuSains Video 008
 
 - **Title:** Kenapa Kita Bersin?
-- **Target Duration:** `52.5 detik` (`1575 frames` @ `30 FPS`, target `50–55 detik`)
-- **Narration File:** Pending (`public/audio/narration.mp3` — menunggu unggahan manual ElevenLabs V4 dari `videos/video-008/voice.txt`)
-- **Preview Mix:** `public/audio/preview-mix.mp3` (7 lapisan berlisensi Freesound, terukur `-16 LUFS` / `Peak <= -1.2 dBFS`)
+- **Final Duration:** `51.0 detik` (`1530 frames` @ `30 FPS`, dalam target `50–55 detik`)
+- **Narration File:** `public/audio/narration.mp3` (**Approved** — ElevenLabs V4 `49.476s`, terverifikasi dengar langsung)
+- **Final Master File:** `public/audio/final-mix.mp3` (**Approved** — `-16.0 LUFS`, `LRA 4.1 LU`, `Peak -1.3 dBFS`, `48 kHz Stereo`, terverifikasi dengar langsung)
 - **Standar Level `ALUR.md`:** SFX aksi & foley di-mix jelas pada **`-8 dB` hingga `-11 dB`** relatif terhadap narasi agar terdengar hidup di speaker ponsel tanpa menutupi suara narator.
 
 | Cue ID | Scene / Time | Layer | Sound Purpose | Selected Asset | License | Relative Level & Fade |
