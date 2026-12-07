@@ -13,7 +13,7 @@ status: final-qa-passed
 # Laporan Quality Assurance Final — SakuSains Video 009
 
 > [!success] Status QA Final: LOLOS PENUH
-> Seluruh aspek ilmiah, visual hybrid (Real Media Pixabay × 2D × 3D deterministik), narasi ElevenLabs V4 (`public/audio/narration.mp3`), master mix 7 lapisan berlisensi Freesound (`public/audio/final-mix.mp3`), tata letak subtitle, lisensi aset, dan spesifikasi ekspor broadcast telah diverifikasi pada `output/kenapa-luka-sembuh-009.mp4` (`21.4 MB`, `52.500s`).
+> Seluruh aspek ilmiah, visual hybrid (Real Media Pixabay × 2D × 3D deterministik), narasi ElevenLabs V4 (`public/audio/narration.mp3`), master mix 7 lapisan berlisensi Freesound (`public/audio/final-mix.mp3`), tata letak subtitle, lisensi aset, dan spesifikasi ekspor broadcast telah diverifikasi pada `output/kenapa-luka-sembuh-009.mp4` (`21.4 MB`, `52.500s`, CDN: **https://cdn.owens.my.id/WoQPfHUE.mp4**).
 
 ## 1. Hasil Verifikasi Teknis (`short_qa.py` & `ffprobe`)
 - **TypeScript (`npm run typecheck`):** PASS (`0 errors`).

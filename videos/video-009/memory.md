@@ -7,7 +7,7 @@ tags:
   - memory
 aliases:
   - Memory Video 009
-status: final-qa-passed
+status: final-published
 ---
 
 # Memory Produksi Video 009: Kenapa Luka Bisa Sembuh Sendiri?

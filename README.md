@@ -26,4 +26,4 @@ Media edukasi sains berbentuk video pendek vertikal (9:16) dalam Bahasa Indonesi
 | Video 006 | Kenapa Kita Bisa Merinding? | 54.0 detik | 1080 x 1920 (30 FPS) | https://cdn.owens.my.id/2GZ7THuY.mp4 |
 | Video 007 | Kenapa Makanan Terasa Hambar Saat Hidung Tersumbat? | 52.0 detik | 1080 x 1920 (30 FPS) | https://cdn.owens.my.id/b194a56q.mp4 |
 | Video 008 | Kenapa Kita Bersin? | 51.0 detik | 1080 x 1920 (30 FPS) | https://cdn.owens.my.id/KknGh7UV.mp4 |
-| Video 009 | Kenapa Luka Bisa Sembuh Sendiri? | 52.5 detik | 1080 x 1920 (30 FPS) | `videos/video-009/output/kenapa-luka-sembuh-009.mp4` (lokal, QA final lulus) |
+| Video 009 | Kenapa Luka Bisa Sembuh Sendiri? | 52.5 detik | 1080 x 1920 (30 FPS) | https://cdn.owens.my.id/WoQPfHUE.mp4 |
