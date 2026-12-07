@@ -27,3 +27,4 @@ Media edukasi sains berbentuk video pendek vertikal (9:16) dalam Bahasa Indonesi
 | Video 007 | Kenapa Makanan Terasa Hambar Saat Hidung Tersumbat? | 52.0 detik | 1080 x 1920 (30 FPS) | https://cdn.owens.my.id/b194a56q.mp4 |
 | Video 008 | Kenapa Kita Bersin? | 51.0 detik | 1080 x 1920 (30 FPS) | https://cdn.owens.my.id/KknGh7UV.mp4 |
 | Video 009 | Kenapa Luka Bisa Sembuh Sendiri? | 52.5 detik | 1080 x 1920 (30 FPS) | https://cdn.owens.my.id/WoQPfHUE.mp4 |
+| Video 010 | Kenapa Mata Kita Berair Saat Memotong Bawang? | 52.0 detik | 1080 x 1920 (45 FPS) | https://cdn.owens.my.id/qScgvCCa.mp4 |

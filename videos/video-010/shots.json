@@ -1,14 +1,14 @@
 {
   "fps": 45,
-  "durationFrames": 2475,
+  "durationFrames": 2340,
   "shots": [
-    { "id": "S1A_hook_onion_cut", "a": 0, "b": 165 },
-    { "id": "S1B_hook_eye_blink", "a": 165, "b": 292 },
-    { "id": "S2_onion_cell_rupture", "a": 292, "b": 697 },
-    { "id": "S3_biochem_lfs_c3h6os", "a": 697, "b": 1170 },
-    { "id": "S4_cornea_trpa1_trigeminal", "a": 1170, "b": 1710 },
-    { "id": "S5_facial_lacrimal_tears", "a": 1710, "b": 2115 },
-    { "id": "S6A_payoff_kitchen_eye", "a": 2115, "b": 2295 },
-    { "id": "S6B_outro_saku_tagline", "a": 2295, "b": 2475 }
+    { "id": "S1A_hook_onion_cut", "a": 0, "b": 160 },
+    { "id": "S1B_hook_eye_blink", "a": 160, "b": 284 },
+    { "id": "S2_onion_cell_rupture", "a": 284, "b": 504 },
+    { "id": "S3_biochem_lfs_c3h6os", "a": 504, "b": 918 },
+    { "id": "S4_cornea_trpa1_trigeminal", "a": 918, "b": 1494 },
+    { "id": "S5_facial_lacrimal_tears", "a": 1494, "b": 1881 },
+    { "id": "S6A_payoff_kitchen_eye", "a": 1881, "b": 2144 },
+    { "id": "S6B_outro_saku_tagline", "a": 2144, "b": 2340 }
   ]
 }

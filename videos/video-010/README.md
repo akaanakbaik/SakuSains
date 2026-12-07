@@ -1,9 +1,10 @@
 # SakuSains Video 010 — Kenapa Mata Kita Berair Saat Memotong Bawang?
 
 - **Episode:** 010
-- **Format:** Vertical 9:16, `1080 x 1920`, **`45 FPS`**, durasi preview `55.000 detik` (`2.475 frame`, maksimal `57.0 detik`)
+- **Format:** Vertical 9:16, `1080 x 1920`, **`45 FPS`**, durasi final **`52.053 detik`** (`2.340 frame`, aman di bawah batas `57.0 detik`)
 - **Teknologi:** Remotion `4.0.240` + Three.js `0.169.0` + `@remotion/three` (Hybrid Real Footage Pixabay x 2D Motion Graphics x 3D Scientific Animation)
-- **Status:** Tahap Pra-Narasi ElevenLabs V4 Lengkap (menunggu upload manual MP3 narasi dari `voice.txt` untuk final mix & render final 45 FPS)
+- **Status:** Final QA Passed & Terunggah ke Owens CDN
+- **URL Video Final (Owens CDN):** https://cdn.owens.my.id/qScgvCCa.mp4
 
 ## Daftar Dokumentasi Episode
 - [production-audit.md](production-audit.md) — Audit Git, dokumentasi global, evaluasi Video 001–009, dan rencana peningkatan 45 FPS

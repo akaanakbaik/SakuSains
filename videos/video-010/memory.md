@@ -8,13 +8,14 @@ tags:
   - obsidian
 aliases:
   - Video 010 Memory
-status: preview-ready
+status: final-published
 ---
 
 # Memori Produksi Obsidian — SakuSains Video 010
 
-> [!info] Status Episode
-> **Tahap 1 (Pra-Narasi ElevenLabs V4) Selesai:** Riset ilmiah, storyboard 45 FPS, `voice.txt`, sourcing Pixabay + Freesound berlisensi, bed audio 8 lapisan, komposisi hybrid Remotion + Three.js 45 FPS (4 modul 3D), render preview & QA still, serta publishing kit sudah lengkap. Menunggu upload manual MP3 ElevenLabs V4 oleh pemilik proyek untuk segmentasi narasi, final mix `-16.0 LUFS`, dan render final 45 FPS.
+> [!success] Status Episode: FINAL QA PASSED & TERUNGGAH KE OWENS CDN
+> **Video Final 45 FPS Selesai:** `output/kenapa-mata-berair-bawang-010.mp4` (`27.6 MB`, `52.053s`, `2.340 frame @ 45 FPS`, `BT.709`, `-16.2 LUFS`, Peak `-1.7 dBFS`, `0` black/white/frozen frames).
+> **Owens CDN URL:** https://cdn.owens.my.id/qScgvCCa.mp4
 
 ## Tautan Dokumen Utama
 - [[production-audit|Production Audit Video 010]]

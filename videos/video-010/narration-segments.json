@@ -1,0 +1,108 @@
+{
+  "episode": "video-010",
+  "fps": 45,
+  "total_duration_sec": 52.0,
+  "total_frames": 2340,
+  "original_duration_sec": 48.849,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "S1A",
+      "raw_start_sec": 0.0,
+      "raw_end_sec": 3.199,
+      "edited_start_sec": 0.35,
+      "edited_end_sec": 3.549,
+      "start_frame_45fps": 16,
+      "end_frame_45fps": 160,
+      "text": "Pernah motong bawang, tapi malah bikin kita menangis?"
+    },
+    {
+      "id": 2,
+      "scene": "S1B",
+      "raw_start_sec": 3.199,
+      "raw_end_sec": 5.754,
+      "edited_start_sec": 3.549,
+      "edited_end_sec": 6.104,
+      "start_frame_45fps": 160,
+      "end_frame_45fps": 275,
+      "text": "Padahal, bawangnya nggak menyedihkan!"
+    },
+    {
+      "id": 3,
+      "scene": "S2",
+      "raw_start_sec": 5.754,
+      "raw_end_sec": 10.319,
+      "edited_start_sec": 6.504,
+      "edited_end_sec": 11.069,
+      "start_frame_45fps": 293,
+      "end_frame_45fps": 498,
+      "text": "Saat pisau memotong bawang, dinding sel tumbuhan yang semula rapi ikut pecah."
+    },
+    {
+      "id": 4,
+      "scene": "S3",
+      "raw_start_sec": 10.319,
+      "raw_end_sec": 19.226,
+      "edited_start_sec": 11.319,
+      "edited_end_sec": 20.226,
+      "start_frame_45fps": 509,
+      "end_frame_45fps": 910,
+      "text": "Senyawa sulfur di dalam sel pun bertemu enzim alliinase, lalu diubah enzim LFS menjadi senyawa mudah menguap bernama syn-propanethial-S-oxide."
+    },
+    {
+      "id": 5,
+      "scene": "S4",
+      "raw_start_sec": 19.226,
+      "raw_end_sec": 25.12,
+      "edited_start_sec": 20.526,
+      "edited_end_sec": 26.42,
+      "start_frame_45fps": 924,
+      "end_frame_45fps": 1189,
+      "text": "Molekul tak kasatmata ini melayang lewat udara, lalu menyentuh lapisan air mata di permukaan kornea."
+    },
+    {
+      "id": 6,
+      "scene": "S4",
+      "raw_start_sec": 25.12,
+      "raw_end_sec": 31.769,
+      "edited_start_sec": 26.42,
+      "edited_end_sec": 33.069,
+      "start_frame_45fps": 1189,
+      "end_frame_45fps": 1488,
+      "text": "Ujung saraf sensorik kornea langsung mendeteksi iritasi dan mengirim sinyal lewat saraf trigeminal menuju batang otak."
+    },
+    {
+      "id": 7,
+      "scene": "S5",
+      "raw_start_sec": 31.769,
+      "raw_end_sec": 40.081,
+      "edited_start_sec": 33.319,
+      "edited_end_sec": 41.631,
+      "start_frame_45fps": 1499,
+      "end_frame_45fps": 1873,
+      "text": "Secara refleks, saraf fasialis memerintahkan kelenjar lakrimal memproduksi air mata lebih banyak untuk mengencerkan dan membilas zat pengiritasi itu."
+    },
+    {
+      "id": 8,
+      "scene": "S6A",
+      "raw_start_sec": 40.081,
+      "raw_end_sec": 45.625,
+      "edited_start_sec": 41.981,
+      "edited_end_sec": 47.525,
+      "start_frame_45fps": 1889,
+      "end_frame_45fps": 2139,
+      "text": "Jadi, bukan bawangnya yang bikin sedih. Itu refleks alami mata untuk melindungi dirinya sendiri!"
+    },
+    {
+      "id": 9,
+      "scene": "S6B",
+      "raw_start_sec": 45.625,
+      "raw_end_sec": 48.849,
+      "edited_start_sec": 47.775,
+      "edited_end_sec": 50.999,
+      "start_frame_45fps": 2150,
+      "end_frame_45fps": 2295,
+      "text": "SakuSains. Kenali Dunia, Pahami Sains!"
+    }
+  ]
+}

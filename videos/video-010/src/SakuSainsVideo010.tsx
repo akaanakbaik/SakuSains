@@ -12,7 +12,7 @@ export const SakuSainsVideo010: React.FC = () => {
       <RealMediaStage />
       <ScientificHUD />
       <SubtitleBar />
-      <Audio src={staticFile("audio/preview-bed.mp3")} />
+      <Audio src={staticFile("audio/final-mix.mp3")} />
     </AbsoluteFill>
   );
 };
