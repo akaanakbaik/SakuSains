@@ -1,0 +1,11 @@
+filters:
+  and:
+    - file.hasTag("video-010")
+views:
+  - type: table
+    name: Video 010 Deliverables
+    order:
+      - file.name
+      - title
+      - status
+      - date

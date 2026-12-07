@@ -1,0 +1,56 @@
+{
+  "nodes": [
+    {
+      "id": "n-research",
+      "type": "file",
+      "file": "research.md",
+      "x": -420,
+      "y": -120,
+      "width": 260,
+      "height": 110
+    },
+    {
+      "id": "n-storyboard",
+      "type": "file",
+      "file": "storyboard.md",
+      "x": -100,
+      "y": -120,
+      "width": 260,
+      "height": 110
+    },
+    {
+      "id": "n-voice",
+      "type": "file",
+      "file": "voice.txt",
+      "x": 220,
+      "y": -120,
+      "width": 260,
+      "height": 110
+    },
+    {
+      "id": "n-assets",
+      "type": "file",
+      "file": "asset-register.md",
+      "x": -100,
+      "y": 50,
+      "width": 260,
+      "height": 110
+    },
+    {
+      "id": "n-qa",
+      "type": "file",
+      "file": "qa-report.md",
+      "x": 220,
+      "y": 50,
+      "width": 260,
+      "height": 110
+    }
+  ],
+  "edges": [
+    { "id": "e1", "fromNode": "n-research", "toNode": "n-storyboard" },
+    { "id": "e2", "fromNode": "n-storyboard", "toNode": "n-voice" },
+    { "id": "e3", "fromNode": "n-storyboard", "toNode": "n-assets" },
+    { "id": "e4", "fromNode": "n-assets", "toNode": "n-qa" },
+    { "id": "e5", "fromNode": "n-voice", "toNode": "n-qa" }
+  ]
+}
