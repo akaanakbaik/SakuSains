@@ -1,0 +1,17 @@
+{
+  "nodes": [
+    { "id": "n1", "type": "file", "file": "videos/video-009/research.md", "x": 0, "y": 0, "width": 260, "height": 110 },
+    { "id": "n2", "type": "file", "file": "videos/video-009/visual-research.md", "x": 320, "y": 0, "width": 260, "height": 110 },
+    { "id": "n3", "type": "file", "file": "videos/video-009/storyboard.md", "x": 640, "y": 0, "width": 260, "height": 110 },
+    { "id": "n4", "type": "file", "file": "videos/video-009/audio-cues.md", "x": 320, "y": 180, "width": 260, "height": 110 },
+    { "id": "n5", "type": "file", "file": "videos/video-009/asset-register.md", "x": 640, "y": 180, "width": 260, "height": 110 },
+    { "id": "n6", "type": "file", "file": "videos/video-009/qa-report.md", "x": 960, "y": 90, "width": 260, "height": 110 }
+  ],
+  "edges": [
+    { "id": "e1", "fromNode": "n1", "toNode": "n2" },
+    { "id": "e2", "fromNode": "n2", "toNode": "n3" },
+    { "id": "e3", "fromNode": "n3", "toNode": "n4" },
+    { "id": "e4", "fromNode": "n4", "toNode": "n5" },
+    { "id": "e5", "fromNode": "n5", "toNode": "n6" }
+  ]
+}

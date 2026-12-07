@@ -1,0 +1,11 @@
+filters:
+  and:
+    - file.inFolder("videos/video-009")
+    - file.ext == "md"
+views:
+  - type: table
+    name: Deliverables Video 009
+    order:
+      - file.name
+      - status
+      - date
