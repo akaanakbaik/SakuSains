@@ -1,0 +1,10 @@
+{
+  "shots": [
+    { "id": "S1_Hook_Sneeze_Anticipation", "a": 0, "b": 216 },
+    { "id": "S2_Saku_Emergency_Cleaner", "a": 216, "b": 324 },
+    { "id": "S3_Nasal_Mucosa_3D_Irritants", "a": 324, "b": 576 },
+    { "id": "S4_Trigeminal_Brainstem_3D", "a": 576, "b": 780 },
+    { "id": "S5_Sneeze_Mechanics_3D_Climax", "a": 780, "b": 1245 },
+    { "id": "S6_Saku_Tips_And_Tagline", "a": 1245, "b": 1575 }
+  ]
+}
