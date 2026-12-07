@@ -342,6 +342,14 @@ Cinematography & 2D + 3D Hybrid Standard (Berlaku mulai Video 003)
 - Sebelum membuat animasi mekanisme ilmiah, wajib menyusun dokumen riset (`research.md`) berbasis sumber kredibel (NCBI/PubMed/MedlinePlus/jurnal) yang membedakan fakta mapan dengan hipotesis atau keterbatasan ilmiah.
 - Audio & sound design wajib terintegrasi: narasi jernih (`highpass=80`, EQ ringan, kompresi wajar, target awal `-16 LUFS` stereo & true peak sekitar `-1 dBTP`), musik latar mendukung dinamika cerita di bawah narasi, dan SFX fisiologis tersinkronisasi presisi dengan gerakan visual.
 
+VPS CPU-Safe Render Standard (Berlaku mulai Video 010+)
+
+- Untuk menjaga beban CPU VPS tetap rendah saat render Remotion + Three.js (`swangle`) tanpa mengurangi kualitas visual/CRF/FPS:
+  - Jalankan render dengan prioritas terendah CPU & I/O: `nice -n 19 ionice -c 3`.
+  - Gunakan `--concurrency=1` pada VPS 4-core yang berbagi beban dengan layanan lain (bot/Docker/Pterodactyl).
+  - Batasi thread `ffmpeg` encoding dengan `-threads 2` agar minimal 2 core tetap tersedia untuk layanan lain.
+  - Pastikan tidak ada proses `chrome-headless-shell` tersisa setelah render selesai.
+
 Color
 
 Gunakan warna sesuai konteks visual.
