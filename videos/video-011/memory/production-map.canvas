@@ -1,0 +1,17 @@
+{
+  "nodes": [
+    { "id": "n1", "type": "text", "text": "## 1. Audit 36 Skill\n`skill-registry.md`\n`SKILL.md v3.0.0`", "x": 0, "y": 0, "width": 260, "height": 110, "color": "4" },
+    { "id": "n2", "type": "text", "text": "## 2. Riset Kimia\n`research.md`\nPolaritas, Surfaktan, Roll-Up, Misel", "x": 320, "y": 0, "width": 280, "height": 110, "color": "5" },
+    { "id": "n3", "type": "text", "text": "## 3. Naskah & Storyboard\n`voice.txt` (118 kata)\n`storyboard.md` & `shotlist.md`", "x": 660, "y": 0, "width": 280, "height": 110, "color": "3" },
+    { "id": "n4", "type": "text", "text": "## 4. Media & Audio\nPixabay 4K + 9 Freesound\n2-pass `-16.4 LUFS`", "x": 320, "y": 180, "width": 280, "height": 110, "color": "6" },
+    { "id": "n5", "type": "text", "text": "## 5. Remotion 45 FPS\nThree.js 540x960 (2x) IBL\nGSAP + Lottie-web + Saku v2", "x": 660, "y": 180, "width": 280, "height": 110, "color": "2" },
+    { "id": "n6", "type": "text", "text": "## 6. Stage 1 Preview & QA\n`preview-video-011.mp4`\nMenunggu MP3 ElevenLabs V4", "x": 1000, "y": 90, "width": 280, "height": 120, "color": "1" }
+  ],
+  "edges": [
+    { "id": "e1", "fromNode": "n1", "fromSide": "right", "toNode": "n2", "toSide": "left" },
+    { "id": "e2", "fromNode": "n2", "fromSide": "right", "toNode": "n3", "toSide": "left" },
+    { "id": "e3", "fromNode": "n3", "fromSide": "bottom", "toNode": "n4", "toSide": "top" },
+    { "id": "e4", "fromNode": "n4", "fromSide": "right", "toNode": "n5", "toSide": "left" },
+    { "id": "e5", "fromNode": "n5", "fromSide": "right", "toNode": "n6", "toSide": "left" }
+  ]
+}

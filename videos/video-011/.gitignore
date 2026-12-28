@@ -1,0 +1,8 @@
+node_modules/
+.remotion/
+qa/
+assets/
+output/
+*.log
+.env
+.env.*
