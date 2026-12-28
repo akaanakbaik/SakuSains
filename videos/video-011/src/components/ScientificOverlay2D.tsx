@@ -146,7 +146,7 @@ export const ScientificOverlay2D: React.FC = () => {
               label="Air (Polar)"
               sublabel="Berikatan hidrogen"
               color={PALETTE.waterCyan}
-              progress={(frame - SCENES.s2Start - 25) / 40}
+              progress={(frame - SCENES.s2Start - 12) / 36}
               align="left"
             />
             <LeaderCallout
@@ -157,7 +157,7 @@ export const ScientificOverlay2D: React.FC = () => {
               label="Minyak (Nonpolar)"
               sublabel="Rantai hidrokarbon"
               color={PALETTE.oilAmber}
-              progress={(frame - SCENES.s2Start - 110) / 40}
+              progress={(frame - SCENES.s2Start - 140) / 36}
               align="right"
             />
           </svg>
@@ -182,7 +182,7 @@ export const ScientificOverlay2D: React.FC = () => {
               label="Kepala Hidrofilik"
               sublabel="Gugus -COO- (suka air)"
               color={PALETTE.waterCyan}
-              progress={(frame - SCENES.s3Start - 45) / 40}
+              progress={(frame - SCENES.s3Start - 185) / 36}
               align="right"
             />
             <LeaderCallout
@@ -193,7 +193,7 @@ export const ScientificOverlay2D: React.FC = () => {
               label="Ekor Hidrofobik"
               sublabel="Hidrokarbon (ke minyak)"
               color={PALETTE.oilAmber}
-              progress={(frame - SCENES.s3Start - 105) / 40}
+              progress={(frame - SCENES.s3Start - 265) / 36}
               align="left"
             />
             <g
@@ -233,7 +233,7 @@ export const ScientificOverlay2D: React.FC = () => {
               label="Mekanisme Roll-Up"
               sublabel="Tegangan antarmuka turun"
               color={PALETTE.oilAmber}
-              progress={(frame - SCENES.s4Start - 50) / 45}
+              progress={(frame - SCENES.s4Start - 185) / 38}
               align="right"
             />
             <LeaderCallout
@@ -244,7 +244,7 @@ export const ScientificOverlay2D: React.FC = () => {
               label="Misel (di atas CMC)"
               sublabel="Ekor di dalam, kepala di luar"
               color={PALETTE.waterCyan}
-              progress={(frame - SCENES.s4Start - 180) / 45}
+              progress={(frame - SCENES.s4Start - 295) / 38}
               align="right"
             />
           </svg>

@@ -5,14 +5,13 @@ tags:
   - sakusains
   - video-011
   - qa
-status: stage-1-render-running-detached
+status: stage-2-final-rendering-detached
 ---
 
 # Laporan Quality Assurance (15 Poin) — SakuSains Video 011
 
-> **Status Kejujuran:** Seluruh audit riset, naskah, storyboard, karakter Saku, komposisi 2D/3D/Lottie, footage nyata, subtitle, audio preview `-16.4 LUFS`, spectrogram, lisensi aset, dan inspeksi still **v1 -> v2 -> v5 Lottie -> opt -> 540×960 (`2×`)** telah **LOLOS**.
-> **Status Render Preview MP4:** Sedang berjalan secara **SSH-proof detached** melalui `systemd-run` unit **`sakusains-v011-render.service`** (cgroup v2 `CPUQuota=180%`, `MemoryHigh=1800M`, `MemoryMax=2600M`, `Nice=19`, `IOSchedulingClass=idle`, `KillMode=control-group`), menulis log ke `output/render.log` dan hasil `ffprobe` + `short_qa.py` ke `output/pipeline-result.txt`.
-> **Status Narasi Final:** Menunggu upload manual `assets/audio/source/narration-original.mp3` dari ElevenLabs V4 (`voice.txt`).
+> **Status Kejujuran:** Seluruh audit riset, naskah, storyboard, karakter Saku, komposisi 2D/3D/Lottie, footage nyata (`<Sequence>` fix), subtitle (`18 cue` tersinkronisasi 10 ms RMS), **narasi asli ElevenLabs V4 (`50.442s`, `-16.2 LUFS`, `LRA 2.1 LU`, Peak `-1.7 dBFS`, `SILENCES: none`)**, spectrogram + waveform, lisensi aset, dan inspeksi still **v1 -> v2 -> v5 Lottie -> opt -> 540×960 -> sync (`f990`, `f1540`, `f1880`)** telah **LOLOS**.
+> **Status Render Final MP4:** Sedang berjalan secara **SSH-proof detached** melalui `systemd-run` unit **`sakusains-v011-final.service`** (`2.340 frame` / `52.000s @ 45 FPS`, cgroup v2 `CPUQuota=180%`, `MemoryHigh=1800M`, `MemoryMax=2600M`, `Nice=19`, `IOSchedulingClass=idle`), menulis log ke `output/final-render.log` dan hasil `ffprobe` + `short_qa.py` ke `output/final-pipeline-result.txt`.
 
 ---
 
@@ -29,12 +28,12 @@ status: stage-1-render-running-detached
 | 7 | **Animasi 3D** | PASS | 4 modul deterministik (`PolarityScene3D`, `SurfactantScene3D`, `MicelleScene3D`, `EmulsionRinseScene3D`), distribusi Fibonacci 3D 18 surfaktan pada droplet emulsi. |
 | 8 | **Camera choreography** | PASS | `cameraRig.ts`: GSAP easing + `smootherStep` + creep kontinu; perbaikan framing S4 (`still_v2_f1380.png`) menampilkan droplet *roll-up* + seluruh misel utuh. |
 | 9 | **Material & pencahayaan** | PASS | `RoomEnvironment` PMREM IBL, `ACESFilmicToneMapping`, depth fog, tekstur kulit & riak minyak prosedural (`proceduralTextures.ts`). |
-| 10 | **Footage nyata** | PASS | Pixabay `34091` (`2560×1440` air/tangan, S1A & S5B) & `38115` (`2560×1440` busa sabun, S1B) diverifikasi visual bebas watermark. |
-| 11 | **Subtitle & WCAG** | PASS | `bottom: 420px`, `left/right: 84px`, maks 2 baris, kontras > 14:1, mengacu `https://cdn.owens.my.id/xmhE0imh.jpg`, 0 em-dash. |
-| 12 | **Audio & Spectrogram** | PASS (Stage 1) | 2-pass `loudnorm`: **`-16.4 LUFS`**, **`LRA 4.5 LU`**, **Peak `-1.4 dBFS`**, `SILENCES: none`. Spectrogram catching & fix harmonik tinggi `amb_micro_pad_855819`. Jujur: *headless VPS* tanpa listening speaker fisik. |
+| 10 | **Footage nyata** | PASS | Pixabay `34091` & `38115` (`2560×1440`) dibungkus `<Sequence>` per klip agar mulai halus dari frame lokal `0` (diverifikasi di `sync_f1880.png`). |
+| 11 | **Subtitle & WCAG** | PASS | `18 cue` tersinkronisasi ke `narration-segments.json` (`+0.30s` lead-in), `bottom: 420px`, `left/right: 84px`, maks 2 baris, kontras > 14:1, 0 em-dash. |
+| 12 | **Audio & Spectrogram** | PASS (Stage 2 Final) | ElevenLabs V4 (`Afri`, `50.442s`) + 9 layer Freesound *sidechain-ducked* + 2-pass `loudnorm`: **`-16.2 LUFS`**, **`LRA 2.1 LU`**, **Peak `-1.7 dBFS`**, `SILENCES: none`. Diverifikasi visual `audio-spectrogram.png` & `narration-waveform.png`. Headless VPS: tidak mengklaim listening speaker fisik. |
 | 13 | **Lisensi aset** | PASS | `asset-register.md`: hanya Pixabay Content License, CC0 1.0, CC BY 3.0/4.0. Nol CC BY-NC / watermark. |
 | 14 | **Performa & optimasi VPS** | PASS | Orphaned SwiftShader Chrome (`353% CPU`) dibersihkan -> CPU kembali **`89.1% idle`**, RAM **`3.0 GiB available`**, Disk **`80 GiB free`**. 3D dioptimalkan ke integer **`540×960` (`2×`)** (`6.45s` cold still) + **systemd cgroup v2 cap** (`CPUQuota=180%`, `MemoryMax=2600M`). |
-| 15 | **Hasil MP4 (`ffprobe` & `short_qa.py`)** | IN PROGRESS | Berjalan di `sakusains-v011-render.service`. Hasil otomatis tertulis ke `output/pipeline-result.txt` & `qa/sheet_*.jpg` setelah selesai. |
+| 15 | **Hasil MP4 (`ffprobe` & `short_qa.py`)** | IN PROGRESS | Berjalan di `sakusains-v011-final.service`. Output target: `output/kenapa-sabun-hilangkan-minyak-011.mp4`. |
 
 ---
 
@@ -53,9 +52,13 @@ status: stage-1-render-running-detached
 
 ---
 
-## 4. Cara Memantau / Memverifikasi Render Detached
+- **Putaran 5 (Sync Verification `sync_f990`, `sync_f1540`, `sync_f1880`):** Memverifikasi sinkronisasi tepat dengan rekaman ElevenLabs V4 (`52.000s` / `2.340 frame`), termasuk `Kepala Hidrofilik` tepat saat diucapkan (`f990`), droplet + misel utuh saat *"membentuk misel"* (`f1540`), dan klip pembilasan `<Sequence>` berjalan mulus dengan 4 gelembung Lottie (`f1880`).
+
+---
+
+## 4. Cara Memantau / Memverifikasi Render Final Detached
 ```bash
-systemctl status sakusains-v011-render
-tail -f /root/sakusains/SakuSains/videos/video-011/output/render.log
-cat /root/sakusains/SakuSains/videos/video-011/output/pipeline-result.txt
+systemctl status sakusains-v011-final
+tail -f /root/sakusains/SakuSains/videos/video-011/output/final-render.log
+cat /root/sakusains/SakuSains/videos/video-011/output/final-pipeline-result.txt
 ```

@@ -142,7 +142,7 @@ export const PolarityDiagram: React.FC<{ localFrame: number }> = ({
 export const SurfactantNote: React.FC<{ localFrame: number }> = ({
   localFrame,
 }) => {
-  const op = clamp((localFrame - 110) / 24, 0, 1);
+  const op = clamp((localFrame - 100) / 24, 0, 1);
   return (
     <div
       style={{
@@ -172,7 +172,7 @@ export const BeforeAfterComparison: React.FC<{ localFrame: number }> = ({
   localFrame,
 }) => {
   const leftIn = evalEase(easeOutCubic, clamp(localFrame / 28, 0, 1));
-  const rightIn = evalEase(easeOutCubic, clamp((localFrame - 24) / 32, 0, 1));
+  const rightIn = evalEase(easeOutCubic, clamp((localFrame - 92) / 32, 0, 1));
   const float = Math.sin(localFrame * 0.08) * 6;
 
   return (

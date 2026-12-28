@@ -8,15 +8,16 @@ tags:
   - obsidian
 aliases:
   - Video 011 Memory
-status: stage-1-preview-complete
+status: stage-2-final-rendering
 ---
 
 # Memori Produksi Obsidian — SakuSains Video 011
 
-> [!info] Status Episode: STAGE 1 COMPLETE (PREVIEW RENDERED — MENUNGGU ELEVENLABS V4 MP3)
+> [!info] Status Episode: STAGE 2 FINAL (NARASI ELEVENLABS V4 TERSINKRONISASI `52.000s`)
 > **Judul:** Kenapa Sabun Bisa Menghilangkan Minyak, Padahal Air dan Minyak Tidak Bisa Bercampur?
-> **Format:** `1080 × 1920`, `45 FPS` native, `53.0s` (`2.385 frame`), `SKILL.md v3.0.0`, `EFFECTSOUND.md v2.0.0`.
-> **Preview Video:** `output/preview-video-011.mp4` (Stage 1 bed Freesound `-16.4 LUFS`, Peak `-1.4 dBFS`, belum termasuk MP3 narasi manual).
+> **Format:** `1080 × 1920`, `45 FPS` native, **`52.000s` (`2.340 frame`)**, `SKILL.md v3.0.0`, `EFFECTSOUND.md v2.0.0`.
+> **Narasi Final:** ElevenLabs V4 (`Afri`, `50.442s`, `-21.1 LUFS` -> master 10-layer sidechain-ducked **`-16.2 LUFS`**, `LRA 2.1 LU`, Peak **`-1.7 dBFS`**, `SILENCES: none`).
+> **Render Final Detached:** `output/kenapa-sabun-hilangkan-minyak-011.mp4` via `sakusains-v011-final.service` (cgroup v2 `CPUQuota=180%`, `MemoryMax=2600M`).
 
 ## Tautan Dokumen Utama
 - [[research|Riset Ilmiah Polaritas, Surfaktan, Roll-Up & Misel]]

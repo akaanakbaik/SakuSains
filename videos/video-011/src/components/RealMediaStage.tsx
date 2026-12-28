@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, OffthreadVideo, staticFile, useCurrentFrame } from "remotion";
+import { AbsoluteFill, OffthreadVideo, Sequence, staticFile, useCurrentFrame } from "remotion";
 import { SCENES, clamp, easeInOutQuad, evalEase, smootherStep } from "../timeline";
 
 export const RealMediaStage: React.FC = () => {
@@ -46,7 +46,7 @@ export const RealMediaStage: React.FC = () => {
 
   return (
     <AbsoluteFill style={{ overflow: "hidden", backgroundColor: "#0C151F" }}>
-      {inS1A && (
+      <Sequence from={SCENES.s1aStart} durationInFrames={SCENES.s1aEnd + 16}>
         <AbsoluteFill style={{ opacity: s1aFadeOut }}>
           <OffthreadVideo
             src={staticFile("media/s1a_water_hands.mp4")}
@@ -67,9 +67,9 @@ export const RealMediaStage: React.FC = () => {
             }}
           />
         </AbsoluteFill>
-      )}
+      </Sequence>
 
-      {inS1B && (
+      <Sequence from={SCENES.s1bStart - 14} durationInFrames={SCENES.s1bEnd - SCENES.s1bStart + 30}>
         <AbsoluteFill style={{ opacity: s1bOpacity }}>
           <OffthreadVideo
             src={staticFile("media/s1b_soap_foam.mp4")}
@@ -90,9 +90,9 @@ export const RealMediaStage: React.FC = () => {
             }}
           />
         </AbsoluteFill>
-      )}
+      </Sequence>
 
-      {inS5B && (
+      <Sequence from={SCENES.s5bStart - 16} durationInFrames={SCENES.s5bEnd - SCENES.s5bStart + 30}>
         <AbsoluteFill style={{ opacity: s5bOpacity }}>
           <OffthreadVideo
             src={staticFile("media/s5b_rinse_hands.mp4")}
@@ -113,7 +113,7 @@ export const RealMediaStage: React.FC = () => {
             }}
           />
         </AbsoluteFill>
-      )}
+      </Sequence>
     </AbsoluteFill>
   );
 };
