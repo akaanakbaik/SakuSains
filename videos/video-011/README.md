@@ -2,8 +2,8 @@
 
 **Judul:** Kenapa Sabun Bisa Menghilangkan Minyak, Padahal Air dan Minyak Tidak Bisa Bercampur?
 **Tagline:** SakuSains. Kenali Dunia, Pahami Sains!
-**Format:** `1080 × 1920` (9:16), **`45 FPS` native**, **`53.0 detik`** (`2.385 frame`), `H.264 High L4.0`, `CRF 16`, `yuv420p`, `BT.709`, `AAC LC 48 kHz Stereo`.
-**Status:** **Stage 1 Complete (Full Build + Preview Render + QA)** — menunggu upload manual MP3 ElevenLabs V4 untuk Stage 2 Final Render.
+**Format:** `1080 × 1920` (9:16), **`45 FPS` native**, **`52.000 detik`** (`2.340 frame`), `H.264 High L4.0`, `CRF 16`, `yuv420p`, `BT.709`, `AAC LC 48 kHz Stereo`, **`-16.3 LUFS`**, Peak **`-1.4 dBFS`**.
+**Status:** **FINAL QA PASSED** — `output/kenapa-sabun-hilangkan-minyak-011.mp4` (`28.5 MB`, siap cek dengar fisik & upload 6 platform).
 
 ## Dokumen Episode
 - [research.md](research.md) — Riset kimia fisik & akademik (PubChem, OpenStax, IUPAC, Rosen, Israelachvili)

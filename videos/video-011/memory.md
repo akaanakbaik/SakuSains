@@ -8,16 +8,16 @@ tags:
   - obsidian
 aliases:
   - Video 011 Memory
-status: stage-2-final-rendering
+status: final-qa-passed
 ---
 
 # Memori Produksi Obsidian — SakuSains Video 011
 
-> [!info] Status Episode: STAGE 2 FINAL (NARASI ELEVENLABS V4 TERSINKRONISASI `52.000s`)
+> [!success] Status Episode: FINAL QA PASSED (SIAP UPLOAD / PUBLIKASI)
 > **Judul:** Kenapa Sabun Bisa Menghilangkan Minyak, Padahal Air dan Minyak Tidak Bisa Bercampur?
-> **Format:** `1080 × 1920`, `45 FPS` native, **`52.000s` (`2.340 frame`)**, `SKILL.md v3.0.0`, `EFFECTSOUND.md v2.0.0`.
-> **Narasi Final:** ElevenLabs V4 (`Afri`, `50.442s`, `-21.1 LUFS` -> master 10-layer sidechain-ducked **`-16.2 LUFS`**, `LRA 2.1 LU`, Peak **`-1.7 dBFS`**, `SILENCES: none`).
-> **Render Final Detached:** `output/kenapa-sabun-hilangkan-minyak-011.mp4` via `sakusains-v011-final.service` (cgroup v2 `CPUQuota=180%`, `MemoryMax=2600M`).
+> **Video Final:** `output/kenapa-sabun-hilangkan-minyak-011.mp4` (`28.5 MB`, `52.000s`, `2.340 frame @ 45/1 FPS`, `H.264 High L4.0`, `yuv420p`, `BT.709`, `+faststart`, `AAC LC 48 kHz Stereo`).
+> **Audio Final:** ElevenLabs V4 (`Afri`, `50.442s`) + 9 layer Freesound *sidechain-ducked* -> **`-16.3 LUFS`**, **`LRA 2.1 LU`**, **Peak `-1.4 dBFS`**, `SILENCES: none`.
+> **Visual QA:** `0` black frames, `0` unplanned white flashes, `MOTION mean diff 2.25`, 6 contact sheet diinspeksi visual; `frozen span [(1974, 2021)]` adalah jeda baca disengaja pada kartu kiri S6 (*Air Saja*).
 
 ## Tautan Dokumen Utama
 - [[research|Riset Ilmiah Polaritas, Surfaktan, Roll-Up & Misel]]
