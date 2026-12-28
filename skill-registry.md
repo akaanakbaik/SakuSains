@@ -2,7 +2,7 @@
 
 > **Tanggal Audit:** 2026-12-28
 > **Lingkungan Audit:** Linux VPS headless (4 core CPU, 7.8 GiB RAM, Node v24, Python 3.12, FFmpeg 6.1, `/usr/bin/google-chrome`).
-> **Cakupan:** Seluruh **23 entri skill baru** (21 repositori GitHub unik; `remotion-dev/skills` dideduplikasi dari #1 & #11; `anthropics/skills` memiliki 2 subpath `algorithmic-art` dan `canvas-design`), **15 repositori skill lama** (`mromidev/claude-animated-shorts` tercatat di kedua daftar), serta **1 sumber wajib tambahan** (`elevenlabs/skills`). Total: **36 repositori GitHub unik**.
+> **Cakupan:** Seluruh **23 entri skill baru** (21 repositori GitHub unik; `remotion-dev/skills` dideduplikasi dari #1 & #11; `anthropics/skills` memiliki 2 subpath `algorithmic-art` dan `canvas-design`), **15 repositori skill lama** (`mromidev/claude-animated-shorts` tercatat di kedua daftar), **1 sumber wajib tambahan** (`elevenlabs/skills`), serta **3 kandidat berkembang baru** (audit Video 012: `cinetic`, `blender-anything`, `explainer-video`). Total: **39 repositori GitHub unik**.
 > **Prinsip Kejujuran:** Skill hanya berstatus **Installed** apabila benar-benar terpasang lokal dan dapat dibaca agent. Repositori berlisensi terbatas, non-komersial, unreachable (404), atau membutuhkan runtime eksternal dicatat apa adanya tanpa klaim palsu.
 
 ---
@@ -64,6 +64,16 @@
 | No | Repository / Skill | HEAD Commit | Lisensi Aktual | Lokasi Lokal / Status | Kompatibilitas VPS | Peran dalam SakuSains |
 |---:|---|---|---|---|---|---|
 | 1 | `elevenlabs/skills` | `0b96c4747d` | MIT | `.agents/skills/elevenlabs-skills/` (13 `SKILL.md`) | Manual web UI only (hemat kredit; tanpa API berbayar otomatis) | Arahan voiceover ElevenLabs V4, audio tags, pengucapan, & kebijakan SFX |
+
+---
+
+## 3B. Kandidat Berkembang Baru (Audit Video 012, 2026-12-28)
+
+| No | Repository / Skill | HEAD Commit | Lisensi Aktual | Lokasi Lokal / Status | Kompatibilitas VPS | Peran dalam SakuSains |
+|---:|---|---|---|---|---|---|
+| 1 | `Leonxlnx/cinetic` | `07e41b240a` | MIT | Audit README & `SKILL.md` saja (tidak dipasang) | Sebagian (tool Python Skia/Playwright lokal tidak terpasang) | Adopsi prinsip motion direction, phrasing/waveform timing, *join* frame-by-frame inspection, *attack-on-contact* audio, quiet/mono check, & export QA |
+| 2 | `TiElixir/blender-anything` | `04adc9f149` | MIT | Audit README & `SKILL.md` saja (tidak dipasang) | Panduan saja (Blender 5 & `scipy` tidak terpasang di VPS) | Adopsi prinsip skala fisik nyata, pencocokan cahaya/eksposur footage ke 3D, & pelabelan jujur (*measured* vs *estimated/conceptual*) |
+| 3 | `doorlessai/explainer-video` | `342e7a0d4e` | MIT | Audit README & `LICENSE` saja (tidak dipasang) | Penuh secara prinsip (tanpa menyalin template kanal lain) | Adopsi prinsip struktur cutaway jelas & pemeriksaan batas/overlap teks otomatis (`readcheck`-style); identitas visual tetap 100% orisinal SakuSains |
 
 ---
 
