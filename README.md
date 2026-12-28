@@ -28,3 +28,13 @@ Media edukasi sains berbentuk video pendek vertikal (9:16) dalam Bahasa Indonesi
 | Video 008 | Kenapa Kita Bersin? | 51.0 detik | 1080 x 1920 (30 FPS) | https://cdn.owens.my.id/KknGh7UV.mp4 |
 | Video 009 | Kenapa Luka Bisa Sembuh Sendiri? | 52.5 detik | 1080 x 1920 (30 FPS) | https://cdn.owens.my.id/WoQPfHUE.mp4 |
 | Video 010 | Kenapa Mata Kita Berair Saat Memotong Bawang? | 52.0 detik | 1080 x 1920 (45 FPS) | https://cdn.owens.my.id/qScgvCCa.mp4 |
+| Video 011 | Kenapa Sabun Bisa Menghilangkan Minyak, Padahal Air dan Minyak Tidak Bisa Bercampur? | 52.0 detik | 1080 x 1920 (45 FPS) | https://cdn.owens.my.id/2klyxLjM.mp4 |
+
+## Website (`web/`)
+
+Aplikasi web SakuSains (Next.js + TypeScript + Tailwind CSS + Supabase) berada di direktori [`web/`](web/) agar terisolasi dari proyek produksi video Remotion di `videos/`.
+
+- [web/README.md](web/README.md) - Panduan instalasi, environment, perintah, dan struktur proyek
+- [web/docs/ARCHITECTURE.md](web/docs/ARCHITECTURE.md) - Arsitektur, strategi i18n, keamanan, dan catatan diskrepansi dokumen
+- [web/docs/SUPABASE_SETUP.md](web/docs/SUPABASE_SETUP.md) - Arsitektur integrasi dan keamanan Supabase
+- [web/docs/DEPLOYMENT.md](web/docs/DEPLOYMENT.md) - Panduan deployment Vercel (`sakusains.akaa.dev`)

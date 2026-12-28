@@ -1,10 +1,10 @@
 ---
 name: sakusains-global-production-audio-media
-version: 3.0.0
-description: Mandatory global SakuSains production skill v3.0.0. Unifies the audited old and new skill stack (see skill-registry.md), scientific research discipline, storytelling, upgraded 2D/3D/hybrid cinematography, deterministic Remotion + Three.js + GSAP + Lottie-web architecture, licensed real media & Freesound audio workflows, ElevenLabs V4 manual narration, 45 FPS VPS CPU-safe rendering, QA gates, and Obsidian episode memory.
+version: 3.1.0
+description: Mandatory global SakuSains production skill v3.1.0. Unifies the audited old and new skill stack (see skill-registry.md), scientific research discipline, storytelling, upgraded 2D/3D/hybrid cinematography, deterministic Remotion + Three.js + GSAP + Lottie-web architecture, licensed real media & Freesound audio workflows, ElevenLabs V4 manual narration, 45 FPS VPS CPU-safe rendering, QA gates, Obsidian episode memory, and mandatory final video upload to OwsCDN with README registration.
 ---
 
-# SakuSains Global Production Skill (v3.0.0)
+# SakuSains Global Production Skill (v3.1.0)
 
 > **Status:** Standar Global Aktif (ditingkatkan dari `2.0.0` berdasarkan evaluasi Video 001–010 dan audit 36 repositori GitHub unik).
 > **Registri Skill Lengkap:** Lihat [skill-registry.md](skill-registry.md).
@@ -20,7 +20,7 @@ Sebelum melakukan riset, naskah, storyboard, kode animasi, sourcing media/audio,
 3. `ALUR.md` (7-beat storytelling, tagline penutup wajib terucap, standar SFX terdengar jelas)
 4. `production-guide.md` (pipeline, subtitle lower-middle, publikasi 6 platform, CPU-safe VPS render)
 5. `EFFECTSOUND.md` v2.0.0 (segmentasi audio, ducking, automation, spectrogram/loudness QA, atribusi)
-6. `SKILL.md` v3.0.0 (dokumen ini) dan `skill-registry.md`
+6. `SKILL.md` v3.1.0 (dokumen ini) dan `skill-registry.md`
 7. Seluruh catatan relevan dari episode sebelumnya (Obsidian memory di `videos/video-XXX/memory.md` + `memory/`).
 
 Dilarang mengklaim suatu skill, API, aset, atau tool telah dipakai jika belum benar-benar digunakan dan dibuktikan pada artefak episode.
@@ -145,3 +145,109 @@ Menggabungkan `open-3d-skills`, `blender-skills` (lookdev principles), dan `Open
 3. Render & **inspeksi visual langsung** still lintas seluruh shot + transisi (cek Saku, subtitle, clipping, z-fighting, material, framing).
 4. Render MP4 (`preview` terlebih dahulu, baru `final` setelah audio ElevenLabs V4 terintegrasi), verifikasi `short_qa.py` (`0` black, `0` white, `0` frozen `>= 12f`), inspeksi `qa/sheet_*.jpg`, verifikasi `ffprobe` (`BT.709`, `yuv420p`, `High L4.0`, `45 FPS`, `48 kHz`), dan inspeksi spectrogram audio.
 5. Update Obsidian memory & commit Git terpisah yang bersih (tanpa `git reset --hard`, `git clean -fd`, atau force push).
+6. **Upload Video Final ke OwsCDN & Registrasi README (WAJIB):** Upload file MP4 final yang sudah lolos QA ke OwsCDN (`https://cdn.owens.my.id/api.php`, `expire=never`), verifikasi `HTTP 200` + `Content-Length` cocok byte-per-byte dengan `curl -fsSI`, lalu catat URL terverifikasi di root `README.md` (`## Daftar Video Final (CDN)`), `videos/video-XXX/README.md`, `qa-report.md`, dan Obsidian `memory.md` sebelum episode dinyatakan selesai.
+
+---
+
+## 11. Standar Wajib Upload Video Final ke OwsCDN & Registrasi README
+
+> **Aturan Permanen (Wajib di Akhir Setiap Produksi Video Final):**
+> Setiap episode SakuSains yang telah lolos final QA **wajib diunggah ke OwsCDN (`https://cdn.owens.my.id/api.php`)** dengan `expire=never` pada tahap akhir produksi. URL CDN yang telah diverifikasi (`HTTP 200` dan `Content-Length` cocok) wajib dicatat di:
+> 1. Root `README.md` pada tabel `## Daftar Video Final (CDN)`
+> 2. `videos/video-XXX/README.md`
+> 3. `videos/video-XXX/qa-report.md`
+> 4. Obsidian memory `videos/video-XXX/memory.md` (dan `memory/production-memory.md`)
+
+### Aturan Keamanan OwsCDN
+- Simpan respons JSON mentah hasil upload (yang memuat `deleteToken` per-file) **hanya secara lokal** di dalam folder ter-gitignore `videos/video-XXX/output/owscdn-upload.json` dengan izin `chmod 600`.
+- Simpan cookie identitas lokal (jika dipakai) di luar repository Git (mis. `/root/.owscdn-cookies`, `chmod 600`).
+- **DILARANG** mencetak `deleteToken` atau isi cookie ke log/stdout, dan **DILARANG** melakukan commit `deleteToken`, cookie, atau secret apa pun ke Git maupun Markdown.
+- Jangan pernah mengklaim upload berhasil sebelum memverifikasi respons JSON API dan menjalankan pengecekan `HEAD` (`HTTP 200` + `Content-Length` sesuai ukuran file lokal).
+
+### Referensi API OwsCDN (JavaScript)
+
+```javascript
+const OWSCDN_API = 'https://cdn.owens.my.id/api.php';
+// Catatan: credentials:'include' di bawah hanya relevan kalau script ini dijalankan dari
+// halaman di domain YANG SAMA dengan OWSCDN_API (endpoint tidak mengirim header CORS).
+// Untuk integrasi dari website lain, panggil fungsi-fungsi ini dari backend kamu sendiri.
+
+// Upload satu atau beberapa file privat. expire: 'never' | '1h' | '6h' | '1d' | '3d' | '7d' | '30d'
+// Endpoint ini hanya untuk upload privat. Upload file publik tidak didukung lewat
+// integrasi luar — hanya tersedia dari halaman OwsCDN ini sendiri.
+async function uploadFile(files, { expire = 'never' } = {}) {
+  const fd = new FormData();
+  fd.append('action', 'upload');
+  fd.append('expire', expire);
+  for (const file of files) fd.append('files[]', file);
+
+  const res = await fetch(OWSCDN_API, {
+    method: 'POST',
+    credentials: 'include',
+    body: fd
+  });
+  return res.json();
+}
+
+// Ambil daftar semua file milik identitas browser ini
+async function listFiles() {
+  const res = await fetch(`${OWSCDN_API}?action=list`, {
+    credentials: 'include'
+  });
+  return res.json();
+}
+
+// Hapus file: cukup key + deleteToken, TIDAK butuh cookie/session sama sekali.
+// deleteToken adalah rahasia per-file (dikembalikan hanya ke pengunggah lewat respons
+// uploadFile()/listFiles(), tidak pernah muncul di ?action=public_list). Karena tidak
+// bergantung cookie, fungsi ini aman dipanggil dari BACKEND kamu sendiri kalau OwsCDN
+// diintegrasikan ke website lain — tinggal simpan key+deleteToken tiap upload di database
+// kamu. Catatan: panggilan langsung dari browser di domain lain akan ditolak (403) sebagai
+// proteksi CSRF; untuk integrasi lintas-domain, panggil endpoint ini dari server kamu.
+async function deleteFile(key, deleteToken) {
+  const res = await fetch(`${OWSCDN_API}?action=delete`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+    body: 'key=' + encodeURIComponent(key) + '&token=' + encodeURIComponent(deleteToken)
+  });
+  return res.json();
+}
+
+// Cek info penggunaan ruang penyimpanan
+async function getStorageInfo() {
+  const res = await fetch(`${OWSCDN_API}?action=storage`, {
+    credentials: 'include'
+  });
+  return res.json();
+}
+
+// --- Contoh pemakaian ---
+// const input = document.querySelector('input[type=file]');
+// uploadFile(input.files, { expire: '7d' })
+//   .then(res => console.log(res.uploaded)); // tiap item punya { key, deleteToken, url, ... }
+// listFiles().then(res => console.log(res.files)); // file milik sendiri juga menyertakan deleteToken
+// deleteFile('nama_key_file.jpg', 'deleteToken_dari_respons_upload_atau_list').then(res => console.log(res));
+```
+
+### Perintah Server-Side (`curl`) & Verifikasi Live
+
+```bash
+# 1. Upload video final MP4 dari VPS/backend (simpan respons berisi deleteToken di output/ yang ter-gitignore)
+umask 077
+curl -fsSL -X POST "https://cdn.owens.my.id/api.php" \
+  -b /root/.owscdn-cookies -c /root/.owscdn-cookies \
+  -F "action=upload" \
+  -F "expire=never" \
+  -F "files[]=@videos/video-XXX/output/<nama-video-final>.mp4" \
+  -o videos/video-XXX/output/owscdn-upload.json
+chmod 600 videos/video-XXX/output/owscdn-upload.json
+
+# 2. Verifikasi URL CDN publik (harus HTTP 200 dan Content-Length sama persis dengan ukuran file lokal)
+curl -fsSI "<VERIFIED_CDN_URL>"
+```
+
+### Format Baris Wajib di Root `README.md` (`## Daftar Video Final (CDN)`)
+
+```markdown
+| Video XXX | <Judul Episode> | <Durasi> detik | 1080 x 1920 (45 FPS) | <VERIFIED_CDN_URL> |
+```

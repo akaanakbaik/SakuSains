@@ -1,5 +1,5 @@
 ---
-title: "QA Report (15-Point Audit) — Video 011 (Stage 1)"
+title: "QA Report (15-Point Audit) - Video 011 (Final)"
 date: 2026-12-28
 tags:
   - sakusains
@@ -10,7 +10,8 @@ status: final-qa-passed
 
 # Laporan Quality Assurance (15 Poin) - SakuSains Video 011 (FINAL)
 
-> **Status Akhir:** **FINAL QA PASSED** (`output/kenapa-sabun-hilangkan-minyak-011.mp4`, **`29,919,303 bytes` / `28.5 MB`**, **`52.000s`**, **`2.340 frame @ 45/1 FPS`**, `H.264 High L4.0`, `CRF 16`, `yuv420p`, **`BT.709`**, `+faststart`, `AAC LC 48 kHz Stereo`, **`-16.3 LUFS`**, **`LRA 2.1 LU`**, **Peak `-1.4 dBFS`**, `SILENCES: none`).
+> **Status Akhir:** **FINAL QA PASSED & UPLOADED TO OWSCDN** (`output/kenapa-sabun-hilangkan-minyak-011.mp4`, **`29,919,303 bytes` / `28.5 MB`**, **`52.000s`**, **`2.340 frame @ 45/1 FPS`**, `H.264 High L4.0`, `CRF 16`, `yuv420p`, **`BT.709`**, `+faststart`, `AAC LC 48 kHz Stereo`, **`-16.3 LUFS`**, **`LRA 2.1 LU`**, **Peak `-1.4 dBFS`**, `SILENCES: none`).
+> **CDN Final (OwsCDN):** [https://cdn.owens.my.id/2klyxLjM.mp4](https://cdn.owens.my.id/2klyxLjM.mp4) (`HTTP/2 200`, `content-type: video/mp4`, `content-length: 29919303`, `expire=never`).
 > **Catatan Jujur Listening QA:** Server VPS headless tanpa speaker fisik; verifikasi audio dilakukan melalui `ebur128`, `silencedetect`, `audio-spectrogram.png`, dan `narration-waveform.png`. Disarankan cek dengar akhir pada headphone/speaker ponsel sebelum publikasi.
 
 ---
@@ -68,4 +69,5 @@ FRAMES 2340; black []; unplanned white []; frozen spans >=12f [(1974, 2021)]
 POPS: [6, 8, 281]
 MOTION mean diff 2.25; frames with diff<0.3 (held): 529 (23%)
 ORPHAN CHROME: CLEAN (0)
+OWSCDN: https://cdn.owens.my.id/2klyxLjM.mp4 (HTTP/2 200, video/mp4, 29919303 bytes, expire=never)
 ```

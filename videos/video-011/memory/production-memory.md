@@ -6,7 +6,7 @@ tags:
   - video-011
   - memory
   - lessons-learned
-status: stage-1-complete
+status: final-uploaded-owscdn
 ---
 
 # Catatan Memori Produksi & Pelajaran Kunci — Video 011
@@ -30,4 +30,5 @@ status: stage-1-complete
 - **Narasi ElevenLabs V4:** `assets/audio/source/narration-original.mp3` (`50.442s`, `44.1 kHz Mono`, `-21.1 LUFS`) -> `narration-segments.json` (12 segmen, `0.30s` lead-in) -> master sidechain-ducked `public/audio/final-mix.mp3` (`52.032s`, `48 kHz Stereo`).
 - **Video Final (`output/kenapa-sabun-hilangkan-minyak-011.mp4`):** `29,919,303 bytes` (`28.5 MB`), `1080×1920`, **`45/1 FPS`**, **`2.340 frame`**, **`52.000s`**, `H.264 High L4.0`, `yuv420p`, `BT.709`, `+faststart`, `AAC LC 48 kHz Stereo`, **`-16.3 LUFS`**, **`LRA 2.1 LU`**, **Peak `-1.4 dBFS`**, `SILENCES: none`, `black []`, `white []`, `MOTION mean diff 2.25`.
 - **Contact Sheets:** 39 sheet dihasilkan; 6 sheet representatif (`0000`, `0480`, `1080`, `1620`, `1980`, `2220`) diinspeksi visual dan lolos penuh. `frozen span [(1974, 2021)]` terkonfirmasi sebagai jeda baca disengaja (~1.04s) pada kartu kiri *Air Saja* di Shot 6.
+- **Distribusi OwsCDN:** Diunggah via `https://cdn.owens.my.id/api.php` (`expire=never`) ke [https://cdn.owens.my.id/2klyxLjM.mp4](https://cdn.owens.my.id/2klyxLjM.mp4) (`HTTP/2 200`, `content-type: video/mp4`, `content-length: 29919303`, cocok byte-per-byte). Respons mentah berisi `deleteToken` disimpan lokal di `output/owscdn-upload.json` (`chmod 600`, ter-gitignore).
 - **Pelajaran Render:** `systemd-run` cgroup v2 (`CPUQuota=180%`, `MemoryMax=2600M`) aman untuk render chunk resumable tahan putus SSH, tetapi untuk `short_qa.py` (memuat seluruh 2.340 frame numpy ke RAM ~1.8 GB) jalankan di luar `MemoryHigh=1800M` agar tidak ter-throttle.
