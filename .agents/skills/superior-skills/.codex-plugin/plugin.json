@@ -1,0 +1,36 @@
+{
+  "name": "superior-skills",
+  "version": "3.1.0",
+  "description": "Evidence-based code review, engineering, delivery, reliability, performance, database, debugging, testing, UX, interface, documentation, and API security workflows for coding agents.",
+  "author": {
+    "name": "KodekaTeam"
+  },
+  "license": "MIT",
+  "keywords": [
+    "ai-slop",
+    "ui-design",
+    "design-rules",
+    "copy-rules",
+    "agent-skills",
+    "code-review",
+    "performance",
+    "database",
+    "debugging",
+    "testing",
+    "delivery",
+    "reliability",
+    "ui",
+    "ux",
+    "accessibility"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Superior Skills",
+    "shortDescription": "Contextual engineering skills",
+    "longDescription": "Review, shape experiences, measure, design data, diagnose, build, test, deliver, operate reliably, secure, and document software changes using project evidence and focused reusable skills.",
+    "developerName": "KodekaTeam",
+    "category": "Productivity",
+    "composerIcon": "./assets/logo-colored-transparent.png",
+    "logo": "./assets/logo-colored-transparent.png"
+  }
+}

@@ -1,6 +1,6 @@
 # ALUR.md — Alur Cerita, Ciri Khas Wajib & Checklist Permanen SakuSains
 
-> **Status:** Dokumen Global Wajib (dibaca bersama `Brand.md`, `Saku.md`, `production-guide.md`, `EFFECTSOUND.md`, dan `SKILL.md` sebelum memproduksi Video 007 dan seterusnya).
+> **Status:** Dokumen Global Wajib (diperbarui ke standar `45 FPS native` v3.0.0 bersama `Brand.md`, `Saku.md`, `production-guide.md`, `EFFECTSOUND.md` v2.0.0, `SKILL.md` v3.0.0, dan `skill-registry.md`).
 > **Disusun dari audit seluruh episode Video 001 hingga Video 006** agar ciri khas SakuSains tidak pernah terlupakan lagi.
 
 ---
@@ -66,24 +66,28 @@ Gunakan alur ini sebagai kerangka cerita (boleh divariasikan secara kreatif sesu
 ## 4. Ciri Khas Visual & Teknis Permanen (Dari Evaluasi Video 001–006)
 
 - **Identitas Karakter Saku (`Saku.md`):** Usia visual ~19 tahun, kulit `#D9A77F`, rambut `#25272B` belah menyamping ke kanan karakter, kacamata hitam matte `#252525`, jas lab putih `#F4F4F2`, kaus dalam navy `#263B59`, bahu kapsul membulat, 5 jari jelas, kedipan 4 frame, **DILARANG `flipX`**.
-- **Format & Durasi:** Vertikal `9:16`, `1080 × 1920`, `30 FPS`, durasi ketat **`50–55 detik`** (~`115–122 kata` termasuk tagline penutup di `voice.txt` pada kecepatan alami ElevenLabs V4 `~2.30–2.42 kata/detik`).
-- **Film Full-Bleed & Subtitle Safe Area:** Visual 2D/3D/real footage memenuhi seluruh `1080 × 1920` (tanpa sabuk gelap kosong di bawah). Subtitle berada di *lower-middle* **`bottom: 400–420px`**, margin kiri-kanan `84px`, **maksimal 2 baris**, font tegas kontras tinggi dengan sorotan warna selektif hanya pada kata kunci.
-- **Hybrid Real Media × 2D × 3D:** Gunakan foto/video nyata berlisensi (Wikimedia Commons / Pixabay) untuk realisme manusia & alam, 3D (`Three.js` / `@remotion/three`) untuk mekanisme ilmiah tak kasatmata, dan 2D untuk Saku, label anatomi ringkas, serta subtitle.
-- **Anti-Slop & Kualitas Ekspor:** Nol em-dash (`—`), nol komentar di `src/`, nol z-fighting/black/white/frozen frames (`short_qa.py`), ekspor `H.264 High L4.0`, `CRF 16`, `yuv420p`, `BT.709`, `+faststart`, `AAC LC 48 kHz Stereo`.
-- **Publikasi & Memori:** Wajib ada `captionandtag.md` (6 platform, **semua hashtag huruf kecil**), `asset-register.md`, `audio-cues.md`, `skill-audit.md`, `qa-report.md`, dan catatan Obsidian di `memory.md` + `memory/`.
+- **Format & Durasi:** Vertikal `9:16`, `1080 × 1920`, **`45 FPS` native** (standar mulai Video 010+), durasi ketat **`50–55 detik`** (maksimum `57 detik` / `2.565 frame`; ~`115–124 kata` termasuk tagline penutup di `voice.txt` pada kecepatan alami ElevenLabs V4 `~2.30–2.42 kata/detik`).
+- **Film Full-Bleed & Subtitle Safe Area:** Visual 2D/3D/real footage memenuhi seluruh `1080 × 1920` (tanpa sabuk gelap kosong di bawah). Subtitle berada di *lower-middle* **`bottom: 420px`**, margin kiri-kanan `84px`, **maksimal 2 baris**, font tegas kontras tinggi (WCAG AA) dengan sorotan warna selektif hanya pada kata kunci, mengikuti referensi `https://cdn.owens.my.id/xmhE0imh.jpg`.
+- **Hybrid Real Media × 2D × 3D:** Gunakan foto/video nyata berlisensi (Wikimedia Commons / Pixabay) untuk realisme manusia & alam, 3D (`Three.js` / `@remotion/three`) untuk mekanisme ilmiah tak kasatmata, dan 2D (SVG leader callouts, diagram animasi, GSAP easing, Lottie-web deterministik) untuk Saku, label ringkas, serta subtitle.
+- **Anti-Slop & Kualitas Ekspor:** Nol em-dash (`—`), nol komentar AI-slop di `src/`, nol z-fighting/black/white/frozen frames (`short_qa.py`), ekspor `H.264 High L4.0`, `CRF 16`, `yuv420p`, `BT.709`, `+faststart`, `AAC LC 48 kHz Stereo`, render VPS CPU-safe (`nice -n 19 ionice -c 3 --concurrency=1`).
+- **Publikasi & Memori:** Wajib ada `captionandtag.md` (6 platform, **semua hashtag huruf kecil**), `shotlist.md`, `asset-register.md`, `audio-cues.md`, `audio-mix-report.md`, `skill-audit.md`, `qa-report.md`, `production-report.md`, dan catatan Obsidian di `memory.md` + `memory/`.
 
 ---
 
-## 5. Rekam Jejak Ciri Khas Video 001–006
+## 5. Rekam Jejak Evolusi Video 001–010
 
-| Video | Topik | Durasi | Tagline Penutup Terucap | Catatan Evaluasi Kunci |
+| Video | Topik | Durasi & FPS | Tagline Penutup Terucap | Catatan Evaluasi Kunci |
 |---|---|---:|---|---|
-| **001** | Perkenalan SakuSains | `47.0s` | Ada | Fondasi karakter Saku; subtitle awal terlalu rendah (`54px`) -> diperbaiki mulai 002. |
-| **002** | Jantung Berdetak | `52.0s` | Ada | Standar subtitle `bottom: 400px`, bahu Saku membulat, wajib `captionandtag.md`. |
-| **003** | Cegukan | `62.0s` | Ada | Pelopor 2D+3D deterministik & SFX "HIK!" kuat; durasi >60s -> dikalibrasi di 004. |
-| **004** | Bermimpi Saat Tidur | `54.0s` | Ada | Full-bleed `1080×1920`, kalibrasi ~120 kata, memori Obsidian, larangan `flipX`. |
-| **005** | Menguap Menular | `54.0s` | **Terlewat** | Pelopor Hybrid Real Media × 2D × 3D; hashtag huruf kecil; tagline penutup terlewat. |
-| **006** | Merinding (Piloereksi) | `54.0s` | **Terlewat** | Integrasi Pixabay + Wikimedia + Freesound; tagline penutup terlewat & level SFX terlalu pelan (`-18` s.d. `-22 dB`). |
+| **001** | Perkenalan SakuSains | `47.0s` (30 FPS) | Ada | Fondasi karakter Saku; subtitle awal terlalu rendah (`54px`) -> diperbaiki mulai 002. |
+| **002** | Jantung Berdetak | `52.0s` (30 FPS) | Ada | Standar subtitle `bottom: 400px`, bahu Saku membulat, wajib `captionandtag.md`. |
+| **003** | Cegukan | `62.0s` (30 FPS) | Ada | Pelopor 2D+3D deterministik & SFX "HIK!" kuat; durasi >60s -> dikalibrasi di 004. |
+| **004** | Bermimpi Saat Tidur | `54.0s` (30 FPS) | Ada | Full-bleed `1080×1920`, kalibrasi ~120 kata, memori Obsidian, larangan `flipX`. |
+| **005** | Menguap Menular | `54.0s` (30 FPS) | **Terlewat** | Pelopor Hybrid Real Media × 2D × 3D; hashtag huruf kecil; tagline penutup terlewat. |
+| **006** | Merinding (Piloereksi) | `54.0s` (30 FPS) | **Terlewat** | Integrasi Pixabay + Wikimedia + Freesound; tagline penutup terlewat & level SFX terlalu pelan (`-18` s.d. `-22 dB`). |
+| **007** | Makanan Hambar Saat Pilek | `52.0s` (30 FPS) | Ada | Pemulihan tagline wajib & 7-layer SFX terdengar jelas (`-8` s.d. `-12 dB`). |
+| **008** | Kenapa Kita Bersin? | `51.0s` (30 FPS) | Ada | `audio-mix-report.md`, `visual-research.md`, `publishing-kit.md` standar penuh. |
+| **009** | Kenapa Luka Bisa Sembuh? | `52.5s` (30 FPS) | Ada | 4 modul 3D biologis berkelanjutan, nol komentar slop di `src/`. |
+| **010** | Mata Berair Potong Bawang | `52.0s` (**45 FPS**) | Ada | Pelopor standar **45 FPS native**, 9-layer `-16.2 LUFS` mix, CPU-safe VPS render. |
 
 ---
 

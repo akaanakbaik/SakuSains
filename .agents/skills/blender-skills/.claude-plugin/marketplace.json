@@ -1,0 +1,12 @@
+{
+  "name": "blender-agent-skills",
+  "description": "Blender 5.2 LTS and 5.3 workflows for AI agents",
+  "owner": { "name": "EL4CTEO" },
+  "plugins": [
+    {
+      "name": "blender-agent-skills",
+      "source": "./",
+      "description": "28 Blender skills and 45 headless tools for creating, animating, rendering and verifying assets"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>With and without skills · Blender Agent Skills</title>
+    <meta
+      name="description"
+      content="Six Blender experiments with Claude Sonnet 5.5. Compare the renders, animation, prompts, time and measured results."
+    />
+    <link rel="icon" href="media/blender.png" />
+    <link rel="preload" href="fonts/manrope-700.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="compare.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap top">
+        <a class="brand" href="https://github.com/EL4CTEO/blender-skills"
+          ><img src="media/blender.png" width="39" height="32" alt="" />Blender Agent Skills</a
+        >
+        <nav>
+          <button id="method">Method</button
+          ><a class="repo" href="https://github.com/EL4CTEO/blender-skills"
+            >GitHub <span aria-hidden="true">↗</span></a
+          >
+        </nav>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="intro">
+        <div>
+          <h1>With and without skills</h1>
+          <p>
+            Same brief, two independent Claude Code sessions. One used Blender Python alone. The other had 28
+            skills and 45 tools available. No follow-ups or subagents.
+          </p>
+        </div>
+        <span class="byline">Claude Sonnet 5.5 <i></i> Blender 5.3.1</span>
+      </div>
+      <div class="controls">
+        <div id="scenes" role="group" aria-label="Choose a task"></div>
+        <span class="byline">6 tasks <i></i> 12 sessions</span>
+      </div>
+      <section aria-label="Render comparison">
+        <div class="task-title">
+          <h2 id="name"></h2>
+          <span id="kind"></span>
+          <button id="prompt">Full prompts ↗</button>
+        </div>
+        <p id="description"></p>
+        <details id="setup" open>
+          <summary>Instructions for each session</summary>
+          <div id="conditions"></div>
+        </details>
+        <div class="subline">
+          <div class="actions">
+            <div class="views" role="group" aria-label="Comparison layout">
+              <button id="split" aria-pressed="true">
+                <svg aria-hidden="true" viewBox="0 0 20 20"><path d="M7 4H2v12h5m6-12h5v12h-5M10 1v18" /></svg
+                >Slider
+              </button>
+              <button id="pair" aria-pressed="false">
+                <svg aria-hidden="true" viewBox="0 0 20 20">
+                  <rect x="2" y="4" width="6" height="12" rx="1" />
+                  <rect x="12" y="4" width="6" height="12" rx="1" /></svg
+                >Side by side
+              </button>
+              <button id="motion" hidden>Animation</button>
+            </div>
+            <select hidden id="versus" aria-label="Choose which files to compare">
+              <option value="pair">Without vs with skills</option>
+              <option value="plain">Original vs without</option>
+              <option value="skills">Original vs with</option>
+            </select>
+          </div>
+          <div class="actions">
+            <button hidden id="source">Original scene</button>
+            <button hidden id="guide" aria-pressed="false">Safe area</button>
+            <button hidden id="wire" aria-pressed="false">Wireframe</button>
+            <button hidden id="stack" aria-pressed="false">Stack videos</button>
+            <button id="detail" aria-pressed="false">Detail</button>
+          </div>
+        </div>
+        <div id="stage"></div>
+        <div id="transport" hidden></div>
+        <div class="summary"><span id="hint"></span><button id="expand">Full size ↗</button></div>
+        <div id="outputs"></div>
+      </section>
+      <section class="evidence">
+        <div>
+          <span class="eyebrow">WHAT CHANGED</span>
+          <h2 id="takeaway"></h2>
+          <p id="context"></p>
+          <p id="delta"></p>
+          <div id="skill-links"></div>
+        </div>
+        <div id="metrics"></div>
+      </section>
+      <details id="allruns">
+        <summary>Time and tool calls for all six tasks</summary>
+        <p>
+          One run per condition. Sessions shared a PC, so timing includes competition for the same hardware.
+        </p>
+        <table>
+          <thead>
+            <tr>
+              <th>Task</th>
+              <th>Without skills</th>
+              <th>With skills</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </details>
+      <div class="footer">
+        <a href="https://github.com/EL4CTEO/blender-skills">Blender Agent Skills</a
+        ><a href="previous.html">Previous comparison</a><a href="results.json" download>Results JSON ↓</a
+        ><a href="protocol/briefs.json" download>Prompts JSON ↓</a>
+      </div>
+      <p id="status" role="status">Loading results…</p>
+      <noscript
+        >Enable JavaScript for the interactive viewer, or use the links above to read the prompts and
+        measurements.</noscript
+      >
+    </main>
+    <dialog id="modal" aria-labelledby="modal-heading">
+      <div class="dialogbar">
+        <h2 id="modal-heading"></h2>
+        <button id="close" aria-label="Close dialog">✕</button>
+      </div>
+      <div id="content"></div>
+    </dialog>
+  </body>
+</html>

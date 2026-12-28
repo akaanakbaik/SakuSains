@@ -1,11 +1,11 @@
 SAKUSAINS — PRODUCTION GUIDE
 
-Version: 1.0
-Status: Official Production Guidelines
+Version: 2.0
+Status: Official Production Guidelines (updated for v3.0.0 global upgrade & 45 FPS native standard)
 Brand: SakuSains
 Primary Language: Indonesian
-Primary Format: Short Educational Videos
-Target Duration: Approximately 30 seconds
+Primary Format: Short Educational Videos (1080 × 1920, 45 FPS native)
+Target Duration: 50–55 seconds (max 57 seconds / 2,565 frames)
 
 1. PURPOSE
 
@@ -347,8 +347,14 @@ VPS CPU-Safe Render Standard (Berlaku mulai Video 010+)
 - Untuk menjaga beban CPU VPS tetap rendah saat render Remotion + Three.js (`swangle`) tanpa mengurangi kualitas visual/CRF/FPS:
   - Jalankan render dengan prioritas terendah CPU & I/O: `nice -n 19 ionice -c 3`.
   - Gunakan `--concurrency=1` pada VPS 4-core yang berbagi beban dengan layanan lain (bot/Docker/Pterodactyl).
+  - Untuk render panjang yang tahan putus SSH dan aman beban VPS, jalankan dalam chunk resumable melalui `systemd-run` cgroup v2 (`CPUQuota=180%`, `MemoryHigh=1800M`, `MemoryMax=2600M`, `Nice=19`, `IOSchedulingClass=idle`, `KillMode=control-group`).
   - Batasi thread `ffmpeg` encoding dengan `-threads 2` agar minimal 2 core tetap tersedia untuk layanan lain.
-  - Pastikan tidak ada proses `chrome-headless-shell` tersisa setelah render selesai.
+  - Bersihkan `/tmp/remotion-*` dan `/tmp/puppeteer_dev_chrome_profile-*` antar chunk, serta pastikan tidak ada proses `chrome-headless-shell` tersisa setelah render selesai.
+
+Standar Dokumentasi Episode & Skill Registry (Berlaku mulai Video 011+)
+
+- Lihat [SKILL.md](SKILL.md) (`v3.0.0`), [skill-registry.md](skill-registry.md), dan [EFFECTSOUND.md](EFFECTSOUND.md) (`v2.0.0`).
+- Wajib sertakan `research.md`, `visual-research.md`, `storyboard.md`, `shotlist.md`, `voice.txt`, `voice-direction.md`, `audio-cues.md`, `audio-mix-report.md`, `asset-register.md`, `skill-audit.md`, `production-report.md`, `qa-report.md`, `publishing-kit.md`, `captionandtag.md`, serta Obsidian memory (`memory.md` + `memory/`).
 
 Color
 
@@ -776,7 +782,7 @@ Setiap video merupakan kesempatan untuk membuat penonton mengenal sesuatu yang s
 SakuSains — Kenali Dunia, Pahami Sains.
 
 Document: production-guide.md
-Version: 1.0
+Version: 2.0
 Brand: SakuSains
 Status: Official Production Guide
 
