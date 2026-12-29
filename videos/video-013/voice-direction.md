@@ -6,7 +6,7 @@ tags:
   - video-013
   - voice-direction
   - elevenlabs-v4
-status: phase-1-awaiting-tts
+status: final-tts-integrated
 ---
 
 # Arahan Narasi ElevenLabs V4: Video 013

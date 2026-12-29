@@ -6,7 +6,7 @@ tags:
   - video-013
   - audio-design
   - mixing
-status: phase-1-plan-only
+status: final-mastered
 ---
 
 # Perencanaan Audio, Soundscape, & Mixing: Video 013

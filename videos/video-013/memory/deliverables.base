@@ -1,0 +1,10 @@
+filters:
+  and:
+    - file.inFolder("videos/video-013")
+views:
+  - type: table
+    name: Deliverables Video 013
+    order:
+      - file.name
+      - file.ext
+      - file.size

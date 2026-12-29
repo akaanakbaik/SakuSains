@@ -1,0 +1,93 @@
+{
+  "method": "numpy 10ms RMS VAD (-36dB, min_gap=0.18s) cross-checked with ffmpeg silencedetect (-34dB); Whisper/MFA unavailable on VPS",
+  "source_file": "assets/audio/source/narration-original.mp3",
+  "source_duration_sec": 54.674,
+  "time_stretch_applied": 1.0,
+  "target_master_sec": 60.0,
+  "target_frames_45fps": 2700,
+  "segment_count": 9,
+  "segments": [
+    {
+      "id": 1,
+      "raw_start": 0.0,
+      "raw_end": 5.49,
+      "gap_inserted_before_sec": 0.55,
+      "video_start": 0.55,
+      "video_end": 6.04,
+      "text": "Lihat paku besi ini. Magnetnya belum menyentuh, tapi pakunya sudah bergeser mendekat..."
+    },
+    {
+      "id": 2,
+      "raw_start": 5.49,
+      "raw_end": 8.9,
+      "gap_inserted_before_sec": 0.55,
+      "video_start": 6.59,
+      "video_end": 10.0,
+      "text": "Kok bisa? Dari mana datangnya tarikan tanpa sentuhan ini?"
+    },
+    {
+      "id": 3,
+      "raw_start": 8.9,
+      "raw_end": 15.18,
+      "gap_inserted_before_sec": 0.25,
+      "video_start": 10.25,
+      "video_end": 16.53,
+      "text": "Rahasianya ada di sekitar magnet. Meski tampak kosong, ruang itu dipenuhi medan magnet yang tak terlihat."
+    },
+    {
+      "id": 4,
+      "raw_start": 15.18,
+      "raw_end": 24.555,
+      "gap_inserted_before_sec": 0.45,
+      "video_start": 16.98,
+      "video_end": 26.355,
+      "text": "Di dalam besi, atom-atomnya punya sifat magnetik yang berkelompok membentuk wilayah bernama domain magnetik. Awalnya, arahnya acak sehingga saling meniadakan."
+    },
+    {
+      "id": 5,
+      "raw_start": 24.555,
+      "raw_end": 31.415,
+      "gap_inserted_before_sec": 0.25,
+      "video_start": 26.605,
+      "video_end": 33.465,
+      "text": "Saat magnet mendekat, medannya mengubah susunan itu. Domain yang searah membesar, sementara yang lain bergeser sejajar."
+    },
+    {
+      "id": 6,
+      "raw_start": 31.415,
+      "raw_end": 39.255,
+      "gap_inserted_before_sec": 0.2,
+      "video_start": 33.665,
+      "video_end": 41.505,
+      "text": "Hasilnya, besi ikut termagnetisasi! Sisi terdekatnya membentuk kutub berlawanan, lalu gaya tarik menggerakkan paku hingga menempel."
+    },
+    {
+      "id": 7,
+      "raw_start": 39.255,
+      "raw_end": 46.97,
+      "gap_inserted_before_sec": 0.9,
+      "video_start": 42.405,
+      "video_end": 50.12,
+      "text": "Menariknya, tidak semua logam tertarik sekuat besi. Tembaga dan aluminium tidak punya domain seperti itu, jadi reaksinya sangat lemah."
+    },
+    {
+      "id": 8,
+      "raw_start": 46.97,
+      "raw_end": 51.65,
+      "gap_inserted_before_sec": 0.25,
+      "video_start": 50.37,
+      "video_end": 55.05,
+      "text": "Jadi, meski tanpa sentuhan, medan magnet bekerja diam-diam di dalam besi."
+    },
+    {
+      "id": 9,
+      "raw_start": 51.65,
+      "raw_end": 54.674,
+      "gap_inserted_before_sec": 0.3,
+      "video_start": 55.35,
+      "video_end": 58.374,
+      "text": "SakuSains. Kenali Dunia, Pahami Sains!"
+    }
+  ],
+  "tail_resolve_sec": 1.626
+}

@@ -1,0 +1,5 @@
+node_modules/
+output/
+assets/audio/processed/
+qa/*.png
+qa/*.jpg

@@ -1,0 +1,18 @@
+{
+  "nodes": [
+    { "id": "research", "type": "text", "text": "Riset Ilmiah\n(OpenStax, Feynman, MagLab)", "x": 0, "y": 0, "width": 260, "height": 90 },
+    { "id": "voice", "type": "text", "text": "ElevenLabs V4\n(Afri, 54.674s -> 60.0s)", "x": 320, "y": 0, "width": 260, "height": 90 },
+    { "id": "audio", "type": "text", "text": "Mastering 14-Bus\n(-16.4 LUFS, -1.9 dBFS)", "x": 640, "y": 0, "width": 260, "height": 90 },
+    { "id": "visual", "type": "text", "text": "Remotion + Three.js\n(45 FPS, 2.700f, Saku.md)", "x": 320, "y": 150, "width": 260, "height": 90 },
+    { "id": "render", "type": "text", "text": "PID-1 systemd-run\n(5 chunks, CPU-safe)", "x": 640, "y": 150, "width": 260, "height": 90 },
+    { "id": "qa", "type": "text", "text": "QA + OwsCDN\n(short_qa, BT.709, README)", "x": 960, "y": 75, "width": 260, "height": 90 }
+  ],
+  "edges": [
+    { "id": "e1", "fromNode": "research", "fromSide": "right", "toNode": "voice", "toSide": "left" },
+    { "id": "e2", "fromNode": "voice", "fromSide": "right", "toNode": "audio", "toSide": "left" },
+    { "id": "e3", "fromNode": "research", "fromSide": "bottom", "toNode": "visual", "toSide": "left" },
+    { "id": "e4", "fromNode": "audio", "fromSide": "bottom", "toNode": "render", "toSide": "top" },
+    { "id": "e5", "fromNode": "visual", "fromSide": "right", "toNode": "render", "toSide": "left" },
+    { "id": "e6", "fromNode": "render", "fromSide": "right", "toNode": "qa", "toSide": "left" }
+  ]
+}

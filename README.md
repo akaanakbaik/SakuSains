@@ -30,6 +30,7 @@ Media edukasi sains berbentuk video pendek vertikal (9:16) dalam Bahasa Indonesi
 | Video 010 | Kenapa Mata Kita Berair Saat Memotong Bawang? | 52.0 detik | 1080 x 1920 (45 FPS) | https://cdn.owens.my.id/qScgvCCa.mp4 |
 | Video 011 | Kenapa Sabun Bisa Menghilangkan Minyak, Padahal Air dan Minyak Tidak Bisa Bercampur? | 52.0 detik | 1080 x 1920 (45 FPS) | https://cdn.owens.my.id/2klyxLjM.mp4 |
 | Video 012 | Kenapa Jagung Bisa Meledak Menjadi Popcorn? | 60.0 detik | 1080 x 1920 (45 FPS) | https://cdn.owens.my.id/ydy2zKgl.mp4 |
+| Video 013 | Kenapa Magnet Bisa Menarik Besi Tanpa Menyentuhnya? | 60.0 detik | 1080 x 1920 (45 FPS) | https://cdn.owens.my.id/NOYLzZle.mp4 |
 
 ## Website (`web/`)
 

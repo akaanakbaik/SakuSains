@@ -6,7 +6,7 @@ tags:
   - video-013
   - skill-audit
   - licensing
-status: phase-1-audit-complete
+status: phase-2-complete
 ---
 
 # Audit Skill & Ekosistem Produksi: Video 013

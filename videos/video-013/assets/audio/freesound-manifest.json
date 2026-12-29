@@ -1,0 +1,123 @@
+[
+  {
+    "prefix": "foley_nail_slide",
+    "id": 423662,
+    "name": "Can sliding across wooden desk",
+    "author": "KieranKeegan",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://freesound.org/people/KieranKeegan/sounds/423662/",
+    "duration": 2.46,
+    "bytes": 59712,
+    "local_path": "assets/audio/source/foley_nail_slide_423662.mp3"
+  },
+  {
+    "prefix": "foley_magnet_glide",
+    "id": 329358,
+    "name": "Knife on Jeans.wav",
+    "author": "bassoonrckr",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://freesound.org/people/bassoonrckr/sounds/329358/",
+    "duration": 0.78,
+    "bytes": 21499,
+    "local_path": "assets/audio/source/foley_magnet_glide_329358.mp3"
+  },
+  {
+    "prefix": "sfx_field_shimmer",
+    "id": 846668,
+    "name": "Cb harmonics tremolo",
+    "author": "NikoletB",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://freesound.org/people/NikoletB/sounds/846668/",
+    "duration": 14.5,
+    "bytes": 319344,
+    "local_path": "assets/audio/source/sfx_field_shimmer_846668.mp3"
+  },
+  {
+    "prefix": "sfx_micro_transition",
+    "id": 349698,
+    "name": "light slow swoosh.mp3",
+    "author": "Mikes-MultiMedia",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://freesound.org/people/Mikes-MultiMedia/sounds/349698/",
+    "duration": 2.03,
+    "bytes": 48789,
+    "local_path": "assets/audio/source/sfx_micro_transition_349698.mp3"
+  },
+  {
+    "prefix": "amb_micro_crystal",
+    "id": 367480,
+    "name": "Deep Bass Drone.wav",
+    "author": "PRIM_ORDial",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://freesound.org/people/PRIM_ORDial/sounds/367480/",
+    "duration": 19.23,
+    "bytes": 465179,
+    "local_path": "assets/audio/source/amb_micro_crystal_367480.mp3"
+  },
+  {
+    "prefix": "sfx_domain_shift",
+    "id": 884397,
+    "name": "Astrarium_Gong_OneShot_020",
+    "author": "AstrariumRecords",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://freesound.org/people/AstrariumRecords/sounds/884397/",
+    "duration": 4.48,
+    "bytes": 99366,
+    "local_path": "assets/audio/source/sfx_domain_shift_884397.mp3"
+  },
+  {
+    "prefix": "foley_magnet_snap",
+    "id": 259553,
+    "name": "small metal object fall ",
+    "author": "nicktermer",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://freesound.org/people/nicktermer/sounds/259553/",
+    "duration": 2.0,
+    "bytes": 49728,
+    "local_path": "assets/audio/source/foley_magnet_snap_259553.mp3"
+  },
+  {
+    "prefix": "foley_copper_tap",
+    "id": 810185,
+    "name": "Single Coin Drop",
+    "author": "mokasza",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://freesound.org/people/mokasza/sounds/810185/",
+    "duration": 1.06,
+    "bytes": 27920,
+    "local_path": "assets/audio/source/foley_copper_tap_810185.mp3"
+  },
+  {
+    "prefix": "foley_aluminum_tap",
+    "id": 406261,
+    "name": "hit - glass - window 01.wav",
+    "author": "Anthousai",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://freesound.org/people/Anthousai/sounds/406261/",
+    "duration": 1.65,
+    "bytes": 39600,
+    "local_path": "assets/audio/source/foley_aluminum_tap_406261.mp3"
+  },
+  {
+    "prefix": "sfx_closing_chime",
+    "id": 878249,
+    "name": "UI Modal Open Chime",
+    "author": "Qvantor",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://freesound.org/people/Qvantor/sounds/878249/",
+    "duration": 0.99,
+    "bytes": 25296,
+    "local_path": "assets/audio/source/sfx_closing_chime_878249.mp3"
+  },
+  {
+    "prefix": "music_science",
+    "id": 503244,
+    "name": "Curious Ambience.wav",
+    "author": "Reg1n0ld",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://freesound.org/people/Reg1n0ld/sounds/503244/",
+    "duration": 182.89,
+    "bytes": 4178190,
+    "local_path": "assets/audio/source/music_science_503244.mp3"
+  }
+]

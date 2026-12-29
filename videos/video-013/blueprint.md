@@ -6,7 +6,7 @@ tags:
   - video-013
   - blueprint
   - storyboard
-status: phase-1-awaiting-tts
+status: final-uploaded-owscdn
 ---
 
 # Blueprint Produksi: SakuSains Video 013 (*The Invisible Force*)
