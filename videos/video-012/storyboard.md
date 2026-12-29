@@ -1,23 +1,26 @@
 ---
-title: "Storyboard: Kenapa Jagung Bisa Meledak Menjadi Popcorn? (Video 012)"
+title: "Storyboard Final (Locked 60.000s / 2.700f): Video 012"
 date: 2026-12-28
 tags:
   - sakusains
   - video-012
   - storyboard
-status: gate-1-pre-tts
+status: final-locked-60s
 ---
 
-# Storyboard: Video 012 (`60,000 detik` / `2.700 frame @ 45 FPS`)
+# Storyboard Final: Video 012 (`60,000 detik` / `2.700 frame @ 45 FPS`)
 
-> **Status:** Rencana Gerbang 1 (pra-TTS). Rentang frame dan durasi setiap shot akan diselaraskan secara presisi terhadap timestamp aktual file MP3 ElevenLabs V4 pada Gerbang 2, sementara total akhir dikunci tepat **`60,000 detik` (`2.700 frame`)**.
+> **Status:** **FINAL LOCKED** terhadap audio ElevenLabs V4 aktual (`narration-original.mp3`, `51.331s`) + jeda napas sinematik tanpa speed/pitch stretch (`narration-segments.json`, 9 segmen, resolve akhir `1.52s` hingga `f2700`).
 
-| Shot | Waktu (s) | Frame (`45 FPS`) | Lapisan Visual | Kamera & Transisi | Lighting & Palet | Narasi Terencana | Cue SFX Terencana |
-|---|---:|---:|---|---|---|---|---|
-| **S1: Hook** | `00.00–05.50` | `0–248` | Real Footage macro kernel di panci (crop 9:16, `<Sequence>`) + kinetic title singkat | Macro push-in halus (`scale 1.04 -> 1.14`) -> cross-dissolve 14f | Warm golden practical, `#121014` panci gelap, `#D98A2B` kernel | *"Biji jagung keras ini tampak diam di panci panas. Tapi sebentar lagi, ia meledak puluhan kali lebih besar. Kok bisa?"* | `A01` kernel jatuh + `A02` desis panas panci lembut |
-| **S2: Pemanasan** | `05.50–12.00` | `248–540` | Match-cut Real Footage -> 3D `HeatingPressureScene3D` (kernel organik di permukaan besi cor) + gauge suhu naik | Dolly-in menuruni tepi panci menuju permukaan kernel | Key warm makin kuat, kontras bayangan kontak tegas | *(Transisi visual panas naik + napas 0.4s sebelum kalimat berikutnya)* | `A02` sizzle halus + `A03` transisi whoosh tipis + awal `A04` ambien mikro |
-| **S3: Struktur Internal** | `12.00–22.00` | `540–990` | 3D `CutawayAnatomyScene3D` (perikarp terbelah, pati, kantong air, germ) + `AnatomyCallouts` SVG draw-on + **Saku** 2D (pose `explain`, kiri-bawah, tanpa `flipX`) | Cutaway fly-in menembus kulit -> slow orbit `32°` mengelilingi penampang | Studio mikro netral agar krem pati `#F7F1E1` & air biru-pucat jelas terbaca | *"Rahasianya ada di dalam. Di balik kulit kedap bernama perikarp, tersimpan pati padat dan sedikit air."* | `A04` ambien ruang + `A05` aksen molekuler halus (non-literal) |
-| **S4: Tekanan & Uap** | `22.00–33.00` | `990–1485` | 3D cutaway + `InstancedMesh` gelembung uap internal + stress heatmap ember halus pada perikarp + indikator `~177–180°C` & bar tekanan konseptual | Fast-controlled push-in + subtle micro-tremor tegangan di 2s terakhir | Deep amber thermal ramping (`#E85D2A` hemat) | *"Saat dipanaskan mendekati seratus delapan puluh derajat Celsius, air menjadi uap bertekanan tinggi. Kulit keras itu menahannya bagai panci presto mini, sementara pati melunak jadi gel panas."* | `A06` desis uap terkompresi naik + `A07` low tension bed (non-literal) |
-| **S5: Popping (Klimaks)** | `33.00–43.00` | `1485–1935` | 3D `CrackPopJumpScene3D` (6 tahap: deformasi -> retak tipis -> pelepasan uap -> busa pati mengembang & mengeras -> **"kaki" pati** melontarkan popcorn) + Lottie `steam-pop` -> match-cut singkat footage slow-mo | High-speed reveal pull-back + upward jump tracking parabola | Highlight terang terkendali pada busa krem `#F7F1E1` & uap tipis transparan | *"Begitu melewati batas kuatnya... kulit pun retak! Tekanan turun drastis, uap mendorong pati mengembang menjadi busa berpori yang seketika mengeras dan melontarkan popcorn."* | `A08` retakan kulit crisp -> (+6ms akustik terinspirasi) `A09` POP resonansi rongga + `A10` ekspansi busa & lepas landas |
-| **S6: Suara & Biji Gagal** | `43.00–52.00` | `1935–2340` | 3D slow-rotate popcorn & rongga uap + `AcousticWaveOverlay` (`~6 ms pasca-retakan`) -> 2D `KernelComparison` (*Ideal ~13–14.5% air* vs *Gagal: kering / retak*) | Smooth lateral slide + breathing parallax kartu perbandingan | Netral jernih, kontras tinggi WCAG AAA | *"Uniknya, suara pop lahir dari pelepasan uap di rongga dalam, bukan sekadar kulit pecah. Biji gagal meletup biasanya terlalu kering atau kulitnya sudah retak."* | `A11` soft replay POP pelan edukatif + `A12` klik popcorn jatuh di mangkuk |
-| **S7: Penutup & Tagline** | `52.00–60.00` | `2340–2700` | Footage/3D mangkuk popcorn (transisi hangat 2s) -> Studio terang `#EEF4FA` + **Saku** 2D (pose `wave`, senyum ramah, kedipan `6f`, tanpa `flipX`) + ringkasan 4 kata kunci (`Air · Panas · Tekanan · Pati`) + tagline resmi + hold bersih `1.2s` | Pull-back mangkuk -> settle stabil bersih | Warm cozy -> Studio `#EEF4FA` | *"Semua berkat paduan air, panas, tekanan, dan ekspansi pati. SakuSains. Kenali Dunia, Pahami Sains!"* | `A12` mangkuk ringan + `A03` transisi lembut + `A13` musik resolve fade-out `1.8s` |
+| Shot | Waktu (s) | Frame (`45 FPS`) | Lapisan Visual | Cerita / Narasi Ringkas | Elemen Kunci & Transisi |
+|---|---|---:|---|---|---|
+| **S1: Hook** | `00.00–07.96` | `0–358` | Real Footage (`px_2793`, `<Sequence>`) + Hook Title | "Biji jagung keras ini tampak diam... Kok bisa?" | Macro push-in panci panas (`scale 1.04 -> 1.16`) + `A01` biji jatuh & `A02` sizzle |
+| **S2: Pemanasan** | `07.96–11.20` | `358–504` | 3D `HeatingPressureScene3D` + Thermal HUD | Jeda panas naik + "Rahasianya ada di dalam." | Kernel organik di besi cor + motes panas + dolly-in |
+| **S3: Anatomi Internal** | `11.20–16.20` | `504–729` | 3D `CutawayAnatomyScene3D` + `AnatomyCallouts` + **Saku** 2D | "Di balik kulit kedap bernama perikarp, tersimpan pati padat dan sedikit air." | Perikarp `DoubleSide` amber, pati krem, germ, air biru; 4 callout draw-on + Saku `explain` (tanpa `flipX`) |
+| **S4: Tekanan & Uap** | `16.20–31.40` | `729–1413` | 3D `CutawayAnatomyScene3D` (uap + ember stress + bulge + tremor) + Gauge | "Saat dipanaskan mendekati 180°C... gel panas... melewati batas kuatnya..." | Gauge `~178–180°C`, `~9–10 atm (uji lab)`, `A06` steam hiss + `A07` tension |
+| **S5A: Crack, Pop & Jump** | `31.40–39.80` | `1413–1791` | 3D `CrackPopJumpScene3D` + Lottie `steam-pop` | "kulit pun retak!" -> **[HERO POP]** -> "Tekanan turun drastis... melontarkan popcorn." | Crack `f1430` -> POP `f1440` -> foam expand -> starch-leg jump `f1476–1570` + `A08/A09/A10` |
+| **S5B: Slow-Mo Footage** | `39.80–41.36` | `1791–1861` | Real Footage (`px_2792`, `<Sequence>`) | Jembatan visual nyata pasca-3D | Popcorn aktif di panci panas; crossfade -> S6A |
+| **S6A: Asal Suara "Pop"** | `41.36–46.44` | `1861–2090` | 3D `AcousticInspectScene3D` + `AcousticWaveOverlay` | "Uniknya, suara pop lahir dari pelepasan uap di rongga dalam, bukan sekadar kulit pecah." | 3 gelombang akustik konsentris + badge `~6 ms pasca-retakan` + `A11` mini-pop |
+| **S6B: Biji Gagal** | `46.44–50.64` | `2090–2279` | 2D `KernelComparison` | "Biji gagal meletup biasanya terlalu kering atau kulitnya sudah retak." | Kartu *Biji Ideal (~13–14.5% air)* vs *Biji Gagal (bocor/kering)* |
+| **S7A: Mangkuk & Ringkasan** | `50.64–55.36` | `2279–2491` | Real Footage (`px_301691` vertical slow-mo glass bowl) + 4 kata kunci | "Semua berkat paduan air, panas, tekanan, dan ekspansi pati." | Airborne popcorn slow-mo + 4 kartu `Air · Panas · Tekanan · Ekspansi Pati` |
+| **S7B: Outro Signature** | `55.36–60.00` | `2491–2700` | 2D Studio `#EEF4FA` + **Saku** 2D + Lottie `steam-pop` | "SakuSains. Kenali Dunia, Pahami Sains!" + hold bersih `1.52s` | Saku `wave`, `smile`, blink `6f`, tanpa `flipX`, musik fade-out tepat `60.000s` |

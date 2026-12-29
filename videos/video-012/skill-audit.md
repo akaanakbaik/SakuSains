@@ -6,7 +6,7 @@ tags:
   - video-012
   - skill-audit
   - licensing
-status: gate-1-verified
+status: gerbang-2-applied
 ---
 
 # Audit Seluruh Skill & Kepatuhan Lisensi: Video 012

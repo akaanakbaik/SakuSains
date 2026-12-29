@@ -1,0 +1,31 @@
+{
+  "name": "sakusains-video-012",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SakuSains Video 012: Kenapa Jagung Bisa Meledak Menjadi Popcorn? (60.000s / 2700f / 45 FPS)",
+  "scripts": {
+    "dev": "npx remotion studio src/index.ts",
+    "typecheck": "npx tsc --noEmit",
+    "audio:master": "python3 scripts/master_audio.py",
+    "render:still": "npx remotion still src/index.ts SakuSainsVideo012 qa/still_preview.png --frame=0",
+    "render:final:detached": "bash scripts/launch_systemd_render.sh",
+    "qa:final": "python3 ../../.agents/skills/animated-shorts/scripts/short_qa.py output/kenapa-jagung-meledak-popcorn-012.mp4 qa shots.json"
+  },
+  "dependencies": {
+    "@react-three/fiber": "8.17.10",
+    "@remotion/cli": "4.0.240",
+    "@remotion/three": "4.0.240",
+    "gsap": "^3.12.7",
+    "lottie-web": "^5.12.2",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.240",
+    "three": "0.169.0"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "@types/three": "0.169.0",
+    "typescript": "5.6.3"
+  }
+}

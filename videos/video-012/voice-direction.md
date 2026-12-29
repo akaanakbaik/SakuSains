@@ -6,7 +6,7 @@ tags:
   - video-012
   - voice-direction
   - elevenlabs-v4
-status: ready-for-manual-tts
+status: final-tts-integrated
 ---
 
 # Arahan Narasi ElevenLabs V4: Video 012
