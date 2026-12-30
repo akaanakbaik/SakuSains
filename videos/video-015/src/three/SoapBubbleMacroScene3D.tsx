@@ -82,7 +82,7 @@ export const SoapBubbleMacroScene3D: React.FC<SoapBubbleMacroScene3DProps> = ({
   const isS8 = frame >= SCENES.s8Start && frame < SCENES.s9Start;
   const isS9 = frame >= SCENES.s9Start;
 
-  const blowP = evalEase(easeOutCubic, rangeProgress(frame, SCENES.s2Start + 58, SCENES.s2Start + 165));
+  const blowP = evalEase(easeOutCubic, rangeProgress(frame, SCENES.s2Start + 75, SCENES.s2Start + 210));
   const popAgeSec = isS8 ? Math.max(0, (frame - SCENES.s8PopFrame) / VIDEO_FPS) : 0;
   const tearProgress = isS8 ? Math.min(1.0, popAgeSec * 2.8) : 0;
 
@@ -107,7 +107,7 @@ export const SoapBubbleMacroScene3D: React.FC<SoapBubbleMacroScene3DProps> = ({
 
   material.uniforms.uTime.value = t;
   material.uniforms.uBlackFilm.value = isS8
-    ? Math.min(1.0, rangeProgress(frame, SCENES.s8Start + 25, SCENES.s8Start + 215))
+    ? Math.min(1.0, rangeProgress(frame, SCENES.s8Start + 30, SCENES.s8PopFrame - 180))
     : 0.0;
   material.uniforms.uDrainage.value = isS8 ? 0.88 : isS9 ? 0.45 : 0.62;
   material.uniforms.uBaseThickness.value = isS8 ? 210 : isS2 ? 320 : 270;

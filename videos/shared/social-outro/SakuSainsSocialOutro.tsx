@@ -21,6 +21,7 @@ export interface SakuSainsSocialOutroProps {
   cardLeft?: number;
   cardTop?: number;
   cardWidth?: number;
+  durationSec?: number;
   children?: React.ReactNode;
 }
 
@@ -44,21 +45,28 @@ export const SakuSainsSocialOutro: React.FC<SakuSainsSocialOutroProps> = ({
   cardLeft = 456,
   cardTop = 438,
   cardWidth = 548,
+  durationSec = 9,
   children,
 }) => {
   const tSec = Math.max(0, localFrame / fps);
+  const compact = durationSec < 7;
   // Subtle continuous camera push keeps the final hold alive without noisy bounce.
-  const livingScale = 1 + Math.min(0.024, tSec * 0.0026);
-  const livingShiftY = -Math.min(10, tSec * 1.1);
+  const livingScale = 1 + Math.min(0.024, tSec * (compact ? 0.0042 : 0.0026));
+  const livingShiftY = -Math.min(10, tSec * (compact ? 1.8 : 1.1));
 
-  const headerIn = easeOutQuart(tSec / 0.45);
-  const cardIn = easeOutQuart((tSec - 0.55) / 0.52);
+  const headerIn = easeOutQuart(tSec / (compact ? 0.38 : 0.45));
+  const cardIn = easeOutQuart((tSec - (compact ? 0.34 : 0.55)) / (compact ? 0.44 : 0.52));
 
   // Non-uniform stagger delays per Emil Kowalski choreograph rules.
-  const rowDelays = [0.95, 1.12, 1.26, 1.38, 1.49, 1.59, 1.68];
+  const rowDelays = compact
+    ? [0.62, 0.74, 0.85, 0.95, 1.04, 1.12, 1.20]
+    : [0.95, 1.12, 1.26, 1.38, 1.49, 1.59, 1.68];
 
+  const hlStart = compact ? 1.45 : 2.2;
+  const hlStep = compact ? 0.48 : 0.6;
+  const hlEnd = hlStart + hlStep * accounts.length;
   const activeHighlightIdx =
-    tSec >= 2.2 && tSec < 6.4 ? Math.floor((tSec - 2.2) / 0.6) % accounts.length : -1;
+    tSec >= hlStart && tSec < hlEnd ? Math.floor((tSec - hlStart) / hlStep) % accounts.length : -1;
 
   return (
     <div

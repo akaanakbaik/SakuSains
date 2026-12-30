@@ -2,7 +2,7 @@
 
 **Judul Utama:** Kenapa Gelembung Sabun Punya Banyak Warna?  
 **Durasi:** `105 detik` (`1 menit 45 detik`) | **Format:** `1080 × 1920`, `45 FPS`, `9:16`  
-**Status Audio:** Stage 1 Preview Master (SFX + ambience + musik CC0 `-16.2 LUFS`). **Tunggu file ElevenLabs V4 MP3 asli dari pemilik proyek sebelum publikasi!**
+**Status Audio:** **FINAL VOICED MASTER** (ElevenLabs V4 terintegrasi penuh, `-16.3 LUFS`, Peak `-1.3 dBFS`, POP sinkron di `90.400s` / `f4068`). Siap review akhir di perangkat Anda sebelum publikasi.
 
 ## Deskripsi Singkat (Hook + Ringkasan)
 Halo, Sobat Sains! Maaf ya sejak awal Desember belum sempat unggah video karena beberapa kesibukan dan liburan akhir tahun. Terima kasih untuk yang tetap mampir dan mendukung SakuSains!

@@ -117,15 +117,15 @@ export const evaluateSakuPerformance = (frame: number): SakuPerfState => {
     base.leftElbowDeg = lerp(-8, -22, openP);
     base.leftHand = openP > 0.5 ? "open_greet" : "relaxed";
 
-    base.expression = frame >= 155 && frame < 360 ? "apologetic_warm" : "warm_smile";
-    base.headTiltDeg = frame >= 155 && frame < 360 ? 3.8 + Math.sin(t * 1.2) * 1.2 : Math.sin(t * 1.1) * 2.0;
+    base.expression = frame >= 215 && frame < 595 ? "apologetic_warm" : "warm_smile";
+    base.headTiltDeg = frame >= 215 && frame < 595 ? 3.8 + Math.sin(t * 1.2) * 1.2 : Math.sin(t * 1.1) * 2.0;
     base.gazeX = Math.sin(t * 0.7) * 0.12;
     return base;
   }
 
   if (frame <= SCENES.s2End) {
     const raise = evalEase(easeOutCubic, rangeProgress(frame, SCENES.s2Start, SCENES.s2Start + 50));
-    const blowing = frame >= SCENES.s2Start + 48 && frame <= SCENES.s2Start + 135;
+    const blowing = frame >= SCENES.s2Start + 70 && frame <= SCENES.s2Start + 170;
     const track = rangeProgress(frame, SCENES.s2Start + 90, SCENES.s2End);
 
     base.x = lerp(540, 385, raise);
@@ -271,13 +271,13 @@ export const evaluateSakuPerformance = (frame: number): SakuPerfState => {
     return base;
   }
 
-  // S10: Interactive Social Outro host performance synchronized with staggered card reveal.
+  // S10: Interactive Social Outro host performance scaled to 5.44s spoken outro window.
   const localSec = (frame - SCENES.s10Start) / VIDEO_FPS;
-  const moveLeft = evalEase(easeOutCubic, clamp01(localSec / 0.55));
-  const lookAtCard = evalEase(easeInOutCubic, clamp01((localSec - 0.55) / 0.45));
-  const returnToCam = evalEase(easeInOutCubic, clamp01((localSec - 5.2) / 0.65));
-  const pointSweep = evalEase(easeInOutCubic, clamp01((localSec - 1.1) / 0.5));
-  const sweepY = localSec >= 1.6 && localSec < 5.2 ? Math.sin((localSec - 1.6) * 2.1) * 14 : 0;
+  const moveLeft = evalEase(easeOutCubic, clamp01(localSec / 0.42));
+  const lookAtCard = evalEase(easeInOutCubic, clamp01((localSec - 0.35) / 0.40));
+  const returnToCam = evalEase(easeInOutCubic, clamp01((localSec - 4.70) / 0.50));
+  const pointSweep = evalEase(easeInOutCubic, clamp01((localSec - 0.85) / 0.45));
+  const sweepY = localSec >= 1.35 && localSec < 4.80 ? Math.sin((localSec - 1.35) * 2.4) * 14 : 0;
 
   base.x = lerp(325, 236, moveLeft);
   base.y = lerp(1020, 1085, moveLeft);

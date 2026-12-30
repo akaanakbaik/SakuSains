@@ -159,6 +159,7 @@ export const SakuSainsVideo015: React.FC = () => {
         <SakuSainsSocialOutro
           localFrame={frame - SCENES.s10Start}
           fps={VIDEO_FPS}
+          durationSec={(SCENES.s10End - SCENES.s10Start + 1) / VIDEO_FPS}
         >
           <SakuCharacter />
         </SakuSainsSocialOutro>

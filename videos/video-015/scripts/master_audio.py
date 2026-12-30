@@ -11,6 +11,7 @@ PUB_DIR = os.path.join(BASE, "public", "audio")
 QA_DIR = os.path.join(BASE, "qa")
 TOTAL_SEC = 105.0
 SR = 48000
+FPS = 45
 
 os.makedirs(PROC_DIR, exist_ok=True)
 os.makedirs(PUB_DIR, exist_ok=True)
@@ -39,6 +40,7 @@ def find_source(prefix):
     raise FileNotFoundError(f"Missing audio source with prefix '{prefix}' in {SRC_DIR}")
 
 
+# Exact 11 silence-midpoint editorial slices from ElevenLabs V4 100.519s MP3 (time_stretch = 1.000).
 def prepare_narration(orig_path):
     clean_wav = os.path.join(PROC_DIR, "narration-clean.wav")
     edited_wav = os.path.join(PROC_DIR, "narration-edited.wav")
@@ -56,22 +58,60 @@ def prepare_narration(orig_path):
     ])
 
     raw_dur = probe_duration(clean_wav)
-    sil = run([
-        "ffmpeg", "-hide_banner", "-nostats", "-i", clean_wav,
-        "-af", "silencedetect=n=-34dB:d=0.22", "-f", "null", "-",
-    ]).stderr
-
-    total_samples = int(round(TOTAL_SEC * SR))
     pcm = subprocess.run([
         "ffmpeg", "-v", "error", "-i", clean_wav,
         "-ac", "2", "-ar", str(SR), "-f", "f32le", "-",
     ], capture_output=True).stdout
     audio = np.frombuffer(pcm, dtype=np.float32).reshape(-1, 2)
+
+    chunks = [
+        ("C01",  0.000, 13.144, 0.350, "S01 Greeting and sincere apology"),
+        ("C02", 13.144, 21.897, 0.000, "S02 Thanks, holiday wish, and bubble blow bridge"),
+        ("C03", 21.897, 27.621, 0.100, "S03 Macro bubble hook"),
+        ("C04", 27.621, 38.145, 0.000, "S04 Microscopic film structure"),
+        ("C05A", 38.145, 46.148, 0.150, "S05A Two reflections"),
+        ("C05B", 46.148, 61.544, 0.000, "S05B Phase shift and interference"),
+        ("C06", 61.544, 65.838, 0.150, "S06 Thickness and angle sweep"),
+        ("C07", 65.838, 74.922, 0.650, "S07 Drainage, Marangoni flow, and real clip"),
+        ("C08", 74.922, 89.510, 0.150, "S08 Black film and bubble rupture POP"),
+        ("C09", 89.510, 97.240, 0.750, "S09 Synthesis takeaway"),
+        ("C10", 97.240, raw_dur, 0.450, "S10 Social Outro slogan"),
+    ]
+
+    total_samples = int(round(TOTAL_SEC * SR))
     out = np.zeros((total_samples, 2), dtype=np.float32)
-    lead_samples = int(0.8 * SR)
-    write_len = min(len(audio), total_samples - lead_samples)
-    if write_len > 0:
-        out[lead_samples:lead_samples + write_len] = audio[:write_len]
+    fade_n = int(0.015 * SR)
+
+    cursor = 0
+    placed_segments = []
+    for cid, st, en, gap_before, label in chunks:
+        cursor += int(round(gap_before * SR))
+        s0 = max(0, int(round(st * SR)))
+        s1 = min(len(audio), int(round(en * SR)))
+        seg = audio[s0:s1].copy()
+        if len(seg) > fade_n * 2:
+            ramp = np.linspace(0.0, 1.0, fade_n, dtype=np.float32)[:, None]
+            seg[:fade_n] *= ramp
+            seg[-fade_n:] *= ramp[::-1]
+        end_pos = min(total_samples, cursor + len(seg))
+        write_len = max(0, end_pos - cursor)
+        if write_len > 0:
+            out[cursor:end_pos] += seg[:write_len]
+        v_start = cursor / SR
+        v_end = end_pos / SR
+        placed_segments.append({
+            "id": cid,
+            "raw_start": round(st, 3),
+            "raw_end": round(en, 3),
+            "gap_inserted_before_sec": round(gap_before, 3),
+            "video_start": round(v_start, 3),
+            "video_end": round(v_end, 3),
+            "frame_start": round(v_start * FPS),
+            "frame_end": round(v_end * FPS),
+            "offset_sec": round(v_start - st, 3),
+            "label": label,
+        })
+        cursor = end_pos
 
     i16 = np.clip(out * 32767.0, -32768, 32767).astype(np.int16)
     proc = subprocess.run([
@@ -83,13 +123,18 @@ def prepare_narration(orig_path):
 
     with open(seg_json, "w", encoding="utf-8") as fh:
         json.dump({
-            "method": "ffmpeg silencedetect (-34dB, d=0.22s)",
+            "method": "11-slice silence-midpoint editorial placement from ElevenLabs V4 MP3 (silencedetect -36dB, d=0.14s)",
             "source_file": "assets/audio/source/narration-original.mp3",
+            "original_upload_filename": "ElevenLabs_2026-12-30T07_19_58_Afri - Young Social Media Creator_pvc_s50_sim75_v4.mp3",
             "source_duration_sec": round(raw_dur, 3),
+            "time_stretch_applied": 1.0,
             "target_master_sec": TOTAL_SEC,
-            "target_frames_45fps": int(TOTAL_SEC * 45),
-            "silences": [l for l in sil.splitlines() if "silence_" in l],
-        }, fh, indent=2)
+            "target_frames_45fps": int(TOTAL_SEC * FPS),
+            "key_pop_video_sec": 90.400,
+            "key_pop_frame": 4068,
+            "tail_resolve_sec": round(TOTAL_SEC - placed_segments[-1]["video_end"], 3),
+            "segments": placed_segments,
+        }, fh, indent=2, ensure_ascii=False)
     return edited_wav
 
 
@@ -175,23 +220,29 @@ def build_mix(mode):
     ]
 
     fx_chains = [
-        f"[0:a]aresample={SR},aformat=channel_layouts=stereo,atrim=0:20,highpass=f=85,lowpass=f=3600,volume=0.14,afade=t=in:st=0:d=0.8,afade=t=out:st=16.5:d=3.0[amb1]",
-        f"[0:a]aresample={SR},aformat=channel_layouts=stereo,atrim=0:17,highpass=f=85,lowpass=f=3600,volume=0.13,afade=t=in:st=0:d=1.8,afade=t=out:st=14.2:d=2.8,adelay=88500|88500[amb2]",
-        f"[1:a]aresample={SR},aformat=channel_layouts=stereo,atrim=0:2.6,highpass=f=120,lowpass=f=4200,volume=0.45,afade=t=in:st=0:d=0.18,afade=t=out:st=1.7:d=0.9,adelay=13200|13200[blow1]",
-        f"[4:a]aresample={SR},aformat=channel_layouts=stereo,atrim=0:6.8,highpass=f=180,lowpass=f=4200,volume=0.22,afade=t=in:st=0:d=0.8,afade=t=out:st=4.8:d=2.0,adelay=18600|18600[rip1]",
-        f"[4:a]aresample={SR},aformat=channel_layouts=stereo,atrim=0:10.5,highpass=f=180,lowpass=f=4000,volume=0.20,afade=t=in:st=0:d=1.0,afade=t=out:st=8.2:d=2.3,adelay=68800|68800[rip2]",
-        f"[5:a]aresample={SR},aformat=channel_layouts=stereo,highpass=f=110,lowpass=f=4800,volume=0.40,afade=t=in:st=0:d=0.12,afade=t=out:st=1.4:d=0.8,adelay=17800|17800[wh1]",
-        f"[5:a]aresample={SR},aformat=channel_layouts=stereo,highpass=f=110,lowpass=f=4800,volume=0.38,afade=t=in:st=0:d=0.12,afade=t=out:st=1.4:d=0.8,adelay=24750|24750[wh2]",
-        f"[5:a]aresample={SR},aformat=channel_layouts=stereo,highpass=f=120,lowpass=f=4800,volume=0.34,afade=t=in:st=0:d=0.12,afade=t=out:st=1.4:d=0.8,adelay=67850|67850[wh3]",
-        f"[5:a]aresample={SR},aformat=channel_layouts=stereo,highpass=f=120,lowpass=f=4600,volume=0.32,areverse,afade=t=in:st=0:d=0.15,afade=t=out:st=1.4:d=0.8,adelay=88850|88850[wh4]",
-        f"[6:a]aresample={SR},aformat=channel_layouts=stereo,atrim=0:4.6,highpass=f=240,lowpass=f=3800,volume=0.22,afade=t=in:st=0:d=0.6,afade=t=out:st=3.2:d=1.4,adelay=36400|36400[gl1]",
-        f"[6:a]aresample={SR},aformat=channel_layouts=stereo,atrim=0:4.6,highpass=f=240,lowpass=f=3800,volume=0.20,afade=t=in:st=0:d=0.6,afade=t=out:st=3.2:d=1.4,adelay=52800|52800[gl2]",
-        # Exact frame 3840 @ 45 FPS = 85.333s bubble rupture payoff.
-        f"[2:a]aresample={SR},aformat=channel_layouts=stereo,highpass=f=120,volume=0.72,adelay=85333|85333[pop1]",
-        f"[3:a]aresample={SR},aformat=channel_layouts=stereo,highpass=f=180,volume=0.42,adelay=85375|85375[pop2]",
-        f"[7:a]aresample={SR},aformat=channel_layouts=stereo,atrim=0:1.98,highpass=f=180,volume=0.46,afade=t=out:st=1.1:d=0.85,adelay=96400|96400[chime1]",
-        f"[7:a]aresample={SR},aformat=channel_layouts=stereo,atrim=0:1.98,highpass=f=180,volume=0.38,afade=t=out:st=1.0:d=0.95,adelay=102800|102800[chime2]",
-        f"[8:a]aresample={SR},aformat=channel_layouts=stereo,atrim=0:{TOTAL_SEC},asetpts=PTS-STARTPTS,highpass=f=60,lowpass=f=6800,volume=0.42,afade=t=in:st=0:d=1.2,afade=t=out:st=102.2:d=2.8[mus_raw]",
+        # Ambience beds covering warm studio opening (S01-S02) and synthesis/outro (S09-S10).
+        f"[0:a]aresample={SR},aformat=channel_layouts=stereo,atrim=0:22.5,highpass=f=85,lowpass=f=3600,volume=0.14,afade=t=in:st=0:d=0.6,afade=t=out:st=19.5:d=3.0[amb1]",
+        f"[0:a]aresample={SR},aformat=channel_layouts=stereo,atrim=0:13.5,highpass=f=85,lowpass=f=3600,volume=0.14,afade=t=in:st=0:d=1.6,afade=t=out:st=11.0:d=2.5,adelay=91500|91500[amb2]",
+        # S02 bubble blow foley synced to wand lift (f610-f780).
+        f"[1:a]aresample={SR},aformat=channel_layouts=stereo,atrim=0:2.6,highpass=f=120,lowpass=f=4200,volume=0.42,afade=t=in:st=0:d=0.18,afade=t=out:st=1.7:d=0.9,adelay=15200|15200[blow1]",
+        # S03 macro water shimmer (22.5-28.0s) and S07 drainage swirl (67.5-76.3s).
+        f"[4:a]aresample={SR},aformat=channel_layouts=stereo,atrim=0:5.5,highpass=f=180,lowpass=f=4200,volume=0.22,afade=t=in:st=0:d=0.7,afade=t=out:st=3.7:d=1.8,adelay=22500|22500[rip1]",
+        f"[4:a]aresample={SR},aformat=channel_layouts=stereo,atrim=0:8.8,highpass=f=180,lowpass=f=4000,volume=0.20,afade=t=in:st=0:d=0.9,afade=t=out:st=6.6:d=2.2,adelay=67500|67500[rip2]",
+        # Soft transition whooshes at exact new scene boundaries.
+        f"[5:a]aresample={SR},aformat=channel_layouts=stereo,highpass=f=110,lowpass=f=4800,volume=0.38,afade=t=in:st=0:d=0.12,afade=t=out:st=1.4:d=0.8,adelay=22150|22150[wh1]",
+        f"[5:a]aresample={SR},aformat=channel_layouts=stereo,highpass=f=110,lowpass=f=4800,volume=0.36,afade=t=in:st=0:d=0.12,afade=t=out:st=1.4:d=0.8,adelay=27950|27950[wh2]",
+        f"[5:a]aresample={SR},aformat=channel_layouts=stereo,highpass=f=120,lowpass=f=4800,volume=0.34,afade=t=in:st=0:d=0.12,afade=t=out:st=1.4:d=0.8,adelay=67100|67100[wh3]",
+        f"[5:a]aresample={SR},aformat=channel_layouts=stereo,highpass=f=120,lowpass=f=4600,volume=0.32,areverse,afade=t=in:st=0:d=0.15,afade=t=out:st=1.4:d=0.8,adelay=91600|91600[wh4]",
+        # Optical harmonic cues entering S05A (38.65s) and S06 (62.20s).
+        f"[6:a]aresample={SR},aformat=channel_layouts=stereo,atrim=0:4.4,highpass=f=240,lowpass=f=3800,volume=0.22,afade=t=in:st=0:d=0.5,afade=t=out:st=3.0:d=1.4,adelay=38650|38650[gl1]",
+        f"[6:a]aresample={SR},aformat=channel_layouts=stereo,atrim=0:4.2,highpass=f=240,lowpass=f=3800,volume=0.20,afade=t=in:st=0:d=0.5,afade=t=out:st=2.8:d=1.4,adelay=62200|62200[gl2]",
+        # Exact frame 4068 @ 45 FPS = 90.400s bubble rupture payoff right on spoken "pecah!".
+        f"[2:a]aresample={SR},aformat=channel_layouts=stereo,highpass=f=120,volume=0.82,adelay=90400|90400[pop1]",
+        f"[3:a]aresample={SR},aformat=channel_layouts=stereo,highpass=f=180,volume=0.48,adelay=90442|90442[pop2]",
+        # Outro chimes on S10 card reveal (99.65s) and final resolve (103.05s).
+        f"[7:a]aresample={SR},aformat=channel_layouts=stereo,atrim=0:1.98,highpass=f=180,volume=0.46,afade=t=out:st=1.1:d=0.85,adelay=99650|99650[chime1]",
+        f"[7:a]aresample={SR},aformat=channel_layouts=stereo,atrim=0:1.98,highpass=f=180,volume=0.42,afade=t=out:st=0.95:d=0.95,adelay=103050|103050[chime2]",
+        f"[8:a]aresample={SR},aformat=channel_layouts=stereo,atrim=0:{TOTAL_SEC},asetpts=PTS-STARTPTS,highpass=f=60,lowpass=f=6800,volume={'0.34' if mode == 'final' else '0.42'},afade=t=in:st=0:d=1.0,afade=t=out:st=102.2:d=2.8[mus_raw]",
     ]
 
     if mode == "final":
@@ -200,11 +251,19 @@ def build_mix(mode):
             raise FileNotFoundError(f"Missing final narration MP3 at {orig_path}")
         narr_wav = prepare_narration(orig_path)
         inputs.extend(["-i", narr_wav])
-        fx_chains.append(f"[9:a]aresample={SR},aformat=channel_layouts=stereo,volume=1.0,asplit=2[narr_sc][narr_main]")
-        fx_chains.append("[mus_raw][narr_sc]sidechaincompress=threshold=0.03:ratio=4.5:attack=20:release=260[mus_duck]")
         fx_chains.append(
-            "[amb1][amb2][blow1][rip1][rip2][wh1][wh2][wh3][wh4][gl1][gl2][pop1][pop2][chime1][chime2][mus_duck][narr_main]"
-            f"amix=inputs=17:duration=longest:normalize=0,atrim=0:{TOTAL_SEC},asetpts=PTS-STARTPTS[premix]"
+            f"[9:a]aresample={SR},aformat=channel_layouts=stereo,volume=1.18,asplit=3[narr_sc_mus][narr_sc_bed][narr_main]"
+        )
+        # Duck music strongly under narration; gently duck ambience/non-pop bed; keep pops & chimes crisp.
+        fx_chains.append("[mus_raw][narr_sc_mus]sidechaincompress=threshold=0.025:ratio=5.0:attack=18:release=280[mus_duck]")
+        fx_chains.append(
+            "[amb1][amb2][blow1][rip1][rip2][wh1][wh2][wh3][wh4][gl1][gl2]"
+            "amix=inputs=11:duration=longest:normalize=0[sfx_bed_raw]"
+        )
+        fx_chains.append("[sfx_bed_raw][narr_sc_bed]sidechaincompress=threshold=0.03:ratio=2.4:attack=16:release=220[sfx_bed_duck]")
+        fx_chains.append(
+            "[sfx_bed_duck][pop1][pop2][chime1][chime2][mus_duck][narr_main]"
+            f"amix=inputs=7:duration=longest:normalize=0,atrim=0:{TOTAL_SEC},asetpts=PTS-STARTPTS[premix]"
         )
     else:
         fx_chains.append(

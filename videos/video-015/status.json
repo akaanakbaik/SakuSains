@@ -1,8 +1,8 @@
 {
   "episode": "video-015",
   "title": "Kenapa Gelembung Sabun Punya Banyak Warna?",
-  "status": "stage1_verified_awaiting_voice_mp3",
-  "updated_at_utc": "2026-12-30T06:16:00Z",
+  "status": "final_voiced_verified_ready_for_publish",
+  "updated_at_utc": "2026-12-30T10:45:00Z",
   "output_mp4": "output/SakuSains_Video_015_Kenapa_Gelembung_Sabun_Punya_Banyak_Warna.mp4",
   "specs": {
     "duration_sec": 105.0,
@@ -16,27 +16,28 @@
     "audio_codec": "aac LC",
     "audio_sample_rate": 48000,
     "audio_channels": 2,
-    "size_bytes": 50493098
+    "size_bytes": 54201021
   },
   "audio": {
-    "stage": "stage-1-preview-cc0-no-voice",
-    "loudness_lufs": -16.2,
-    "lra_lu": 2.9,
-    "peak_dbfs": -1.5,
-    "silences_below_minus_45db": 0,
-    "awaiting_file": "assets/audio/source/narration-original.mp3",
-    "headless_listening_qa": false
+    "stage": "stage-2-final-voiced-elevenlabs-v4",
+    "source_mp3": "assets/audio/source/narration-original.mp3",
+    "time_stretch": 1.0,
+    "key_pop_video_sec": 90.4,
+    "key_pop_frame": 4068,
+    "loudness_lufs": -16.3,
+    "lra_lu": 3.0,
+    "peak_dbfs": -1.3,
+    "lead_in_silence_sec": 0.308,
+    "mid_video_silences": 0
   },
   "qa": {
     "ffmpeg_decode_exit": 0,
     "black_frames": 0,
     "unplanned_white_frames": 0,
-    "frozen_spans_ge_12f": [[3905, 3925], [3966, 3979], [3980, 4000]],
-    "frozen_span_note": "Intentional calm post-rupture beat on dark #0B111A backdrop before S11 cut at f4005; visually verified in sheet_3960.jpg",
+    "frozen_spans_ge_12f": [],
     "contact_sheets_generated": 79,
-    "contact_sheets_visually_inspected": 15
+    "contact_sheets_visually_inspected": 14
   },
   "vps_restored": true,
-  "ready_for_owscdn_publish": false,
-  "blocker_for_final_publish": "Manual ElevenLabs V4 narration MP3 from owner"
+  "uploaded_to_owscdn": false
 }

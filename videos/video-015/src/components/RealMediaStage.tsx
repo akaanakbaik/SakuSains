@@ -25,7 +25,7 @@ export const RealMediaStage: React.FC = () => {
           backgroundColor: "#0F141B",
         }}
       >
-        {frame < SCENES.s3Start + 180 ? (
+        {frame < SCENES.s3Start + 150 ? (
           <OffthreadVideo
             src={staticFile("media/macro_soap_film_swirl.mp4")}
             muted

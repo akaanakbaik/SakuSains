@@ -14,6 +14,8 @@ All 9 external audio assets were fetched from Freesound under **CC0 1.0 Universa
 | `sfx_chime_outro` | `879801` | `Celesta Chime Descending` | `Qvantor` | `1.98` | CC0 1.0 | `https://freesound.org/people/Qvantor/sounds/879801/` | `assets/audio/source/sfx_chime_outro_879801.mp3` | Verified |
 | `music_doc_ambient` | `404458` | `Parallel Universe` | `Andrewkn` | `225.69` | CC0 1.0 | `https://freesound.org/people/Andrewkn/sounds/404458/` | `assets/audio/source/music_doc_ambient_404458.mp3` | Verified |
 
-## Voice Narration Slot (Pending Owner Manual Upload)
-- Expected path: `assets/audio/source/narration-original.mp3` (ElevenLabs V4 manual UI export from `voice.txt`).
-- Current audio status: **Stage 1 Preview Master** (real Freesound SFX + ambience + documentary ambient music mastered to `-16.0 LUFS`, `48 kHz Stereo`, `105.000s`). Not claimed as final narrated audio until owner uploads real MP3.
+## Voice Narration (INTEGRATED - FINAL)
+- Original uploaded file: `public/audio/ElevenLabs_2026-12-30T07_19_58_Afri - Young Social Media Creator_pvc_s50_sim75_v4.mp3` (`commit 4befceb`, `100.519s`, `44.1 kHz`, mono, `-21.2 LUFS`).
+- Working source copy: `assets/audio/source/narration-original.mp3` (ElevenLabs V4 manual UI export from `voice.txt`, owner-supplied).
+- Sync map: `narration-segments.json` (11 silence-midpoint slices, `time_stretch = 1.000`, `48 kHz` stereo master).
+- Current audio status: **FINAL VOICED MASTER** (`-16.3 LUFS`, `LRA 3.0 LU`, Peak `-1.7 dBFS` MP3 / `-1.3 dBFS` AAC, POP synced to `"dan pecah!"` at `90.400s` / `f4068`).
