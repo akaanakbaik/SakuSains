@@ -1,0 +1,147 @@
+{
+  "visual": [
+    {
+      "label": "macro_soap_film_swirl",
+      "provider": "Pixabay",
+      "id": 220649,
+      "creator": "19168820",
+      "source_url": "https://pixabay.com/videos/id-220649/",
+      "license": "Pixabay Content License (commercial use permitted, no watermark)",
+      "raw_bytes": 52225815,
+      "raw_res": "3840x2160",
+      "public_path": "public/media/macro_soap_film_swirl.mp4"
+    },
+    {
+      "label": "macro_soap_film_interference",
+      "provider": "Pixabay",
+      "id": 220646,
+      "creator": "19168820",
+      "source_url": "https://pixabay.com/videos/id-220646/",
+      "license": "Pixabay Content License (commercial use permitted, no watermark)",
+      "raw_bytes": 42247151,
+      "raw_res": "3840x2160",
+      "public_path": "public/media/macro_soap_film_interference.mp4"
+    },
+    {
+      "label": "real_soap_bubbles_daylight",
+      "provider": "Pixabay",
+      "id": 10306184,
+      "creator": "Alexas_Fotos",
+      "source_url": "https://pixabay.com/photos/soap-bubbles-summer-day-10306184/",
+      "license": "Pixabay Content License",
+      "raw_bytes": 70180,
+      "raw_res": "4478x3016",
+      "public_path": "public/media/real_soap_bubbles_daylight.jpg"
+    }
+  ],
+  "audio": [
+    {
+      "label": "amb_room_tone",
+      "provider": "Freesound",
+      "id": 108695,
+      "name": "Office Ambience.wav",
+      "creator": "DiArchangeli",
+      "duration_sec": 55.88,
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/people/DiArchangeli/sounds/108695/",
+      "bytes": 1280352,
+      "local_path": "assets/audio/source/amb_room_tone_108695.mp3"
+    },
+    {
+      "label": "foley_bubble_blow",
+      "provider": "Freesound",
+      "id": 207235,
+      "name": "Gentle Tube Blow",
+      "creator": "CS279",
+      "duration_sec": 4.99,
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/people/CS279/sounds/207235/",
+      "bytes": 68202,
+      "local_path": "assets/audio/source/foley_bubble_blow_207235.mp3"
+    },
+    {
+      "label": "sfx_bubble_pop",
+      "provider": "Freesound",
+      "id": 447910,
+      "name": "Plop!",
+      "creator": "Breviceps",
+      "duration_sec": 0.24,
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/people/Breviceps/sounds/447910/",
+      "bytes": 7411,
+      "local_path": "assets/audio/source/sfx_bubble_pop_447910.mp3"
+    },
+    {
+      "label": "sfx_bubble_pop_alt",
+      "provider": "Freesound",
+      "id": 221091,
+      "name": "cartoon pop or drip",
+      "creator": "AlaskaRobotics",
+      "duration_sec": 0.14,
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/people/AlaskaRobotics/sounds/221091/",
+      "bytes": 5376,
+      "local_path": "assets/audio/source/sfx_bubble_pop_alt_221091.mp3"
+    },
+    {
+      "label": "sfx_water_ripple",
+      "provider": "Freesound",
+      "id": 648332,
+      "name": "Rippling water natural souce.wav",
+      "creator": "Rimmer",
+      "duration_sec": 14.22,
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/people/Rimmer/sounds/648332/",
+      "bytes": 379711,
+      "local_path": "assets/audio/source/sfx_water_ripple_648332.mp3"
+    },
+    {
+      "label": "sfx_whoosh_soft",
+      "provider": "Freesound",
+      "id": 701104,
+      "name": "Whoosh stereo light (transition)",
+      "creator": "xkeril",
+      "duration_sec": 2.32,
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/people/xkeril/sounds/701104/",
+      "bytes": 53856,
+      "local_path": "assets/audio/source/sfx_whoosh_soft_701104.mp3"
+    },
+    {
+      "label": "sfx_glass_harmonic",
+      "provider": "Freesound",
+      "id": 511773,
+      "name": "crystal_loop.wav",
+      "creator": "markians",
+      "duration_sec": 4.6,
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/people/markians/sounds/511773/",
+      "bytes": 108624,
+      "local_path": "assets/audio/source/sfx_glass_harmonic_511773.mp3"
+    },
+    {
+      "label": "sfx_chime_outro",
+      "provider": "Freesound",
+      "id": 879801,
+      "name": "Celesta Chime Descending",
+      "creator": "Qvantor",
+      "duration_sec": 1.98,
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/people/Qvantor/sounds/879801/",
+      "bytes": 47328,
+      "local_path": "assets/audio/source/sfx_chime_outro_879801.mp3"
+    },
+    {
+      "label": "music_doc_ambient",
+      "provider": "Freesound",
+      "id": 404458,
+      "name": "Parallel Universe",
+      "creator": "Andrewkn",
+      "duration_sec": 225.69,
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/people/Andrewkn/sounds/404458/",
+      "bytes": 5217465,
+      "local_path": "assets/audio/source/music_doc_ambient_404458.mp3"
+    }
+  ]
+}

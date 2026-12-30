@@ -1,0 +1,14 @@
+filters:
+  and:
+    - file.inFolder("videos/video-015")
+properties:
+  file.name:
+    displayName: Deliverable
+  file.ext:
+    displayName: Type
+views:
+  - type: table
+    name: Video 015 Files
+    order:
+      - file.name
+      - file.ext

@@ -1,0 +1,10 @@
+{
+  "episode": "video-015",
+  "last_completed_chunk": 11,
+  "completed_frames": 4725,
+  "total_frames": 4725,
+  "fps": 45,
+  "duration_sec": 105.0,
+  "audio_stage": "stage-1-preview-cc0-no-voice",
+  "updated_at_utc": "2026-12-30T04:31:01Z"
+}

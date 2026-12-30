@@ -1,0 +1,13 @@
+{
+  "nodes": [
+    { "id": "root", "type": "file", "file": "videos/video-015/memory.md", "x": 0, "y": 0, "width": 280, "height": 140 },
+    { "id": "research", "type": "file", "file": "videos/video-015/memory/research.md", "x": -340, "y": 200, "width": 260, "height": 120 },
+    { "id": "skills", "type": "file", "file": "videos/video-015/memory/skill-audit.md", "x": 0, "y": 200, "width": 260, "height": 120 },
+    { "id": "outro", "type": "file", "file": "videos/video-015/social-outro-system.md", "x": 340, "y": 200, "width": 260, "height": 120 }
+  ],
+  "edges": [
+    { "id": "e1", "fromNode": "root", "fromSide": "bottom", "toNode": "research", "toSide": "top" },
+    { "id": "e2", "fromNode": "root", "fromSide": "bottom", "toNode": "skills", "toSide": "top" },
+    { "id": "e3", "fromNode": "root", "fromSide": "bottom", "toNode": "outro", "toSide": "top" }
+  ]
+}

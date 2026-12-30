@@ -1,0 +1,8 @@
+node_modules/
+output/
+cache/
+assets/audio/processed/
+assets/media/
+memory/external-audit/
+qa/perframe.npz
+qa/stills/

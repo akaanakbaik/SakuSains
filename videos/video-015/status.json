@@ -1,0 +1,42 @@
+{
+  "episode": "video-015",
+  "title": "Kenapa Gelembung Sabun Punya Banyak Warna?",
+  "status": "stage1_verified_awaiting_voice_mp3",
+  "updated_at_utc": "2026-12-30T06:16:00Z",
+  "output_mp4": "output/SakuSains_Video_015_Kenapa_Gelembung_Sabun_Punya_Banyak_Warna.mp4",
+  "specs": {
+    "duration_sec": 105.0,
+    "fps": 45,
+    "frames": 4725,
+    "width": 1080,
+    "height": 1920,
+    "video_codec": "h264 High L4.0",
+    "pix_fmt": "yuv420p",
+    "color_space": "bt709",
+    "audio_codec": "aac LC",
+    "audio_sample_rate": 48000,
+    "audio_channels": 2,
+    "size_bytes": 50493098
+  },
+  "audio": {
+    "stage": "stage-1-preview-cc0-no-voice",
+    "loudness_lufs": -16.2,
+    "lra_lu": 2.9,
+    "peak_dbfs": -1.5,
+    "silences_below_minus_45db": 0,
+    "awaiting_file": "assets/audio/source/narration-original.mp3",
+    "headless_listening_qa": false
+  },
+  "qa": {
+    "ffmpeg_decode_exit": 0,
+    "black_frames": 0,
+    "unplanned_white_frames": 0,
+    "frozen_spans_ge_12f": [[3905, 3925], [3966, 3979], [3980, 4000]],
+    "frozen_span_note": "Intentional calm post-rupture beat on dark #0B111A backdrop before S11 cut at f4005; visually verified in sheet_3960.jpg",
+    "contact_sheets_generated": 79,
+    "contact_sheets_visually_inspected": 15
+  },
+  "vps_restored": true,
+  "ready_for_owscdn_publish": false,
+  "blocker_for_final_publish": "Manual ElevenLabs V4 narration MP3 from owner"
+}
