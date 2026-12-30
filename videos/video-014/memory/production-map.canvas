@@ -1,0 +1,17 @@
+{
+  "nodes": [
+    { "id": "preflight", "type": "text", "text": "PHASE 0-3\nVPS Audit & Telegram OK", "x": 0, "y": 0, "width": 260, "height": 90 },
+    { "id": "research", "type": "text", "text": "PHASE 4-5\nSkill Audit & Riset Ilmiah", "x": 310, "y": 0, "width": 260, "height": 90 },
+    { "id": "assets", "type": "text", "text": "PHASE 6-7\nMedia Cicak Otentik & SFX", "x": 620, "y": 0, "width": 260, "height": 90 },
+    { "id": "dev", "type": "text", "text": "PHASE 8-10\nRemotion + Three.js (0 comment)", "x": 310, "y": 140, "width": 260, "height": 90 },
+    { "id": "preview", "type": "text", "text": "PHASE 11\nStills QA & Preview Bed", "x": 620, "y": 140, "width": 260, "height": 90 },
+    { "id": "final", "type": "text", "text": "PHASE 12-16\nFinal MP3 -> Render -> QA -> CDN", "x": 930, "y": 140, "width": 280, "height": 90 }
+  ],
+  "edges": [
+    { "id": "e1", "fromNode": "preflight", "fromSide": "right", "toNode": "research", "toSide": "left" },
+    { "id": "e2", "fromNode": "research", "fromSide": "right", "toNode": "assets", "toSide": "left" },
+    { "id": "e3", "fromNode": "assets", "fromSide": "bottom", "toNode": "dev", "toSide": "top" },
+    { "id": "e4", "fromNode": "dev", "fromSide": "right", "toNode": "preview", "toSide": "left" },
+    { "id": "e5", "fromNode": "preview", "fromSide": "right", "toNode": "final", "toSide": "left" }
+  ]
+}

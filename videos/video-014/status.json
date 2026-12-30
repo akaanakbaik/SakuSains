@@ -1,0 +1,36 @@
+{
+  "project": "SakuSains Video 014",
+  "title": "Kenapa Cicak Bisa Menempel di Dinding, Bahkan Berjalan Terbalik?",
+  "stage": "COMPLETED",
+  "progress_percent": 100,
+  "updated_at_utc": "2026-12-30T01:44:00Z",
+  "completed": [
+    "PHASE 0-3: Preflight, baseline VPS, cgroup v2 policy, Telegram verified",
+    "PHASE 4: skill-audit.md complete",
+    "PHASE 5: research.md & scientific-accuracy-checklist.md complete",
+    "PHASE 6-7: Authentic gecko media & 12 Freesound audio assets verified",
+    "PHASE 8-9: Blueprint, storyboard, shotlist, voice.txt, audio & publishing docs complete",
+    "PHASE 10: Modular Remotion + Three.js + GSAP + Lottie (0 comments, 0 em-dashes, tsc 0 errors)",
+    "PHASE 11: Multi-pass still QA & 3D/2D perfection polish complete",
+    "PHASE 13: ElevenLabs V4 narration mastered (-16.3 LUFS final MP4, LRA 3.2 LU, Peak -1.6 dBFS)",
+    "PHASE 12: SSH-proof PID-1 final render (5h 20m, 0 errors, 2700f @ 45 FPS)",
+    "PHASE 14: Streaming QA (0 black/white/frozen) & 8 contact sheets visually verified",
+    "OwsCDN upload verified (HTTP/2 200, 53622040 bytes) & root README.md registered",
+    "PHASE 15: Monitor stopped, Video 014 temps cleaned, VPS restored (CPU 4% busy, RAM 3.6 GiB avail, 0 orphan chrome)",
+    "PHASE 16: final-report.md, production-report.md, render-report.md, Obsidian memory finalized"
+  ],
+  "in_progress": [],
+  "next": [],
+  "cpu_summary": "Restored: 4% busy / 96% idle (during render avg 34.2% max 77%; baseline 8.0%)",
+  "ram_summary": "Restored: 3.6 GiB avail / 7.8 GiB total (during render min 1,548 MiB)",
+  "disk_summary": "84 GiB free / 157G total (44% used)",
+  "gpu_status": "No hardware GPU (CPU SwiftShader swangle)",
+  "render_status": "COMPLETED",
+  "final_file": "output/SakuSains_Video_014_Kenapa_Cicak_Bisa_Menempel.mp4",
+  "owscdn_url": "https://cdn.owens.my.id/lcwq8TDU.mp4",
+  "blockers": [],
+  "key_decisions": [
+    "Replaced memory-heavy short_qa.py with streaming run_qa_safe.py (<20 MB RAM)",
+    "Conditional ThreeCanvas mounting cut render time nearly in half vs Video 013"
+  ]
+}

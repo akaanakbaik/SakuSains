@@ -1,0 +1,34 @@
+{
+  "mode": "final",
+  "duration_sec": 60.024,
+  "pass1_measured": {
+    "input_i": "-19.60",
+    "input_tp": "-2.00",
+    "input_lra": "3.60",
+    "input_thresh": "-29.87",
+    "output_i": "-15.86",
+    "output_tp": "-1.50",
+    "output_lra": "3.20",
+    "output_thresh": "-26.07",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.14"
+  },
+  "ebur128_tail": [
+    "[Parsed_ebur128_0 @ 0x592e7ba5c400] Summary:",
+    "",
+    "  Integrated loudness:",
+    "    I:         -16.2 LUFS",
+    "    Threshold: -26.4 LUFS",
+    "",
+    "  Loudness range:",
+    "    LRA:         3.2 LU",
+    "    Threshold: -36.4 LUFS",
+    "    LRA low:   -18.0 LUFS",
+    "    LRA high:  -14.7 LUFS",
+    "",
+    "  True peak:",
+    "    Peak:       -1.7 dBFS"
+  ],
+  "silences_45db": [],
+  "spectrogram": "qa/audio-spectrogram.png"
+}

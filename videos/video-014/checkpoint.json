@@ -1,0 +1,37 @@
+{
+  "video_id": "014",
+  "last_completed_phase": "PHASE_16_FINAL_REPORT_AND_HANDOFF",
+  "current_phase": "COMPLETED",
+  "updated_at_utc": "2026-12-30T01:44:00Z",
+  "phases": {
+    "preflight": "done",
+    "vps_audit": "done",
+    "vps_optimization": "done",
+    "persistence": "done",
+    "telegram_verification": "done",
+    "skill_audit": "done",
+    "scientific_research": "done",
+    "visual_research": "done",
+    "asset_acquisition": "done",
+    "storyboard": "done",
+    "voice_preparation": "done",
+    "development": "done",
+    "preview": "done",
+    "audio_post": "done",
+    "final_render": "done",
+    "quality_assurance": "done",
+    "owscdn_upload": "done",
+    "resource_restoration": "done",
+    "final_report": "done"
+  },
+  "artifacts": {
+    "final_mp4": "output/SakuSains_Video_014_Kenapa_Cicak_Bisa_Menempel.mp4",
+    "owscdn_url": "https://cdn.owens.my.id/lcwq8TDU.mp4",
+    "qa_report": "qa-report.md",
+    "render_report": "render-report.md",
+    "production_report": "production-report.md",
+    "final_report": "final-report.md",
+    "audio_mix_report": "audio-mix-report.md"
+  },
+  "awaiting_owner_narration_mp3": false
+}

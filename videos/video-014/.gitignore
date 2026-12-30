@@ -1,0 +1,6 @@
+node_modules/
+output/
+cache/
+assets/audio/processed/
+assets/footage/
+qa/perframe.npz

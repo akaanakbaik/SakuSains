@@ -1,0 +1,31 @@
+{
+  "name": "sakusains-video-014",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SakuSains Video 014: Kenapa Cicak Bisa Menempel di Dinding, Bahkan Berjalan Terbalik? (60.000s / 2700f / 45 FPS)",
+  "scripts": {
+    "dev": "npx remotion studio src/index.ts",
+    "typecheck": "npx tsc --noEmit",
+    "audio:preview": "python3 scripts/master_audio.py --mode preview",
+    "audio:final": "python3 scripts/master_audio.py --mode final",
+    "render:final:detached": "bash scripts/launch_systemd_render.sh",
+    "qa:final": "python3 ../../.agents/skills/animated-shorts/scripts/short_qa.py output/SakuSains_Video_014_Kenapa_Cicak_Bisa_Menempel.mp4 qa shots.json"
+  },
+  "dependencies": {
+    "@react-three/fiber": "8.17.10",
+    "@remotion/cli": "4.0.240",
+    "@remotion/three": "4.0.240",
+    "gsap": "^3.12.7",
+    "lottie-web": "^5.12.2",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.240",
+    "three": "0.169.0"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "@types/three": "0.169.0",
+    "typescript": "5.6.3"
+  }
+}

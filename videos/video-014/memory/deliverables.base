@@ -1,0 +1,10 @@
+filters:
+  and:
+    - file.inFolder("videos/video-014")
+views:
+  - type: table
+    name: Deliverables Video 014
+    order:
+      - file.name
+      - status
+      - date
