@@ -114,7 +114,7 @@ LIST
 FINAL_OUT="output/SakuSains_Video_015_Kenapa_Gelembung_Sabun_Punya_Banyak_Warna.mp4"
 ffmpeg -y -threads 2 -f concat -safe 0 -i output/chunks/final_chunks.txt -i public/audio/final-mix.mp3 \
   -map 0:v:0 -map 1:a:0 \
-  -c:v libx264 -profile:v high -level 4.0 -crf 16 -pix_fmt yuv420p \
+  -c:v libx264 -profile:v high -level 4.2 -crf 16 -pix_fmt yuv420p \
   -color_primaries bt709 -color_trc bt709 -colorspace bt709 \
   -c:a aac -profile:a aac_low -b:a 192k -ar 48000 -ac 2 \
   -t 105.000 -movflags +faststart \

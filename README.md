@@ -32,6 +32,7 @@ Media edukasi sains berbentuk video pendek vertikal (9:16) dalam Bahasa Indonesi
 | Video 012 | Kenapa Jagung Bisa Meledak Menjadi Popcorn? | 60.0 detik | 1080 x 1920 (45 FPS) | https://cdn.owens.my.id/ydy2zKgl.mp4 |
 | Video 013 | Kenapa Magnet Bisa Menarik Besi Tanpa Menyentuhnya? | 60.0 detik | 1080 x 1920 (45 FPS) | https://cdn.owens.my.id/NOYLzZle.mp4 |
 | Video 014 | Kenapa Cicak Bisa Menempel di Dinding, Bahkan Berjalan Terbalik? | 60.0 detik | 1080 x 1920 (45 FPS) | https://cdn.owens.my.id/lcwq8TDU.mp4 |
+| Video 015 | Kenapa Gelembung Sabun Punya Banyak Warna? | 105.0 detik | 1080 x 1920 (45 FPS) | [Unduh MP4 dari GitHub](videos/video-015/output/SakuSains_Video_015_Kenapa_Gelembung_Sabun_Punya_Banyak_Warna.mp4) — CDN menunggu OwsCDN tersedia |
 
 ## Website (`web/`)
 

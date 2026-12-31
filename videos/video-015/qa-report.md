@@ -2,7 +2,7 @@
 
 **Episode:** 015 - "Kenapa Gelembung Sabun Punya Banyak Warna?"  
 **QA Date (UTC):** 2026-12-30  
-**Output File:** `output/SakuSains_Video_015_Kenapa_Gelembung_Sabun_Punya_Banyak_Warna.mp4` (`54,201,021 bytes` / `51.69 MiB`)  
+**Output File:** `output/SakuSains_Video_015_Kenapa_Gelembung_Sabun_Punya_Banyak_Warna.mp4` (`54,197,118 bytes` / `51.69 MiB`)
 **Audio Stage:** **FINAL VOICED MASTER (ElevenLabs V4)** - `Afri - Young Social Media Creator_pvc_s50_sim75_v4.mp3` (`100.519s`, `time_stretch = 1.000`, 11 silence-midpoint slices placed cleanly into `105.000s`, POP locked to `"pecah!"` at `90.400s` / `frame 4068`).  
 **Listening QA Note:** Three segments (`0-26s`, `60-94s`, `94-105s`) of `public/audio/final-mix.mp3` were audited directly via multimodal audio inspection (clear speech, smooth ducking, zero splice clicks, exact POP alignment on `"dan pecah!"`, clean chime outro). Final playback on the owner's phone/speakers is still recommended prior to platform upload.
 
@@ -14,9 +14,9 @@
 - `DECODE_EXIT=0` (0 warnings, 0 errors across all 4,725 video frames and 4,923 audio frames).
 
 ### B. `ffprobe` Metadata (`output/final-pipeline-result.txt`)
-- Video: `h264 High L4.0`, `1080x1920`, `yuv420p`, `bt709` (`color_space`, `color_primaries`, `color_transfer`), `45/1 FPS`, `duration=105.000000`, `nb_frames=4725`.
+- Video: `h264 High L4.2`, `1080x1920`, `yuv420p`, `bt709` (`color_space`, `color_primaries`, `color_transfer`), `45/1 FPS`, `duration=105.000000`, `nb_frames=4725`.
 - Audio: `aac LC`, `48000 Hz`, `2ch`, `duration=105.000000`, `nb_frames=4923`.
-- Container: `duration=105.000000`, `size=54201021` (`51.69 MiB`).
+- Container: `duration=105.000000`, `size=54197118` (`51.69 MiB`).
 
 ### C. Streaming Frame-by-Frame QA (`output/short-qa-result.txt`)
 - `SPECS 1080x1920 45/1 fps, 4725 frames, 105.000 s; audio: aac 48000 Hz 2ch`
@@ -59,7 +59,7 @@ Inspected across all 12 shots: `sheet_0000.jpg`, `sheet_0660.jpg`, `sheet_1020.j
 ---
 
 ## 3. Section 28 Final Checklist
-- **A. Technical:** [x] `105.000s`, `4,725f`, `45 FPS`, `1080×1920`, H.264 High L4.0, `yuv420p`, BT.709, AAC-LC `48 kHz` stereo, `DECODE_EXIT=0`.
+- **A. Technical:** [x] `105.000s`, `4,725f`, `45 FPS`, `1080×1920`, H.264 High L4.2, `yuv420p`, BT.709, AAC-LC `48 kHz` stereo, `DECODE_EXIT=0`.
 - **B. Science:** [x] Accurate thin-film interference (`n ≈ 1.33`, surfactant bilayer, `λ/2` shift, `2nd cos θ`, drainage + Marangoni, `< 30 nm` Newton black film, zero pigment myth).
 - **C. Character Saku:** [x] Identity preserved, articulated gestures, wand prop, 6-frame blink @ 45 FPS, **36 exact voice-locked lip-sync spans (`SPEECH_SPANS`)**.
 - **D. Visual:** [x] Analytical GLSL Airy shader, continuous 3D coordinates, licensed macro footage, safe 2-line subtitles.

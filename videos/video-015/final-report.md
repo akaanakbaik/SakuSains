@@ -3,8 +3,8 @@
 ## A. Executive Summary
 - **Title:** Kenapa Gelembung Sabun Punya Banyak Warna?
 - **Status:** **FINAL VOICED COMPLETE & VERIFIED (Ready for Owner Review & Publishing)**
-- **Output MP4:** `/root/sakusains/SakuSains/videos/video-015/output/SakuSains_Video_015_Kenapa_Gelembung_Sabun_Punya_Banyak_Warna.mp4` (`54,201,021 bytes` / `51.69 MiB`)
-- **Verified Specs (`ffprobe`):** `1080 × 1920` (`9:16`), `45/1 FPS`, `4,725` frames, `105.000 s`, H.264 High L4.0, `yuv420p`, BT.709, AAC-LC `48 kHz` stereo.
+- **Output MP4:** `output/SakuSains_Video_015_Kenapa_Gelembung_Sabun_Punya_Banyak_Warna.mp4` (`54,197,118 bytes` / `51.69 MiB`)
+- **Verified Specs (`ffprobe`):** `1080 × 1920` (`9:16`), `45/1 FPS`, `4,725` frames, `105.000 s`, H.264 High L4.2, `yuv420p`, BT.709, AAC-LC `48 kHz` stereo.
 - **Voice Integration:** Owner's ElevenLabs V4 narration (`ElevenLabs_2026-12-30T07_19_58_Afri - Young Social Media Creator_pvc_s50_sim75_v4.mp3`, `100.519s`) synced natively (`time_stretch = 1.000`) via 11 silence-midpoint editorial slices into exact `105.000s` master (`narration-segments.json`).
 - **Audio Master:** `-16.3 LUFS`, `LRA 3.0 LU`, Peak `-1.3 dBFS`, `0` mid-video silences (clean `0.308s` cold opening lead-in), bubble POP synced exactly to `"dan pecah!"` at `90.400s` (`frame 4068`).
 
